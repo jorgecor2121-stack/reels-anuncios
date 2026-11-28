@@ -3,7 +3,8 @@
     "allow": [
       "mcp__composio__COMPOSIO_MULTI_EXECUTE_TOOL",
       "mcp__composio__COMPOSIO_SEARCH_TOOLS",
-      "mcp__composio__COMPOSIO_GET_TOOL_SCHEMAS"
+      "mcp__composio__COMPOSIO_GET_TOOL_SCHEMAS",
+      "mcp__composio__COMPOSIO_PROXY_EXECUTE"
     ]
   }
 }
