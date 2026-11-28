@@ -6,7 +6,7 @@
     "tipo": "Reel 2 · AUTORIDAD · pilar automatización (caso práctico — ejemplo)",
     "gancho": "Así toma reservas un restaurante sin contestar el teléfono.",
     "modalidad": "cine/protagonista",
-    "cta_accion": "GUARDAR",
+    "cta_accion": "SEGUIR (genérico, antes de la regla de CTA)",
     "vestimenta": "hoodie",
     "entornos": [
       "cafe",
@@ -15,7 +15,7 @@
       "atardecer",
       "cafe"
     ],
-    "duracion_s": 24.43,
+    "duracion_s": 24.82,
     "lote": "LOTE-05",
     "carpeta": "JORGE_ALMONTE/LOTE-05/JA-026"
   },
