@@ -34,5 +34,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-013",
+    "fecha": "2026-11-28T09:28:15-04:00",
+    "tema": "Clientas que pierdes de noche",
+    "tipo": "Reel 1 · ALCANCE",
+    "pilar": "Automatización",
+    "gancho": "Tu salón pierde clientas a las diez de la noche… y tú ni te enteras.",
+    "duracion_s": 26.31,
+    "enlace": "https://www.instagram.com/reel/DgSXJU8B9gW/",
+    "media_id": "17941272609127601",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
