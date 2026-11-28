@@ -25,7 +25,7 @@
     "2026-11-28": {
       "alcance": "JA-013",
       "autoridad": "JA-004",
-      "conversion": "JA-003"
+      "conversion": "JA-014"
     },
     "2026-11-29": {
       "alcance": "JA-017",
@@ -59,7 +59,9 @@
     }
   },
   "pendientes_reubicar": {
-    "JA-011": "no salió el 27-nov (aprobación trabada) — reubicar en semana 2",
-    "JA-014": "cedió su franja del 28-nov (7:46 p. m.) a JA-003 por pedido de Jorge — reubicar en semana 2"
+    "JA-011": "no salió el 27-nov (aprobación trabada) — reubicar en semana 2"
+  },
+  "descartados": {
+    "JA-003": "28-nov: Jorge — \"ya ese lo tenemos\" (tema repetido con «Las 4 fugas: tienes seguidores pero nadie te compra»). No publicar."
   }
 }
