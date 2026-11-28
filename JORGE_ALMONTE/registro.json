@@ -52,5 +52,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-004",
+    "fecha": "2026-11-28T12:51:43-04:00",
+    "tema": "Deja de hacerlo todo a mano",
+    "tipo": "Reel 2 · AUTORIDAD",
+    "pilar": "Automatización",
+    "gancho": "¿Cuánto tiempo pierde tu negocio haciendo tareas que una automatización podría hacer sola?",
+    "duracion_s": 50.78,
+    "enlace": "https://www.instagram.com/reel/DgSuY7MCj3f/",
+    "media_id": "18132477196889556",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
