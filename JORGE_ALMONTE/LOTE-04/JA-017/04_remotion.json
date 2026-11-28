@@ -27,12 +27,12 @@
       "duration": 2.116
     },
     {
-      "text": "Escríbeme CONTENIDO y te muestro un ejemplo con tu menú.",
+      "text": "¿Quieres videos así para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.",
       "start": 20.655,
-      "duration": 3.631
+      "duration": 5.642
     }
   ],
-  "fin": 25.71,
+  "fin": 27.72,
   "resaltar": [
     "restaurante",
     "videos",
@@ -83,8 +83,8 @@
     {
       "tipo": "dm",
       "palabra": "CONTENIDO",
-      "titulo": "¿Videos de tu menú?",
-      "respuesta": "Te enseño ejemplos 🙌"
+      "titulo": "¿Videos así para tu negocio?",
+      "respuesta": "Te explico cómo 🙌"
     }
   ],
   "planos": [
@@ -148,11 +148,11 @@
       "pose": "pointFront"
     },
     {
-      "start": 21.93,
+      "start": 22.63,
       "pose": "explain"
     },
     {
-      "start": 23.2,
+      "start": 24.6,
       "pose": "heart"
     }
   ],
@@ -188,5 +188,10 @@
     "atardecer",
     "cafe"
   ],
-  "cine": true
+  "cine": true,
+  "gancho": {
+    "texto": "¿Tu negocio no tiene tiempo para crear contenido?",
+    "emoji": "🎯",
+    "resaltar": "tiempo"
+  }
 }

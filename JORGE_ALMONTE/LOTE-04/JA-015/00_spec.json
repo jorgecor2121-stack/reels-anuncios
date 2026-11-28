@@ -95,10 +95,10 @@
         "waveBoth"
       ],
       "escena": {
-        "tipo": "seguir",
-        "usuario": "jorgealmonteia",
-        "titulo": "Guárdalo antes de grabar tu próximo video",
-        "accion": "guardar"
+        "tipo": "dm",
+        "palabra": "CONTENIDO",
+        "titulo": "¿Videos así para tu negocio?",
+        "respuesta": "Te explico cómo 🙌"
       },
       "visual": "Tarjeta Guardar."
     }
@@ -129,5 +129,10 @@
       "emoji": "🏃"
     }
   ],
-  "luz": "según el set"
+  "luz": "según el set",
+  "gancho": {
+    "texto": "Este error puede arruinar tu video",
+    "emoji": "🎬",
+    "resaltar": "arruinar"
+  }
 }

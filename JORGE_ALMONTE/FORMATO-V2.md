@@ -46,3 +46,11 @@ Referencia revisada: "Deja de hacerlo todo a mano" (JA-004, publicado el 28-nov)
 ## Ahorro de voz
 - `SOLO=4 python3 scripts/narrar_el.py …` rehace solo la línea 4 (por ejemplo, para cambiar el CTA) y reutiliza las demás.
 - Rehacer una línea cuesta unos 60–100 créditos; rehacer la voz completa, unos 350.
+
+## Gancho en pantalla (pedido de Jorge, 28-nov-2026)
+- `"gancho": {"texto", "emoji", "resaltar", "hasta"}` en `00_spec.json` muestra una frase GRANDE sobre la zona de escenas en los primeros ~2.3 s. La escena 1 entra después.
+- La frase es una pregunta o una amenaza directa ("¿Tu negocio no tiene tiempo para crear contenido?"), con una palabra resaltada en amarillo y un emoji.
+- La primera línea de la caption repite el gancho.
+- CTA de cierre en los reels de contenido: «¿Quieres videos así para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.»
+  Se usan solo dos palabras clave, AUTOMATIZAR y CONTENIDO. No se usa "IA" porque aparece en mensajes personales y daría falsos positivos en las respuestas automáticas.
+- Orden del día como estrategia: 1) problema que atrae → 2) curiosidad o demostración → 3) experiencia o autoridad.

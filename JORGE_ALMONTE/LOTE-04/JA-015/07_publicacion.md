@@ -5,19 +5,24 @@ Gancho: La mitad de la gente se fue de mi video en los primeros tres segundos.
 Destacada: Empieza aquí (Jorge comparte el reel a su historia desde la app y lo agrega a esa destacada)
 
 ## Caption
-La mitad de la gente se fue de mi video en los primeros 3 segundos 😬 (dato real de mis estadísticas: 51.8 %).
+Este error puede arruinar tu video 🎬
+
+La mitad de la gente se fue de mi video en los primeros 3 segundos (dato real de mis estadísticas: 51.8 %).
 
 El error: arranqué con una frase larga y nada en pantalla.
 La corrección: el problema primero y algo moviéndose desde el segundo 0.
 
-🔖 Guárdalo antes de grabar tu próximo video.
+📩 ¿Quieres videos como estos para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.
 
 #creaciondecontenido #reels #marketingdigital #emprendedores
 
 ## CTA
-- Acción principal: **GUARDAR** — Lección práctica que se aplica al grabar.
-- CTA hablado: «Guárdalo antes de grabar tu próximo video.»
-- CTA en pantalla: 🔖 «Guárdalo antes de grabar tu próximo video» + Guardar
-- Comentario para fijar: ¿Con qué frase arrancas tus videos? 👇
+- Acción principal: **MENSAJE (CONTENIDO)** — (29-nov, pedido de Jorge) demostrar experiencia corrigiendo un error real y llevar a conversación.
+- Gancho en pantalla (0–2.3 s): 🎬 «Este error puede arruinar tu video»
+- CTA hablado: «¿Quieres videos como estos para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.»
+- CTA en pantalla: escena `dm` — «¿Videos así para tu negocio?» + CONTENIDO
+- Comentario para fijar: 📩 ¿Quieres videos así para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.
 - Respuestas preparadas:
-  - Si empiezan con saludo → «Prueba empezar directo con el problema: se nota en los primeros 3 segundos.»
+  - «¿Cuánto cuesta?» → «Depende de cuántos videos y de qué tipo. Escríbeme CONTENIDO por mensaje y Jorge te explica.»
+  - «¿Se puede con mi voz?» → «Sí, solo con tu propia voz o una voz con permiso. Escríbeme CONTENIDO y te cuento cómo.»
+  - «Me interesa» → «¡Buenísimo! 🙌 Escríbeme CONTENIDO por mensaje y te explico cómo.»

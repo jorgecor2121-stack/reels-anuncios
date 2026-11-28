@@ -5,18 +5,23 @@ Gancho: Tu restaurante necesita videos cada semana… y tú no tienes ni tiempo 
 Destacada: Marketing (Jorge comparte el reel a su historia desde la app y lo agrega a esa destacada)
 
 ## Caption
+¿Tu negocio no tiene tiempo para crear contenido? 🎯
+
 Tu restaurante necesita videos cada semana… y tú no tienes ni tiempo de comer 🍽️
 
 Con fotos de tus platos y un texto, la IA arma el video con voz, música y subtítulos: el especial del día, el combo del fin de semana, la promo de los martes. Tú apruebas y se publica.
 
-📩 Escríbeme CONTENIDO y te muestro un ejemplo con tu menú.
+📩 ¿Quieres videos así para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.
 
 #restaurantes #marketinggastronomico #creaciondecontenido #republicadominicana
 
 ## CTA
-- Acción principal: **MENSAJE (CONTENIDO)** — Conversión para restaurantes.
-- CTA hablado: «Escríbeme CONTENIDO y te muestro un ejemplo con tu menú.»
-- CTA en pantalla: 💬 ¿Un ejemplo con tu menú? [CONTENIDO] — Escríbeme por mensaje 📩
-- Comentario para fijar: ¿Qué plato tuyo merece un video? 👇
+- Acción principal: **MENSAJE (CONTENIDO)** — (29-nov, abre el día) atraer negocios sin tiempo para crear contenido.
+- Gancho en pantalla (0–2.3 s): 🎯 «¿Tu negocio no tiene tiempo para crear contenido?»
+- CTA hablado: «¿Quieres videos así para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.»
+- CTA en pantalla: escena `dm` — «¿Videos así para tu negocio?» + CONTENIDO
+- Comentario para fijar: 🍽️ ¿Qué plato tuyo merece un video? Si quieres videos así, escríbeme CONTENIDO por mensaje.
 - Respuestas preparadas:
-  - Mensaje directo → «¡Hola! 🙌 ¿Cómo se llama tu restaurante y qué quieres promocionar primero?»
+  - «¿Cuánto cuesta?» → «Depende de cuántos videos y de qué tipo. Escríbeme CONTENIDO por mensaje y Jorge te explica.»
+  - «¿Se puede con mi voz?» → «Sí, solo con tu propia voz o una voz con permiso. Escríbeme CONTENIDO y te cuento cómo.»
+  - «Me interesa» → «¡Buenísimo! 🙌 Escríbeme CONTENIDO por mensaje y te explico cómo.»

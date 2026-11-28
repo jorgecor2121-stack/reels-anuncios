@@ -95,7 +95,7 @@
         "tipo": "dm",
         "palabra": "CONTENIDO",
         "titulo": "¿Videos con tu voz?",
-        "respuesta": "Te enseño ejemplos 🙌"
+        "respuesta": "Te explico cómo 🙌"
       },
       "visual": "CTA a mensaje. [v2: dm]"
     }
@@ -126,5 +126,10 @@
       "emoji": "🎙️"
     }
   ],
-  "luz": "según el set"
+  "luz": "según el set",
+  "gancho": {
+    "texto": "¿Y si tus videos hablaran con tu propia voz, sin grabar cada vez?",
+    "emoji": "🎙️",
+    "resaltar": "tu propia voz"
+  }
 }

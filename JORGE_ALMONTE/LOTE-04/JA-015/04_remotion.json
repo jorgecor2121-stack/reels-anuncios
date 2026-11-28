@@ -27,12 +27,12 @@
       "duration": 4.989
     },
     {
-      "text": "Guárdalo antes de grabar tu próximo video.",
+      "text": "¿Quieres videos como estos para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.",
       "start": 19.113,
-      "duration": 2.926
+      "duration": 5.878
     }
   ],
-  "fin": 23.46,
+  "fin": 26.41,
   "resaltar": [
     "mitad",
     "tres",
@@ -83,10 +83,10 @@
       "badge": "LA CORRECCIÓN"
     },
     {
-      "tipo": "seguir",
-      "usuario": "jorgealmonteia",
-      "titulo": "Guárdalo antes de grabar tu próximo video",
-      "accion": "guardar"
+      "tipo": "dm",
+      "palabra": "CONTENIDO",
+      "titulo": "¿Videos así para tu negocio?",
+      "respuesta": "Te explico cómo 🙌"
     }
   ],
   "planos": [
@@ -150,11 +150,11 @@
       "pose": "pointFront"
     },
     {
-      "start": 20.14,
+      "start": 21.17,
       "pose": "heart"
     },
     {
-      "start": 21.16,
+      "start": 23.23,
       "pose": "waveBoth"
     }
   ],
@@ -182,5 +182,10 @@
     "pose": "ohNo",
     "color": "#FF3B5C",
     "fondo": "morado"
+  },
+  "gancho": {
+    "texto": "Este error puede arruinar tu video",
+    "emoji": "🎬",
+    "resaltar": "arruinar"
   }
 }

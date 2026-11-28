@@ -95,8 +95,8 @@
       "escena": {
         "tipo": "dm",
         "palabra": "CONTENIDO",
-        "titulo": "¿Videos de tu menú?",
-        "respuesta": "Te enseño ejemplos 🙌"
+        "titulo": "¿Videos así para tu negocio?",
+        "respuesta": "Te explico cómo 🙌"
       },
       "visual": "CTA a mensaje. [v2: dm]"
     }
@@ -135,5 +135,10 @@
     "clasico",
     "atardecer",
     "cafe"
-  ]
+  ],
+  "gancho": {
+    "texto": "¿Tu negocio no tiene tiempo para crear contenido?",
+    "emoji": "🎯",
+    "resaltar": "tiempo"
+  }
 }

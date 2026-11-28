@@ -1,5 +1,5 @@
 # JA-015 — Hoja de escenas
-Formato 1080x1920 · 30 fps · duración 23.46 s · entorno `clasico` · vestuario `polo`
+Formato 1080x1920 · 30 fps · duración 26.41 s · entorno `clasico` · vestuario `polo`
 Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 1 · 0.0–4.0 s
@@ -38,11 +38,11 @@ Modalidad: presentador. Iluminación: según el set.
 - Gráfico: `antesDespues`
 - Transición: corte con fundido de la escena superior
 
-## Escena 5 · 19.1–22.0 s
-- Voz: «Guárdalo antes de grabar tu próximo video.»
+## Escena 5 · 19.1–25.0 s
+- Voz: «¿Quieres videos como estos para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.»
 - Visual: Tarjeta Guardar.
 - Personaje: pointFront, heart, waveBoth (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: clasico
 - Cámara: plano medio con empuje lento
-- Gráfico: `seguir`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

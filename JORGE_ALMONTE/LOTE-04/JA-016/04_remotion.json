@@ -27,12 +27,12 @@
       "duration": 5.251
     },
     {
-      "text": "Si quieres videos con tu voz para tu marca, escríbeme CONTENIDO.",
+      "text": "¿Quieres videos con tu voz para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.",
       "start": 23.371,
-      "duration": 4.519
+      "duration": 5.956
     }
   ],
-  "fin": 29.31,
+  "fin": 30.75,
   "resaltar": [
     "voz",
     "grabada",
@@ -83,7 +83,7 @@
       "tipo": "dm",
       "palabra": "CONTENIDO",
       "titulo": "¿Videos con tu voz?",
-      "respuesta": "Te enseño ejemplos 🙌"
+      "respuesta": "Te explico cómo 🙌"
     }
   ],
   "planos": [
@@ -147,11 +147,11 @@
       "pose": "pointFront"
     },
     {
-      "start": 24.95,
+      "start": 25.46,
       "pose": "explain"
     },
     {
-      "start": 26.53,
+      "start": 27.54,
       "pose": "heart"
     }
   ],
@@ -179,5 +179,10 @@
     "pose": "surprised",
     "color": "#A78BFA",
     "fondo": "marino"
+  },
+  "gancho": {
+    "texto": "¿Y si tus videos hablaran con tu propia voz, sin grabar cada vez?",
+    "emoji": "🎙️",
+    "resaltar": "tu propia voz"
   }
 }

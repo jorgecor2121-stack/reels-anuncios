@@ -1,5 +1,5 @@
 # JA-016 — Hoja de escenas
-Formato 1080x1920 · 30 fps · duración 29.31 s · entorno `neon` · vestuario `denim`
+Formato 1080x1920 · 30 fps · duración 30.75 s · entorno `neon` · vestuario `denim`
 Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 1 · 0.0–5.1 s
@@ -38,8 +38,8 @@ Modalidad: presentador. Iluminación: según el set.
 - Gráfico: `checklist`
 - Transición: corte con fundido de la escena superior
 
-## Escena 5 · 23.4–27.9 s
-- Voz: «Si quieres videos con tu voz para tu marca, escríbeme CONTENIDO.»
+## Escena 5 · 23.4–29.3 s
+- Voz: «¿Quieres videos con tu voz para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.»
 - Visual: CTA a mensaje. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: neon

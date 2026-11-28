@@ -31,6 +31,7 @@ props = {
 }
 if spec.get("entornos"): props["entornos"] = spec["entornos"]
 if spec.get("cine"): props["cine"] = True
+if spec.get("gancho"): props["gancho"] = spec["gancho"]
 (d / "04_remotion.json").write_text(json.dumps(props, ensure_ascii=False, indent=2))
 
 md = [f"# {ja} — Hoja de escenas", f"Formato 1080x1920 · 30 fps · duración {props['fin']} s · entorno `{spec['entorno']}` · vestuario `{spec['vestimenta']}`",

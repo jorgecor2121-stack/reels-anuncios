@@ -35,6 +35,8 @@ export type AvatarMotionProps = MotionProps & {
   planos?: ("general" | "medio" | "primer")[];
   // Modo historia: lugar distinto por frase (el personaje protagoniza) y look de cine.
   entornos?: AvatarMotionProps["entorno"][];
+  // Gancho de texto grande en pantalla durante los primeros segundos (formato v2)
+  gancho?: { texto: string; emoji?: string; resaltar?: string; hasta?: number };
   cine?: boolean; // franjas negras, grano, viñeta, fundido a negro al cambiar de lugar y subtítulos abajo
 };
 
@@ -173,6 +175,27 @@ const Cine: React.FC<{ p: AvatarMotionProps; t: number }> = ({ p, t }) => {
   );
 };
 
+// Gancho v2: frase grande sobre la zona de escenas en los primeros ~2.3 s; después entra la escena de la frase 1.
+const Gancho: React.FC<{ g: NonNullable<AvatarMotionProps["gancho"]> }> = ({ g }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const fin = S(g.hasta ?? 2.3);
+  const inP = spring({ frame, fps, config: { damping: 11, stiffness: 190 } });
+  const em = spring({ frame: frame - 4, fps, config: { damping: 8, stiffness: 220 } });
+  const sale = interpolate(frame, [fin - 6, fin], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  if (frame >= fin) return null;
+  const partes = g.resaltar && g.texto.includes(g.resaltar) ? g.texto.split(g.resaltar) : [g.texto];
+  return (
+    <div style={{ position: "absolute", top: 190, height: 640, left: 50, right: 50, display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
+      opacity: sale, transform: `scale(${interpolate(inP, [0, 1], [0.7, 1])})` }}>
+      {g.emoji ? <div style={{ fontSize: 150, lineHeight: 1, marginBottom: 18, transform: `scale(${em}) rotate(${interpolate(em, [0, 1], [-25, 0])}deg)` }}>{g.emoji}</div> : null}
+      <div style={{ fontSize: g.texto.length > 40 ? 76 : 84, fontWeight: 900, lineHeight: 1.12, textAlign: "center", textShadow: "0 8px 30px rgba(0,0,0,.8)" }}>
+        {partes.length > 1 ? <>{partes[0]}<span style={{ background: "#FFD23F", color: "#1A0A00", padding: "0 14px", borderRadius: 14, boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>{g.resaltar}</span>{partes.slice(1).join(g.resaltar)}</> : g.texto}
+      </div>
+    </div>
+  );
+};
+
 export const ReelAvatarMotion: React.FC<AvatarMotionProps> = (p) => {
   const frame = useCurrentFrame();
   const t = frame / FPS;
@@ -180,6 +203,7 @@ export const ReelAvatarMotion: React.FC<AvatarMotionProps> = (p) => {
   const e = entornoEn(p, t);
   const li = Math.max(0, p.lineas.reduce((a, l, i) => (t >= l.start ? i : a), -1));
   const ls = p.lineas[li]?.start ?? 0;
+  const gHasta = p.gancho ? (p.gancho.hasta ?? 2.3) : 0;
   const out = interpolate(S(p.lineas[li + 1]?.start ?? p.fin) - frame, [0, 6], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ background: "#0A0503", fontFamily, color: "#fff", overflow: "hidden" }}>
@@ -197,9 +221,10 @@ export const ReelAvatarMotion: React.FC<AvatarMotionProps> = (p) => {
       {/* escena de la frase, reducida al espacio de arriba */}
       <div style={{ position: "absolute", top: p.arriba ? 150 : 190, height: p.arriba ? 430 : 640, left: 0, right: 0, display: "flex", alignItems: "center", justifyContent: "center", opacity: out }}>
         <div key={li} style={{ transform: `scale(${p.escalaEscena ?? 0.6})`, display: "flex", alignItems: "center", justifyContent: "center" }}>
-          <Sequence from={S(ls)} layout="none"><Esc e={p.escenas[Math.min(li, p.escenas.length - 1)]} /></Sequence>
+          <Sequence from={S(li === 0 ? Math.max(ls, gHasta) : ls)} layout="none"><Esc e={p.escenas[Math.min(li, p.escenas.length - 1)]} /></Sequence>
         </div>
       </div>
+      {p.gancho ? <Gancho g={p.gancho} /> : null}
       {/* subtítulos entre la escena y la cabeza */}
       <div style={{ position: "absolute", top: p.cine ? 1620 : p.arriba || e === "escenario" ? 1690 : 850, left: 30, right: 30, textAlign: "center", ...(p.cine || p.arriba || e === "escenario" ? { background: "rgba(40,18,24,.82)", borderRadius: 28, padding: "14px 10px" } : {}) }}><Subs p={p} t={t} ws={ws} /></div>
       {p.cine ? <Cine p={p} t={t} /> : null}

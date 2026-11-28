@@ -1,5 +1,5 @@
 # JA-017 — Hoja de escenas
-Formato 1080x1920 · 30 fps · duración 25.71 s · entorno `cafe` · vestuario `blazer`
+Formato 1080x1920 · 30 fps · duración 27.72 s · entorno `cafe` · vestuario `blazer`
 Modalidad: protagonista. Iluminación: según el set.
 
 ## Escena 1 · 0.0–5.5 s
@@ -38,8 +38,8 @@ Modalidad: protagonista. Iluminación: según el set.
 - Gráfico: `checklist`
 - Transición: corte con fundido de la escena superior
 
-## Escena 5 · 20.7–24.3 s
-- Voz: «Escríbeme CONTENIDO y te muestro un ejemplo con tu menú.»
+## Escena 5 · 20.7–26.3 s
+- Voz: «¿Quieres videos así para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.»
 - Visual: CTA a mensaje. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: cafe
