@@ -49,10 +49,29 @@
       "palabra": "\"NO ME IMPORTA\""
     },
     {
-      "tipo": "antesDespues",
-      "antes": "Pegado al teléfono",
-      "despues": "Algo contesta por ti",
-      "badge": "LA SOLUCIÓN"
+      "tipo": "chat",
+      "negocio": "Tienda Nova",
+      "icono": "🛍️",
+      "badge": "AL MOMENTO",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, ¿hacen envíos?",
+          "hora": "10:15 a. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Hola! 🙌 Sí, enviamos a todo el país. ¿A qué ciudad?",
+          "hora": "10:15 a. m."
+        }
+      ],
+      "botones": [
+        "Santo Domingo",
+        "Santiago",
+        "Otra"
+      ],
+      "nota": "Simulación · ejemplo"
     },
     {
       "tipo": "seguir",

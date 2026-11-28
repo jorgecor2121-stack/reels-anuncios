@@ -31,9 +31,9 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 4 · 15.2–18.1 s
 - Voz: «Escríbeme CONTENIDO y te enseño ejemplos.»
-- Visual: CTA.
+- Visual: CTA. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: escenario
 - Cámara: plano primer con empuje lento
-- Gráfico: `comentar`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

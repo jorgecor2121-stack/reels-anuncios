@@ -1,5 +1,5 @@
 # JA-026 — Hoja de escenas
-Formato 1080x1920 · 30 fps · duración 24.43 s · entorno `cafe` · vestuario `hoodie`
+Formato 1080x1920 · 30 fps · duración 24.82 s · entorno `cafe` · vestuario `hoodie`
 Modalidad: protagonista. Iluminación: según el set.
 
 ## Escena 1 · 0.0–3.7 s
@@ -13,16 +13,16 @@ Modalidad: protagonista. Iluminación: según el set.
 
 ## Escena 2 · 3.9–11.0 s
 - Voz: «El cliente escribe "reservar". El asistente le pregunta el día, la hora y cuántas personas.»
-- Visual: Preguntas.
+- Visual: Preguntas. [v2: chat]
 - Personaje: explain, countOnHand, phone (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: cafe
 - Cámara: plano medio con empuje lento
-- Gráfico: `trio`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 3 · 11.2–14.2 s
 - Voz: «Revisa si hay espacio y le confirma.»
-- Visual: Confirmación.
+- Visual: Confirmación. [v2: chat]
 - Personaje: ok, thumbsUp, smile (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: clasico
 - Cámara: plano medio con empuje lento
@@ -38,11 +38,11 @@ Modalidad: protagonista. Iluminación: según el set.
 - Gráfico: `grafica`
 - Transición: corte con fundido de la escena superior
 
-## Escena 5 · 18.6–23.0 s
-- Voz: «Guárdalo si tienes un restaurante o conoces a alguien que tenga uno.»
-- Visual: Guardar.
+## Escena 5 · 18.6–23.4 s
+- Voz: «Escríbeme AUTOMATIZAR y te muestro cómo quedaría en tu restaurante.»
+- Visual: Guardar. [v2: dm]
 - Personaje: pointFront, heart, waveBoth (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: cafe
 - Cámara: plano medio con empuje lento
-- Gráfico: `seguir`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

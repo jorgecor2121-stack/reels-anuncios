@@ -66,12 +66,34 @@
       "badge": "EN ROPA"
     },
     {
-      "tipo": "checklist",
-      "items": [
-        "Tallas",
-        "Precios",
-        "Cómo pedir"
-      ]
+      "tipo": "chat",
+      "negocio": "Moda Bella Boutique",
+      "icono": "👗",
+      "badge": "11:02 P. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Tienes en talla M?",
+          "hora": "11:02 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Hola! 👗 Sí, en M quedan negro y beige. RD$1,450 (ejemplo)",
+          "hora": "11:02 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¿Te lo separo?",
+          "hora": "11:02 p. m."
+        }
+      ],
+      "botones": [
+        "Separar",
+        "Ver tallas"
+      ],
+      "nota": "Simulación · ejemplo"
     },
     {
       "tipo": "seguir",

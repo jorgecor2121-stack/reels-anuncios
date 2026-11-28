@@ -78,14 +78,12 @@
         "heart"
       ],
       "escena": {
-        "tipo": "comentar",
-        "pregunta": "¿Quieres ver ejemplos?",
-        "opciones": [
-          "CONTENIDO"
-        ],
-        "nota": "Escríbeme por mensaje 📩"
+        "tipo": "dm",
+        "palabra": "CONTENIDO",
+        "titulo": "¿Videos sin grabarte?",
+        "respuesta": "Te enseño ejemplos 🙌"
       },
-      "visual": "CTA."
+      "visual": "CTA. [v2: dm]"
     }
   ],
   "portada": {

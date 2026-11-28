@@ -22,11 +22,11 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 3 · 8.6–14.6 s
 - Voz: «Una respuesta automática puede mandar lo disponible hoy, los precios y cómo encargar.»
-- Visual: Respuesta automática.
+- Visual: Respuesta automática. [v2: chat]
 - Personaje: idea, explain, thumbsUp (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: cafe
 - Cámara: plano general con empuje lento
-- Gráfico: `checklist`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 4 · 14.8–18.2 s
@@ -40,9 +40,9 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 5 · 18.5–23.1 s
 - Voz: «Escríbeme AUTOMATIZAR y te muestro cómo quedaría en tu negocio.»
-- Visual: CTA a mensaje.
+- Visual: CTA a mensaje. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: cafe
 - Cámara: plano primer con empuje lento
-- Gráfico: `comentar`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

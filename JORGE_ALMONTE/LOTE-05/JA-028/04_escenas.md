@@ -22,11 +22,11 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 3 · 7.3–13.6 s
 - Voz: «No necesitas estar pegado al teléfono: necesitas que algo conteste por ti mientras tanto.»
-- Visual: Solución.
+- Visual: Solución. [v2: chat]
 - Personaje: idea, explain, thumbsUp (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: atardecer
 - Cámara: plano medio con empuje lento
-- Gráfico: `antesDespues`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 4 · 13.8–17.0 s

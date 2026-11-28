@@ -9,14 +9,16 @@ Así toma reservas un restaurante sin contestar el teléfono 🍽️ (ejemplo de
 
 El cliente escribe "reservar" → el asistente pregunta día, hora y personas → revisa el espacio y confirma → todas las reservas quedan en una lista.
 
-🔖 Guárdalo si tienes un restaurante o conoces a alguien que tenga uno.
+👉 ¿Tienes un restaurante? Escríbeme AUTOMATIZAR por mensaje y te muestro cómo quedaría en el tuyo.
 
 #restaurantes #automatizacion #reservas #negocios
 
 ## CTA
-- Acción principal: **GUARDAR** — Caso práctico para guardar.
-- CTA hablado: «Guárdalo si tienes un restaurante o conoces a alguien que tenga uno.»
-- CTA en pantalla: 🔖 «Guárdalo si tienes un restaurante» + Guardar
-- Comentario para fijar: ¿Tu restaurante toma reservas por mensaje? 👇
+- Acción principal: **MENSAJE (AUTOMATIZAR)** — (v2, 28-nov) demostración del flujo de reservas; CTA directo a conversación.
+- CTA hablado: «Escríbeme AUTOMATIZAR y te muestro cómo quedaría en tu restaurante.»
+- CTA en pantalla: escena `dm` — «¿Lo quieres en tu restaurante?» + AUTOMATIZAR
+- Comentario para fijar: 👉 ¿Tu restaurante toma reservas por mensaje? Escríbeme AUTOMATIZAR y te muestro el flujo con tu horario.
 - Respuestas preparadas:
-  - «Sí, a mano» → «Ese es el primer flujo que yo automatizaría.»
+  - «Sí, a mano» → «Ese es el primer flujo que yo automatizaría. Escríbeme AUTOMATIZAR.»
+  - «Lo hacemos por teléfono» → «Por mensaje queda todo escrito y en una lista. Escríbeme AUTOMATIZAR y te lo enseño.»
+  - «¿Y si se llena?» → «El asistente revisa el espacio antes de confirmar. Te lo muestro si me escribes AUTOMATIZAR.»

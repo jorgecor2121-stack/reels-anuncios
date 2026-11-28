@@ -38,19 +38,37 @@
         "phone"
       ],
       "escena": {
-        "tipo": "trio",
-        "iconos": [
-          "📅",
-          "🕗",
-          "👥"
+        "tipo": "chat",
+        "negocio": "Restaurante El Fogón",
+        "icono": "🍽️",
+        "badge": "RESERVAS",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "reservar",
+            "hora": "6:40 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "¡Claro! 🍽️ ¿Qué día, a qué hora y cuántas personas?",
+            "hora": "6:40 p. m."
+          },
+          {
+            "de": "cliente",
+            "texto": "Sábado, 8 p. m., somos 4",
+            "hora": "6:41 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "✅ Listo: sábado 8:00 p. m., mesa para 4.",
+            "hora": "6:41 p. m."
+          }
         ],
-        "letras": [
-          "DÍA",
-          "HORA",
-          "PERSONAS"
-        ]
+        "nota": "Simulación · ejemplo"
       },
-      "visual": "Preguntas."
+      "visual": "Preguntas. [v2: chat]"
     },
     {
       "plano": "medio",
@@ -66,7 +84,7 @@
           "Confirma la reserva"
         ]
       },
-      "visual": "Confirmación."
+      "visual": "Confirmación. [v2: chat]"
     },
     {
       "plano": "general",
@@ -105,12 +123,12 @@
         "waveBoth"
       ],
       "escena": {
-        "tipo": "seguir",
-        "usuario": "jorgealmonteia",
-        "titulo": "Guárdalo si tienes un restaurante",
-        "accion": "guardar"
+        "tipo": "dm",
+        "palabra": "AUTOMATIZAR",
+        "titulo": "¿Lo quieres en tu restaurante?",
+        "respuesta": "Te muestro cómo quedaría 🙌"
       },
-      "visual": "Guardar."
+      "visual": "Guardar. [v2: dm]"
     }
   ],
   "portada": {

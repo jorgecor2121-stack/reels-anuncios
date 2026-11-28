@@ -31,11 +31,11 @@ Modalidad: protagonista. Iluminación: según el set.
 
 ## Escena 4 · 13.3–19.9 s
 - Voz: «Una respuesta automática con tallas, precios y cómo pedir trabaja aunque estés dormida.»
-- Visual: Respuesta automática.
+- Visual: Respuesta automática. [v2: chat]
 - Personaje: idea, explain, thumbsUp (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: boutique
 - Cámara: plano general con empuje lento
-- Gráfico: `checklist`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 5 · 20.2–22.5 s

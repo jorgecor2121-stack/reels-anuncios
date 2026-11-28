@@ -40,9 +40,9 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 5 · 23.4–27.9 s
 - Voz: «Si quieres videos con tu voz para tu marca, escríbeme CONTENIDO.»
-- Visual: CTA a mensaje.
+- Visual: CTA a mensaje. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: neon
 - Cámara: plano primer con empuje lento
-- Gráfico: `comentar`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

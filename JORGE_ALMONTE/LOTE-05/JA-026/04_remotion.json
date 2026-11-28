@@ -27,12 +27,12 @@
       "duration": 3.971
     },
     {
-      "text": "Guárdalo si tienes un restaurante o conoces a alguien que tenga uno.",
+      "text": "Escríbeme AUTOMATIZAR y te muestro cómo quedaría en tu restaurante.",
       "start": 18.643,
-      "duration": 4.362
+      "duration": 4.754
     }
   ],
-  "fin": 24.43,
+  "fin": 24.82,
   "resaltar": [
     "reservas",
     "restaurante",
@@ -53,17 +53,35 @@
       "badge": "EJEMPLO DE FLUJO"
     },
     {
-      "tipo": "trio",
-      "iconos": [
-        "📅",
-        "🕗",
-        "👥"
+      "tipo": "chat",
+      "negocio": "Restaurante El Fogón",
+      "icono": "🍽️",
+      "badge": "RESERVAS",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "reservar",
+          "hora": "6:40 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Claro! 🍽️ ¿Qué día, a qué hora y cuántas personas?",
+          "hora": "6:40 p. m."
+        },
+        {
+          "de": "cliente",
+          "texto": "Sábado, 8 p. m., somos 4",
+          "hora": "6:41 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "✅ Listo: sábado 8:00 p. m., mesa para 4.",
+          "hora": "6:41 p. m."
+        }
       ],
-      "letras": [
-        "DÍA",
-        "HORA",
-        "PERSONAS"
-      ]
+      "nota": "Simulación · ejemplo"
     },
     {
       "tipo": "checklist",
@@ -93,10 +111,10 @@
       "nota": "Ejemplo"
     },
     {
-      "tipo": "seguir",
-      "usuario": "jorgealmonteia",
-      "titulo": "Guárdalo si tienes un restaurante",
-      "accion": "guardar"
+      "tipo": "dm",
+      "palabra": "AUTOMATIZAR",
+      "titulo": "¿Lo quieres en tu restaurante?",
+      "respuesta": "Te muestro cómo quedaría 🙌"
     }
   ],
   "planos": [
@@ -160,11 +178,11 @@
       "pose": "pointFront"
     },
     {
-      "start": 20.17,
+      "start": 20.31,
       "pose": "heart"
     },
     {
-      "start": 21.7,
+      "start": 21.97,
       "pose": "waveBoth"
     }
   ],

@@ -40,9 +40,9 @@ Modalidad: protagonista. Iluminación: según el set.
 
 ## Escena 5 · 20.7–24.3 s
 - Voz: «Escríbeme CONTENIDO y te muestro un ejemplo con tu menú.»
-- Visual: CTA a mensaje.
+- Visual: CTA a mensaje. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: cafe
 - Cámara: plano primer con empuje lento
-- Gráfico: `comentar`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

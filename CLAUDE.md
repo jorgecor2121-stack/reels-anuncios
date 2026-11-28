@@ -5,6 +5,7 @@ Idioma de trabajo con el usuario: español.
 
 ## SISTEMA MAESTRO JA (manda sobre todo lo de abajo; desde 26/27-nov-2026)
 - Guía obligatoria: `JORGE_ALMONTE/SISTEMA-MAESTRO.md` (identidad, línea editorial, estructura, portadas, verificación, QC).
+- **Formato v2 obligatorio (28-nov-2026): `JORGE_ALMONTE/FORMATO-V2.md`** — gancho visual en el segundo 0, una idea, 15–30 s, demostración `chat`, CTA `dm` en autoridad/conversión.
 - **CTA obligatorio: `JORGE_ALMONTE/REGLAS-CTA.md`** — una sola acción principal por Reel (comentar/seguir/guardar/compartir),
   integrada en el guion, con beneficio concreto; `07_publicacion.md` lleva sección `## CTA` (hablado, pantalla, comentario fijado, respuestas).
 - Publicaciones con ID `JA-NNN` en `JORGE_ALMONTE/LOTE-XX/JA-NNN/` (00_spec, 01_investigacion, 02_guion, 03_audio, 04_escenas/04_remotion,

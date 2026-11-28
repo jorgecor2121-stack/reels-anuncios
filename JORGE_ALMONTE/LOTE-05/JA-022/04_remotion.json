@@ -80,12 +80,10 @@
       ]
     },
     {
-      "tipo": "comentar",
-      "pregunta": "¿Un ejemplo con tus fotos?",
-      "opciones": [
-        "CONTENIDO"
-      ],
-      "nota": "Escríbeme por mensaje 📩"
+      "tipo": "dm",
+      "palabra": "CONTENIDO",
+      "titulo": "¿Videos con tus fotos?",
+      "respuesta": "Te enseño ejemplos 🙌"
     }
   ],
   "planos": [

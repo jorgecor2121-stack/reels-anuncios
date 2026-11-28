@@ -58,12 +58,34 @@
       "palabra": "MENSAJES"
     },
     {
-      "tipo": "checklist",
-      "items": [
-        "Disponible hoy",
-        "Precios",
-        "Cómo encargar"
-      ]
+      "tipo": "chat",
+      "negocio": "Dulce Hogar Repostería",
+      "icono": "🎂",
+      "badge": "ASÍ SE VE",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, ¿tienen bizcocho para hoy?",
+          "hora": "3:12 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Hola! 🎂 Hoy tenemos: vainilla y chocolate. Desde RD$1,200 (ejemplo)",
+          "hora": "3:12 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¿Para cuántas personas lo quieres?",
+          "hora": "3:12 p. m."
+        }
+      ],
+      "botones": [
+        "Encargar",
+        "Ver catálogo"
+      ],
+      "nota": "Simulación · ejemplo"
     },
     {
       "tipo": "antesDespues",
@@ -72,12 +94,10 @@
       "badge": "AUTOMATIZADO"
     },
     {
-      "tipo": "comentar",
-      "pregunta": "¿Lo quieres en tu repostería?",
-      "opciones": [
-        "AUTOMATIZAR"
-      ],
-      "nota": "Escríbeme por mensaje 📩"
+      "tipo": "dm",
+      "palabra": "AUTOMATIZAR",
+      "titulo": "¿Lo quieres en tu repostería?",
+      "respuesta": "Te muestro cómo quedaría 🙌"
     }
   ],
   "planos": [

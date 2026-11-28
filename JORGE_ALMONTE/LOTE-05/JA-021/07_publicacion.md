@@ -10,14 +10,16 @@ Mismo cliente, mismo mensaje: a mano vs. automático ⚡ (simulación)
 A mano: pregunta, espera, vuelve a preguntar… y se enfría.
 Automático: precio, opciones y una pregunta para entender qué necesita, al momento. Y cuando está listo, la conversación pasa a ti.
 
-🔖 Guárdalo y compáralo con cómo atiendes hoy.
+👉 Escríbeme AUTOMATIZAR por mensaje y te muestro cómo se vería en tu negocio.
 
 #automatizacion #atencionalcliente #negocios #emprendimiento
 
 ## CTA
-- Acción principal: **GUARDAR** — Comparación útil para revisar su propia atención.
-- CTA hablado: «Guarda este video y compáralo con cómo atiendes hoy.»
-- CTA en pantalla: 🔖 «Compáralo con cómo atiendes hoy» + Guardar
-- Comentario para fijar: ¿Hoy atiendes a mano o ya tienes algo automático? 👇
+- Acción principal: **MENSAJE (AUTOMATIZAR)** — (v2, 28-nov) el reel ya muestra la demostración; el siguiente paso natural es pedirla para su negocio.
+- CTA hablado: «Escríbeme AUTOMATIZAR y te muestro cómo se vería en tu negocio.»
+- CTA en pantalla: escena `dm` — «¿Así en tu negocio?» + AUTOMATIZAR escrito y enviado
+- Comentario para fijar: 👉 Escríbeme AUTOMATIZAR por mensaje y te muestro cómo quedaría con tus preguntas más frecuentes.
 - Respuestas preparadas:
-  - «A mano» → «Empieza por automatizar la pregunta que más te repiten.»
+  - «¿Cuánto cuesta?» → «Depende de lo que necesites; escríbeme AUTOMATIZAR y Jorge te lo explica por mensaje.»
+  - «Yo atiendo a mano» → «Empieza por automatizar la pregunta que más te repiten. Escríbeme AUTOMATIZAR y vemos cuál es.»
+  - «¿Funciona en WhatsApp?» → «Sí, también. Escríbeme AUTOMATIZAR y te explico.»

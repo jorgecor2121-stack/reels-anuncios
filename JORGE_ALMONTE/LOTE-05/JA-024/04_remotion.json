@@ -64,18 +64,43 @@
       ]
     },
     {
-      "tipo": "sorpresa",
-      "emoji": "⏳",
-      "etiqueta": "¿Cuánto tiempo pierdes?",
-      "badge": "PIÉNSALO"
+      "tipo": "chat",
+      "negocio": "Tu negocio",
+      "icono": "🏪",
+      "badge": "OTRA VEZ",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Precio?",
+          "hora": "10:01 a. m."
+        },
+        {
+          "de": "cliente",
+          "texto": "Hola, ¿cuánto cuesta?",
+          "hora": "10:14 a. m."
+        },
+        {
+          "de": "cliente",
+          "texto": "¿Me pasas los precios?",
+          "hora": "10:32 a. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Hola! 🙌 Aquí tienes la lista de precios 👇",
+          "hora": "10:32 a. m."
+        }
+      ],
+      "botones": [
+        "Ver precios"
+      ],
+      "nota": "Simulación · ejemplo"
     },
     {
-      "tipo": "comentar",
-      "pregunta": "¿Lo vemos juntos?",
-      "opciones": [
-        "AUTOMATIZAR"
-      ],
-      "nota": "Escríbeme por mensaje 📩"
+      "tipo": "dm",
+      "palabra": "AUTOMATIZAR",
+      "titulo": "¿Te pasa alguna?",
+      "respuesta": "Te muestro cómo quedaría 🙌"
     }
   ],
   "planos": [

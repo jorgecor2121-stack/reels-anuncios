@@ -37,7 +37,10 @@ def duration(p):
 timings, t, parts = [], 0.0, []
 for i, text in enumerate(lines):
     f = out / f"linea_{i:02d}.mp3"
-    tts(text, " ".join(lines[:i])[-300:], " ".join(lines[i + 1:])[:300], f)
+    # SOLO=4 (o "3,4"): rehace solo esas líneas y reutiliza el audio existente de las demás (ahorra créditos)
+    solo = os.environ.get("SOLO")
+    if not (solo and f.exists() and str(i) not in solo.split(",")):
+        tts(text, " ".join(lines[:i])[-300:], " ".join(lines[i + 1:])[:300], f)
     d = duration(f)
     timings.append({"text": text, "start": round(t, 3), "duration": round(d, 3)})
     parts.append(f)

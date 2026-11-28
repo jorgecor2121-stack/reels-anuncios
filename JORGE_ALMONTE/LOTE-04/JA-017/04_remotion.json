@@ -81,12 +81,10 @@
       ]
     },
     {
-      "tipo": "comentar",
-      "pregunta": "¿Un ejemplo con tu menú?",
-      "opciones": [
-        "CONTENIDO"
-      ],
-      "nota": "Escríbeme por mensaje 📩"
+      "tipo": "dm",
+      "palabra": "CONTENIDO",
+      "titulo": "¿Videos de tu menú?",
+      "respuesta": "Te enseño ejemplos 🙌"
     }
   ],
   "planos": [

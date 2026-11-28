@@ -22,11 +22,11 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 3 · 7.5–13.3 s
 - Voz: «Un asistente automático puede preguntarle la zona, el presupuesto y cuándo quiere verla.»
-- Visual: Filtro automático.
+- Visual: Filtro automático. [v2: chat]
 - Personaje: explain, countOnHand, smart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: atardecer
 - Cámara: plano general con empuje lento
-- Gráfico: `trio`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 4 · 13.6–18.0 s
@@ -40,9 +40,9 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 5 · 18.2–23.1 s
 - Voz: «Escríbeme AUTOMATIZAR y te enseño cómo funcionaría con tus propiedades.»
-- Visual: CTA.
+- Visual: CTA. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: atardecer
 - Cámara: plano primer con empuje lento
-- Gráfico: `comentar`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

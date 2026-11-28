@@ -92,14 +92,12 @@
         "heart"
       ],
       "escena": {
-        "tipo": "comentar",
-        "pregunta": "¿Quieres videos con tu voz?",
-        "opciones": [
-          "CONTENIDO"
-        ],
-        "nota": "Escríbeme por mensaje 📩"
+        "tipo": "dm",
+        "palabra": "CONTENIDO",
+        "titulo": "¿Videos con tu voz?",
+        "respuesta": "Te enseño ejemplos 🙌"
       },
-      "visual": "CTA a mensaje."
+      "visual": "CTA a mensaje. [v2: dm]"
     }
   ],
   "portada": {

@@ -62,14 +62,36 @@
         "thumbsUp"
       ],
       "escena": {
-        "tipo": "checklist",
-        "items": [
-          "Precio",
-          "Opciones",
-          "Una pregunta para entenderlo"
-        ]
+        "tipo": "chat",
+        "negocio": "Spa Brisa",
+        "icono": "💆",
+        "badge": "AUTOMÁTICO",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Cuánto cuesta el masaje?",
+            "hora": "4:20 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "¡Hola! 💆 Masaje relajante: RD$2,500 (ejemplo). De 60 o 90 min.",
+            "hora": "4:20 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "¿Es para ti o para regalar?",
+            "hora": "4:20 p. m."
+          }
+        ],
+        "botones": [
+          "Para mí",
+          "Regalo"
+        ],
+        "nota": "Simulación · ejemplo"
       },
-      "visual": "Respuesta automática."
+      "visual": "Respuesta automática. [v2: chat]"
     },
     {
       "plano": "medio",
@@ -101,12 +123,12 @@
         "waveBoth"
       ],
       "escena": {
-        "tipo": "seguir",
-        "usuario": "jorgealmonteia",
-        "titulo": "Compáralo con cómo atiendes hoy",
-        "accion": "guardar"
+        "tipo": "dm",
+        "palabra": "AUTOMATIZAR",
+        "titulo": "¿Así en tu negocio?",
+        "respuesta": "Te muestro cómo quedaría 🙌"
       },
-      "visual": "Guardar."
+      "visual": "Guardar. [v2: dm]"
     }
   ],
   "portada": {

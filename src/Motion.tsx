@@ -28,6 +28,8 @@ export type Escena =
   | { tipo: "calendario"; hasta: number; palabra: string }
   | { tipo: "amanecer"; palabra: string }
   | { tipo: "puzzle"; piezas: string[]; palabra: string }
+  | { tipo: "chat"; negocio: string; icono?: string; mensajes: { de: "cliente" | "negocio"; texto: string; auto?: boolean; hora?: string }[]; botones?: string[]; badge?: string; nota?: string }
+  | { tipo: "dm"; palabra: string; titulo?: string; respuesta?: string }
   | { tipo: "carrera"; a: { etiqueta: string; valor: number }; b: { etiqueta: string; valor: number }; sufijo?: string; titulo?: string; badge?: string; nota?: string };
 export type MotionProps = { lineas: Linea[]; escenas: Escena[]; resaltar: string[]; marca: string; fin: number; tipo?: string };
 
@@ -520,6 +522,111 @@ const EscPuzzle: React.FC<{ e: Extract<Escena, { tipo: "puzzle" }> }> = ({ e }) 
   );
 };
 
+// Demostración de una automatización: chat genérico (sin logos) donde el cliente escribe y el negocio responde solo.
+const ChatTel: React.FC<{ children: React.ReactNode; cabecera: React.ReactNode }> = ({ children, cabecera }) => (
+  <div style={{ width: 640, height: 760, borderRadius: 56, background: "#0B141A", border: "12px solid #2C2C38", position: "relative", overflow: "hidden",
+    boxShadow: "0 40px 120px rgba(43,213,118,.22)", textAlign: "left" }}>
+    <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 140, background: "#1F2C34", display: "flex", alignItems: "flex-end", padding: "0 28px 22px", gap: 18 }}>{cabecera}</div>
+    <div style={{ position: "absolute", top: 150, left: 0, right: 0, bottom: 56, overflow: "hidden", padding: "10px 22px", display: "flex", flexDirection: "column", gap: 16 }}>{children}</div>
+  </div>
+);
+const Puntos: React.FC = () => {
+  const frame = useCurrentFrame();
+  return <div style={{ alignSelf: "flex-start", background: "#202C33", borderRadius: 26, padding: "18px 26px", display: "flex", gap: 10 }}>
+    {[0, 1, 2].map((i) => <div key={i} style={{ width: 16, height: 16, borderRadius: 8, background: "#8696A0", opacity: 0.4 + 0.6 * Math.abs(Math.sin((frame / 6) + i)) }} />)}
+  </div>;
+};
+const Burbuja: React.FC<{ m: { de: "cliente" | "negocio"; texto: string; auto?: boolean; hora?: string }; delay: number }> = ({ m, delay }) => {
+  const p = useSpring(delay, 14, 180);
+  const yo = m.de === "negocio";
+  return (
+    <div style={{ alignSelf: yo ? "flex-end" : "flex-start", maxWidth: 520, background: yo ? "#005C4B" : "#202C33", borderRadius: 26,
+      borderTopRightRadius: yo ? 6 : 26, borderTopLeftRadius: yo ? 26 : 6, padding: "16px 22px 12px", opacity: p,
+      transform: `translateY(${interpolate(p, [0, 1], [40, 0])}px) scale(${interpolate(p, [0, 1], [0.85, 1])})`, transformOrigin: yo ? "right" : "left" }}>
+      {m.auto ? <div style={{ fontSize: 22, fontWeight: 900, color: C.y, marginBottom: 6 }}>⚡ RESPUESTA AUTOMÁTICA</div> : null}
+      <div style={{ fontSize: 38, fontWeight: 700, lineHeight: 1.2, color: "#E9EDEF" }}>{m.texto}</div>
+      <div style={{ fontSize: 20, color: "#8696A0", textAlign: "right", marginTop: 6, fontWeight: 600 }}>{m.hora || ""}{yo ? " ✓✓" : ""}</div>
+    </div>
+  );
+};
+const EscChat: React.FC<{ e: Extract<Escena, { tipo: "chat" }> }> = ({ e }) => {
+  const frame = useCurrentFrame();
+  const inP = useSpring(0);
+  // ritmo: cada mensaje del negocio va precedido de "escribiendo…" (0.5 s)
+  let t = S(0.35); const delays: number[] = []; const typing: [number, number][] = [];
+  e.mensajes.forEach((m, i) => {
+    if (m.de === "negocio" && i > 0) { typing.push([t, t + S(0.5)]); t += S(0.5); }
+    delays.push(t); t += S(m.texto.length > 40 ? 1.0 : 0.75);
+  });
+  const fin = t;
+  const escribiendo = typing.some(([a, b]) => frame >= a && frame < b);
+  const visibles = e.mensajes.map((m, i) => ({ m, d: delays[i] })).filter((x) => frame >= x.d);
+  const alto = (m: { texto: string; auto?: boolean }) => Math.ceil(m.texto.length / 22) * 46 + (m.auto ? 92 : 62) + 16;
+  const usado = visibles.reduce((a, x) => a + alto(x.m), 0) + (e.botones && frame >= fin ? 80 : 0) + (escribiendo ? 70 : 0);
+  const desplazar = Math.max(0, usado - 500);
+  return (
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", opacity: inP, transform: `translateY(${interpolate(inP, [0, 1], [160, 0])}px)` }}>
+      <ChatTel cabecera={<>
+        <div style={{ width: 78, height: 78, borderRadius: 39, background: C.o, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 44 }}>{e.icono || "🏪"}</div>
+        <div><div style={{ fontSize: 36, fontWeight: 900, color: "#E9EDEF", whiteSpace: "nowrap", maxWidth: 300, overflow: "hidden", textOverflow: "ellipsis" }}>{e.negocio}</div>
+          <div style={{ fontSize: 28, fontWeight: 600, color: escribiendo ? C.green : "#8696A0" }}>{escribiendo ? "escribiendo…" : "en línea"}</div></div>
+        {e.badge ? <div style={{ marginLeft: "auto", alignSelf: "center", background: C.o, color: "#1A0A00", fontWeight: 900, fontSize: 22, padding: "8px 16px", borderRadius: 30, whiteSpace: "nowrap" }}>{e.badge}</div> : null}
+      </>}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 16, transform: `translateY(${-desplazar}px)`, transition: "none" }}>
+          {visibles.map((x, i) => <Burbuja key={i} m={x.m} delay={x.d} />)}
+          {escribiendo ? <Puntos /> : null}
+          {e.botones && frame >= fin ? (
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "flex-end" }}>
+              {e.botones.map((b, i) => <Boton key={i} texto={b} delay={fin + S(0.15 * i)} />)}
+            </div>
+          ) : null}
+        </div>
+        {e.nota ? <div style={{ position: "absolute", bottom: 16, left: 0, right: 0, textAlign: "center", fontSize: 24, color: "#8696A0", fontWeight: 700 }}>{e.nota}</div> : null}
+      </ChatTel>
+    </div>
+  );
+};
+const Boton: React.FC<{ texto: string; delay: number }> = ({ texto, delay }) => {
+  const p = useSpring(delay, 12, 200);
+  return <div style={{ border: `3px solid ${C.green}`, color: C.green, borderRadius: 30, padding: "10px 22px", fontSize: 28, fontWeight: 800, transform: `scale(${p})` }}>{texto}</div>;
+};
+
+// Cierre de conversión: la persona escribe la palabra clave por mensaje directo (interfaz genérica, sin logos).
+const EscDm: React.FC<{ e: Extract<Escena, { tipo: "dm" }> }> = ({ e }) => {
+  const frame = useCurrentFrame();
+  const inP = useSpring(0);
+  const escrito = Math.max(0, Math.min(e.palabra.length, Math.floor((frame - S(0.5)) / 2.2)));
+  const enviado = frame >= S(0.6) + e.palabra.length * 2.2 + S(0.35);
+  const tEnvio = S(0.6) + e.palabra.length * 2.2 + S(0.35);
+  const env = useSpring(tEnvio, 12, 200);
+  const resp = useSpring(tEnvio + S(0.9), 14, 180);
+  const pulso = 1 + 0.08 * Math.sin(frame / 4);
+  return (
+    <div style={{ display: "flex", flexDirection: "column", alignItems: "center", opacity: inP, transform: `scale(${interpolate(inP, [0, 1], [0.85, 1])})` }}>
+      <div style={{ fontSize: 58, fontWeight: 900, marginBottom: 26, textAlign: "center" }}>{e.titulo || "Escríbeme por mensaje"}</div>
+      <div style={{ width: 860, borderRadius: 40, background: C.card, border: `3px solid ${C.line}`, padding: "28px 30px", textAlign: "left" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: 16, marginBottom: 22 }}>
+          <div style={{ width: 70, height: 70, borderRadius: 35, background: `linear-gradient(135deg,${C.y},${C.o})` }} />
+          <div style={{ fontSize: 32, fontWeight: 800 }}>Mensaje a <span style={{ color: C.o }}>@jorgealmonteia</span></div>
+        </div>
+        <div style={{ minHeight: 190, display: "flex", flexDirection: "column", gap: 14 }}>
+          {enviado ? <div style={{ alignSelf: "flex-end", background: `linear-gradient(135deg,#7B2FF7,${C.o})`, borderRadius: 30, padding: "16px 30px", fontSize: 46, fontWeight: 900,
+            transform: `scale(${env})`, transformOrigin: "right" }}>{e.palabra}</div> : null}
+          {e.respuesta ? <div style={{ alignSelf: "flex-start", background: "#24242E", borderRadius: 30, padding: "14px 26px", fontSize: 32, fontWeight: 700, opacity: resp,
+            transform: `translateY(${interpolate(resp, [0, 1], [30, 0])}px)` }}>{e.respuesta}</div> : null}
+        </div>
+        <div style={{ marginTop: 18, display: "flex", alignItems: "center", gap: 16 }}>
+          <div style={{ flex: 1, borderRadius: 40, border: `3px solid ${C.line}`, padding: "16px 28px", fontSize: 40, fontWeight: 800, color: enviado ? C.m : C.t }}>
+            {enviado ? "Escribe un mensaje…" : <>{e.palabra.slice(0, escrito)}{Math.floor(frame / 15) % 2 === 0 ? "▍" : ""}</>}
+          </div>
+          <div style={{ width: 84, height: 84, borderRadius: 42, background: C.o, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 44,
+            transform: `scale(${enviado ? 1 : pulso})` }}>➤</div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
 export const Esc: React.FC<{ e: Escena }> = ({ e }) => {
   switch (e.tipo) {
     case "telefono": return <EscTelefono e={e} />;
@@ -541,6 +648,8 @@ export const Esc: React.FC<{ e: Escena }> = ({ e }) => {
     case "calendario": return <EscCalendario e={e} />;
     case "amanecer": return <EscAmanecer e={e} />;
     case "puzzle": return <EscPuzzle e={e} />;
+    case "chat": return <EscChat e={e} />;
+    case "dm": return <EscDm e={e} />;
   }
 };
 

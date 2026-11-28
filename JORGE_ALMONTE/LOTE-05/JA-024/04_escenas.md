@@ -31,18 +31,18 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 4 · 19.3–23.5 s
 - Voz: «¿Cuánto tiempo pierde tu negocio respondiendo las mismas preguntas?»
-- Visual: Pregunta.
+- Visual: Pregunta. [v2: chat]
 - Personaje: thinkUp, skeptic, you (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: clasico
 - Cámara: plano primer con empuje lento
-- Gráfico: `sorpresa`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 5 · 23.8–27.2 s
 - Voz: «Escríbeme AUTOMATIZAR y lo vemos juntos.»
-- Visual: CTA.
+- Visual: CTA. [v2: dm]
 - Personaje: pointFront, explain, heart (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: clasico
 - Cámara: plano primer con empuje lento
-- Gráfico: `comentar`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

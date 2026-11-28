@@ -1,5 +1,5 @@
 # JA-021 — Hoja de escenas
-Formato 1080x1920 · 30 fps · duración 26.86 s · entorno `escenario` · vestuario `blazer`
+Formato 1080x1920 · 30 fps · duración 27.82 s · entorno `escenario` · vestuario `blazer`
 Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 1 · 0.0–3.9 s
@@ -22,11 +22,11 @@ Modalidad: presentador. Iluminación: según el set.
 
 ## Escena 3 · 10.7–18.0 s
 - Voz: «Automático: recibe al momento el precio, las opciones y una pregunta para entender qué necesita.»
-- Visual: Respuesta automática.
+- Visual: Respuesta automática. [v2: chat]
 - Personaje: idea, explain, thumbsUp (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: escenario
 - Cámara: plano general con empuje lento
-- Gráfico: `checklist`
+- Gráfico: `chat`
 - Transición: corte con fundido de la escena superior
 
 ## Escena 4 · 18.2–21.6 s
@@ -38,11 +38,11 @@ Modalidad: presentador. Iluminación: según el set.
 - Gráfico: `trio`
 - Transición: corte con fundido de la escena superior
 
-## Escena 5 · 21.8–25.4 s
-- Voz: «Guarda este video y compáralo con cómo atiendes hoy.»
-- Visual: Guardar.
+## Escena 5 · 21.8–26.4 s
+- Voz: «Escríbeme AUTOMATIZAR y te muestro cómo se vería en tu negocio.»
+- Visual: Guardar. [v2: dm]
 - Personaje: pointFront, heart, waveBoth (gestos al 0 %, 35 % y 70 % de la frase)
 - Lugar: escenario
 - Cámara: plano medio con empuje lento
-- Gráfico: `seguir`
+- Gráfico: `dm`
 - Transición: corte con fundido de la escena superior

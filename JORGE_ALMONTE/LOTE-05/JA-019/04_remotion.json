@@ -59,17 +59,39 @@
       "palabra": "LE ESCRIBE A OTRO"
     },
     {
-      "tipo": "trio",
-      "iconos": [
-        "📍",
-        "💵",
-        "📅"
+      "tipo": "chat",
+      "negocio": "Casa Fácil Inmobiliaria",
+      "icono": "🏠",
+      "badge": "9:04 P. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, ¿sigue disponible la casa?",
+          "hora": "9:04 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Sí! 🏠 ¿En qué zona buscas y cuál es tu presupuesto?",
+          "hora": "9:04 p. m."
+        },
+        {
+          "de": "cliente",
+          "texto": "Santiago, hasta RD$6 millones",
+          "hora": "9:05 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "Perfecto. ¿Qué día te gustaría verla?",
+          "hora": "9:05 p. m."
+        }
       ],
-      "letras": [
-        "ZONA",
-        "PRESUPUESTO",
-        "CITA"
-      ]
+      "botones": [
+        "Sábado",
+        "Domingo"
+      ],
+      "nota": "Simulación · ejemplo"
     },
     {
       "tipo": "antesDespues",
@@ -78,12 +100,10 @@
       "badge": "AUTOMATIZADO"
     },
     {
-      "tipo": "comentar",
-      "pregunta": "¿Lo quieres con tus propiedades?",
-      "opciones": [
-        "AUTOMATIZAR"
-      ],
-      "nota": "Escríbeme por mensaje 📩"
+      "tipo": "dm",
+      "palabra": "AUTOMATIZAR",
+      "titulo": "¿Lo quieres con tus propiedades?",
+      "respuesta": "Te muestro cómo quedaría 🙌"
     }
   ],
   "planos": [
