@@ -88,5 +88,41 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-017",
+    "fecha": "2026-11-29T17:00:27-04:00",
+    "tema": "Videos de tu menú sin grabar",
+    "tipo": "Reel 1 · ALCANCE",
+    "pilar": "Contenido con IA",
+    "gancho": "¿Tu negocio no tiene tiempo para crear contenido?",
+    "duracion_s": 27.73,
+    "enlace": "https://www.instagram.com/reel/DgVvsIQs2TE/",
+    "media_id": "18000122451023120",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
+  },
+  {
+    "id": "JA-016",
+    "fecha": "2026-11-29T17:01:13-04:00",
+    "tema": "No es mi voz grabada (es IA)",
+    "tipo": "Reel 2 · AUTORIDAD",
+    "pilar": "Contenido con IA",
+    "gancho": "¿Y si tus videos hablaran con tu propia voz, sin grabar cada vez?",
+    "duracion_s": 30.77,
+    "enlace": "https://www.instagram.com/reel/DgVvyMTBF9o/",
+    "media_id": "18400944607202283",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
