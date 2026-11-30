@@ -124,5 +124,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-015",
+    "fecha": "2026-11-29T20:56:45-04:00",
+    "tema": "Perdí a la mitad en 3 segundos",
+    "tipo": "Reel 3 · CONVERSIÓN",
+    "pilar": "Contenido con IA",
+    "gancho": "Este error puede arruinar tu video",
+    "duracion_s": 26.41,
+    "enlace": "https://www.instagram.com/reel/DgWKj17BR2y/",
+    "media_id": "18132478144828283",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]

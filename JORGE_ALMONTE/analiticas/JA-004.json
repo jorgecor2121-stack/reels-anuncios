@@ -1,6 +1,47 @@
 {
   "id": "JA-004",
-  "mediciones": {},
+  "mediciones": {
+    "24h": {
+      "consultado_utc": "2026-11-30T00:57:39Z",
+      "horas_desde_publicacion": 32.1,
+      "reales": {
+        "fuente": "Instagram Graph API vía Composio · INSTAGRAM_GET_IG_MEDIA_INSIGHTS (period=lifetime)",
+        "crudo": "JORGE_ALMONTE/analiticas/crudo/JA-004_24h_20261130T005739Z_reel.json",
+        "reproducciones": 147,
+        "alcance": 130,
+        "me_gusta": 1,
+        "comentarios": 0,
+        "compartidos": 0,
+        "guardados": 0,
+        "interacciones_totales": 1,
+        "tiempo_promedio_visto_s": 6.89,
+        "tiempo_total_visto_s": 916.4,
+        "saltos_primeros_3s_pct": 46.8
+      },
+      "calculados": {
+        "nota": "Calculados por este script a partir de los datos reales; no vienen de Instagram.",
+        "retencion_promedio_pct": 13.6,
+        "guardados_por_1000_alcance": 0.0,
+        "compartidos_por_1000_alcance": 0.0,
+        "comentarios_por_1000_alcance": 0.0,
+        "interacciones_por_1000_alcance": 7.7
+      },
+      "no_disponible": {
+        "curva_de_retencion": "La API no la ofrece; se usa retención promedio = tiempo promedio / duración.",
+        "visitas_al_perfil_por_reel": "La API no la ofrece para reels.",
+        "seguidores_por_reel": "La API no la ofrece para reels."
+      },
+      "cuenta_no_atribuible": {
+        "fuente": "Instagram Graph API vía Composio · INSTAGRAM_GET_USER_INSIGHTS (period=day)",
+        "crudo": "JORGE_ALMONTE/analiticas/crudo/JA-004_24h_20261130T005739Z_cuenta.json",
+        "nota": "Métrica de TODA la cuenta en ese periodo. La API no permite atribuir visitas al perfil ni seguidores nuevos a un reel individual: NO es un resultado de este reel.",
+        "visitas_al_perfil": 2,
+        "seguidores_nuevos": 1,
+        "alcance_cuenta": 391,
+        "reproducciones_cuenta": 525
+      }
+    }
+  },
   "reel": {
     "titulo": "Deja de hacerlo todo a mano",
     "tipo": "Reel · protagonista · pilar automatización",
