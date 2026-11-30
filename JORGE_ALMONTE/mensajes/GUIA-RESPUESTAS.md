@@ -63,3 +63,5 @@ Cuando responda a las 3 preguntas, contestar en 2–3 mensajes cortos, sin tecni
 - **Presentación de servicios de Jorge (30-nov-2026):** `guias/servicios/guia-servicios-jorge-almonte.pdf`. Son 5 páginas: videos con tu marca (Jorge los crea, o acompaña para que la persona aprenda), el proceso, mensajes automáticos y "¿Lo vemos aplicado a tu negocio? → QUIERO MI EJEMPLO".
   Enlace: https://raw.githubusercontent.com/jorgecor2121-stack/reels-anuncios/main/guias/servicios/guia-servicios-jorge-almonte.pdf
   Es la guía oficial para quien muestra interés. Solo se envía cuando Jorge lo autorice. Si responden "QUIERO MI EJEMPLO", se escala a Jorge.
+- **Catálogo con precios (30-nov-2026):** `guias/servicios/catalogo-servicios-2026-jorge-almonte.pdf` (fuente: `guias/src/catalogo.html`).
+  **Lo envía solo Jorge, o Claude con su permiso explícito para esa persona.** Las reglas de no dar precios por mensaje siguen vigentes para Claude.

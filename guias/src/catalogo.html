@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Catálogo de servicios 2026 — Jorge Almonte</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  :root { --bg:#0B0B14; --bg2:#17112A; --y:#FFD23F; --o:#FF8A3D; --p:#FF3E7F; --g:#2BD576; --t:#fff; --m:#B9B4D0; --card:rgba(255,255,255,.06); --line:rgba(255,255,255,.12); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Montserrat, sans-serif; color: var(--t); background: var(--bg); }
+  .page { width: 210mm; height: 297mm; padding: 16mm 15mm 18mm; position: relative; overflow: hidden;
+          background: linear-gradient(160deg, var(--bg) 0%, var(--bg2) 100%); page-break-after: always; }
+  .page::before { content:""; position:absolute; width:120mm; height:120mm; border-radius:50%; background:var(--o); filter: blur(70px); opacity:.18; top:-50mm; right:-40mm; }
+  .page > * { position: relative; z-index: 1; }
+  .top { display:flex; justify-content:space-between; font-size:8.5pt; font-weight:800; letter-spacing:1.5px; color:var(--m); margin-bottom:8mm; }
+  .top b { color: var(--y); }
+  .tag { display:inline-block; background:var(--o); color:#1A0A00; font-weight:900; font-size:8.5pt; padding:4px 12px; border-radius:20px; letter-spacing:1.5px; }
+  h1 { font-size: 34pt; font-weight: 900; line-height: 1.02; margin: 5mm 0 4mm; }
+  h2 { font-size: 21pt; font-weight: 900; line-height: 1.1; margin: 0 0 2mm; }
+  h2 .n { color: var(--y); }
+  .sub { font-size: 10.5pt; color: var(--m); line-height: 1.45; margin-bottom: 5mm; }
+  .hl { background: var(--y); color: var(--bg); padding: 0 8px; border-radius: 8px; }
+  .lead { font-size: 12.5pt; line-height: 1.45; color: #E7E3F5; font-weight: 600; }
+  .grid3 { display:grid; grid-template-columns: repeat(3,1fr); gap: 3.5mm; }
+  .grid2 { display:grid; grid-template-columns: repeat(2,1fr); gap: 3.5mm; }
+  .card { background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; padding: 4.5mm; }
+  .card.dest { border-color: var(--y); background: rgba(255,210,63,.07); }
+  .card h3 { font-size: 11pt; font-weight: 900; letter-spacing:.3px; }
+  .price { font-size: 21pt; font-weight: 900; margin-top: 1.5mm; line-height: 1; }
+  .price small { font-size: 9pt; font-weight: 800; color: var(--o); display:block; margin-top: 1.2mm; }
+  .desc { font-size: 8.8pt; color: var(--m); margin: 2mm 0; line-height: 1.4; }
+  ul { list-style: none; }
+  li { font-size: 8.8pt; color: #DCD8EA; line-height: 1.45; padding-left: 13px; position: relative; margin-bottom: .8mm; }
+  li::before { content: "•"; position: absolute; left: 0; color: var(--y); font-weight: 900; }
+  .badge { display:inline-block; font-size:7.5pt; font-weight:900; background:var(--y); color:var(--bg); border-radius:10px; padding:2px 8px; margin-bottom:2mm; }
+  table { width:100%; border-collapse: separate; border-spacing:0; font-size: 9.2pt; border:1.5px solid var(--line); border-radius: 12px; overflow:hidden; }
+  th { background: rgba(255,138,61,.9); color:#1A0A00; text-align:left; padding: 2.6mm 3mm; font-weight: 900; font-size: 8.5pt; letter-spacing: .5px; }
+  td { padding: 2.6mm 3mm; border-top: 1px solid var(--line); color:#E7E3F5; vertical-align: top; }
+  td b { color: #fff; }
+  td.p { font-weight: 900; white-space: nowrap; }
+  td.rd { color: var(--o); font-weight: 800; white-space: nowrap; }
+  .note { font-size: 7.6pt; color: var(--m); line-height: 1.45; margin-top: 2.5mm; }
+  .sect { margin-top: 6mm; }
+  .bar { font-size: 8.5pt; font-weight: 900; letter-spacing: 1.5px; color: var(--y); margin: 0 0 2.5mm; }
+  .chips { display:flex; gap: 2.5mm; flex-wrap: wrap; margin: 5mm 0; }
+  .chip { border:1.5px solid var(--line); border-radius: 30px; padding: 2.2mm 4mm; font-size: 9pt; font-weight: 800; background: var(--card); }
+  .chip i { font-style: normal; color: var(--y); margin-right: 4px; }
+  .niche { display:grid; grid-template-columns: 9mm 1fr; gap: 3mm; align-items:start; padding: 3mm 0; border-top: 1px solid var(--line); }
+  .niche .e { font-size: 17pt; line-height:1; }
+  .niche h4 { font-size: 10pt; font-weight: 900; }
+  .niche p { font-size: 8.6pt; color: var(--m); line-height: 1.4; margin-top: .6mm; }
+  .cta { border: 2px solid var(--y); border-radius: 14px; padding: 5mm; background: rgba(255,210,63,.08); margin-top: 5mm; }
+  .cta h3 { font-size: 14pt; font-weight: 900; }
+  .kw { display:inline-block; background: linear-gradient(135deg,#7B2FF7,var(--o)); color:#fff; font-weight:900; border-radius: 20px; padding: 1.5mm 4mm; font-size: 10pt; margin: 1mm 1.5mm 0 0; }
+  .foot { position: absolute; bottom: 8mm; left: 15mm; right: 15mm; display:flex; justify-content:space-between; font-size: 7.8pt; color: var(--m); font-weight: 700; border-top: 1px solid var(--line); padding-top: 2.5mm; }
+  .rate { display:grid; grid-template-columns: 1.1fr 1fr 1fr; border:1.5px solid var(--line); border-radius: 12px; overflow:hidden; font-size: 8.8pt; }
+  .rate div { padding: 2.8mm 3mm; }
+  .rate .h { background: rgba(255,138,61,.9); color:#1A0A00; font-weight: 900; font-size: 8pt; }
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="page">
+  <div class="top"><span><b>@JORGEALMONTEIA</b> · CATÁLOGO DE SERVICIOS 2026</span><span>LA VEGA · REPÚBLICA DOMINICANA</span></div>
+  <span class="tag">VIDEOS CON IA + MENSAJES AUTOMÁTICOS</span>
+  <h1>Contenido que <span class="hl">trabaja</span><br>por tu negocio.</h1>
+  <p class="lead">Videos con inteligencia artificial, narrados con tu voz y con tu marca, y mensajes automáticos para que ningún cliente se quede sin respuesta, aunque estés atendiendo, cocinando o durmiendo.</p>
+  <div class="chips">
+    <span class="chip"><i>🎬</i>Reels · TikTok · Shorts</span>
+    <span class="chip"><i>🎙️</i>Con tu propia voz, sin grabarte</span>
+    <span class="chip"><i>💬</i>Instagram y WhatsApp</span>
+    <span class="chip"><i>🎓</i>O te enseño a hacerlo</span>
+  </div>
+
+  <div class="sect">
+    <p class="bar">PARA NEGOCIOS COMO EL TUYO</p>
+    <div class="niche"><div class="e">💇‍♀️</div><div><h4>Salones y barberías</h4><p>Citas que llegan a las 10 de la noche y nadie contesta. Videos de antes y después que tu Instagram no tiene tiempo de publicar.</p></div></div>
+    <div class="niche"><div class="e">🎂</div><div><h4>Reposterías y comida</h4><p>"¿Tienen para hoy?" todo el día. Respuesta automática con lo disponible, precios y cómo encargar; el pedido te llega listo.</p></div></div>
+    <div class="niche"><div class="e">👗</div><div><h4>Tiendas de ropa</h4><p>"¿Tienes talla M?" a las 11 p. m. Tallas, precios y cómo pedir, contestados al momento, para no perder la venta con la tienda de al lado.</p></div></div>
+    <div class="niche"><div class="e">🍽️</div><div><h4>Restaurantes</h4><p>Reservas por mensaje sin contestar el teléfono, y videos del menú hechos con las fotos de tus platos.</p></div></div>
+    <div class="niche"><div class="e">🏠</div><div><h4>Inmobiliarias y servicios</h4><p>Cada interesado recibe preguntas de zona, presupuesto y fecha; tú solo atiendes a quien ya está listo.</p></div></div>
+  </div>
+
+  <div class="cta">
+    <h3>👉 ¿Lo vemos aplicado a tu negocio?</h3>
+    <p class="desc" style="font-size:9.5pt;color:#E7E3F5">Escríbeme por Instagram a <b>@jorgealmonteia</b> una de estas palabras:</p>
+    <span class="kw">CONTENIDO</span><span class="kw">AUTOMATIZAR</span><span class="kw">QUIERO MI EJEMPLO</span>
+  </div>
+  <div class="foot"><span>Jorge Almonte · Videos con IA y automatización</span><span>1 / 5</span></div>
+</section>
+
+<!-- 2 · VIDEOS -->
+<section class="page">
+  <div class="top"><span><b>@JORGEALMONTEIA</b> · CATÁLOGO 2026</span><span>TARIFAS DE LANZAMIENTO</span></div>
+  <h2><span class="n">01 ·</span> Producción de videos</h2>
+  <p class="sub">Tú me cuentas de tu negocio; yo convierto la idea en un video vertical listo para tus redes. Gancho en el primer segundo, una sola idea y una invitación clara a escribirte, el mismo formato que ves en mi perfil.</p>
+  <p class="bar">VIDEOS INDIVIDUALES</p>
+  <div class="grid3">
+    <div class="card"><h3>VIDEO EXPRESS</h3><div class="price">US$25<small>RD$1,500</small></div>
+      <p class="desc">Para comunicar una oferta o idea sencilla.</p>
+      <ul><li>15 a 30 segundos</li><li>Texto o idea que tú me das</li><li>Edición vertical, subtítulos y música</li><li>1 ajuste sencillo</li></ul></div>
+    <div class="card dest"><span class="badge">EL MÁS PEDIDO</span><h3>VIDEO PROFESIONAL</h3><div class="price">US$40<small>RD$2,400</small></div>
+      <p class="desc">Para presentar servicios, productos o promociones.</p>
+      <ul><li>30 a 45 segundos</li><li>Gancho y guion breve</li><li>Narración con tu voz (autorizada) o voz IA</li><li>Animación, subtítulos y edición</li><li>1 ronda de ajustes</li></ul></div>
+    <div class="card"><h3>VIDEO PREMIUM</h3><div class="price">US$60<small>RD$3,600</small></div>
+      <p class="desc">Presentación comercial con más detalle visual.</p>
+      <ul><li>Hasta 60 segundos</li><li>Guion, estructura y llamado a la acción</li><li>Escenas IA y estilo visual de tu marca</li><li>Narración, música y edición cuidada</li><li>Hasta 2 rondas de ajustes</li></ul></div>
+  </div>
+
+  <div class="sect">
+    <p class="bar">PLANES MENSUALES DE CONTENIDO</p>
+    <table>
+      <tr><th>PLAN</th><th>ENTREGABLES</th><th>US$ / MES</th><th>RD$ / MES</th></tr>
+      <tr><td><b>STARTER</b></td><td>4 videos al mes · 1 por semana</td><td class="p">$120</td><td class="rd">RD$7,200</td></tr>
+      <tr><td><b>CRECIMIENTO</b></td><td>8 videos al mes · 2 por semana</td><td class="p">$220</td><td class="rd">RD$13,200</td></tr>
+      <tr><td><b>PROFESIONAL</b></td><td>12 videos al mes · 3 por semana</td><td class="p">$300</td><td class="rd">RD$18,000</td></tr>
+    </table>
+    <p class="note">Incluido en los planes: videos verticales de hasta 45 segundos, guion breve, subtítulos, música, identidad visual básica y 1 ronda de ajustes por video. La publicación, la grabación presencial, los anuncios pagados y las versiones adicionales se cotizan aparte.<br>
+    Las escenas complejas, los personajes animados personalizados (como el mío), los videos de más de 60 segundos o las varias versiones para campañas requieren cotización personalizada.</p>
+  </div>
+
+  <div class="card" style="margin-top:5mm">
+    <h3>🎙️ Tu voz, sin grabarte cada vez</h3>
+    <p class="desc" style="margin-bottom:0">Para narrar con tu propia voz se necesita una grabación inicial corta y tu autorización por escrito. Después, cada video nuevo sale con tu voz sin micrófono ni repetir tomas. Solo se usa tu voz o una voz con permiso de su dueño.</p>
+  </div>
+  <div class="foot"><span>Jorge Almonte · @jorgealmonteia</span><span>2 / 5</span></div>
+</section>
+
+<!-- 3 · APRENDE + AUTOMATIZACIÓN -->
+<section class="page">
+  <div class="top"><span><b>@JORGEALMONTEIA</b> · CATÁLOGO 2026</span><span>TARIFAS DE LANZAMIENTO</span></div>
+  <h2><span class="n">02 ·</span> Aprende a crear tus videos</h2>
+  <p class="sub">Para el negocio o profesional que prefiere aprender el proceso y producir su contenido por su cuenta.</p>
+  <div class="grid2">
+    <div class="card"><h3>ASESORÍA INDIVIDUAL</h3><div class="price">US$45<small>RD$2,700</small></div>
+      <p class="desc">Sesión personalizada de 90 minutos.</p>
+      <ul><li>Revisión de tu idea y del objetivo del negocio</li><li>Recorrido por herramientas de creación</li><li>Práctica guiada para producir un video</li><li>Recomendaciones para seguir practicando</li></ul></div>
+    <div class="card dest"><h3>PROGRAMA DE 3 SESIONES</h3><div class="price">US$99<small>RD$6,000</small></div>
+      <p class="desc">Acompañamiento para aprender paso a paso.</p>
+      <ul><li>Planificación y escritura de guiones</li><li>Creación de voz y recursos visuales</li><li>Edición, subtítulos y exportación</li><li>Ejercicios y una plantilla reutilizable</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:3.5mm"><h3>CONFIGURACIÓN INICIAL DE HERRAMIENTAS Y PLANTILLA · <span style="color:var(--y)">US$65</span> <span style="color:var(--o)">RD$3,900</span></h3>
+    <p class="desc" style="margin-bottom:0">Te dejo listo un punto de partida para practicar: configuración básica de una herramienta, una plantilla de guion o estilo visual y orientación para guardar y reutilizar tus recursos.</p></div>
+
+  <h2 class="sect"><span class="n">03 ·</span> Automatización de mensajes</h2>
+  <p class="sub">Responde preguntas frecuentes, orienta cada consulta y ordena tus contactos. No reemplaza tu atención: hace que cada cliente llegue a ti con lo que necesita.</p>
+  <table>
+    <tr><th>SERVICIO</th><th>QUÉ INCLUYE</th><th>US$</th><th>RD$</th></tr>
+    <tr><td><b>Instagram DM básico</b></td><td>1 flujo de comentario a mensaje o palabra clave (como "Comenta VIDEO"), mensaje inicial, enlace o llamada a la acción y prueba del recorrido.</td><td class="p">$85</td><td class="rd">5,100</td></tr>
+    <tr><td><b>WhatsApp Business básico</b></td><td>Perfil, bienvenida y ausencia, respuestas rápidas, etiquetas y organización de consultas.</td><td class="p">$50</td><td class="rd">3,000</td></tr>
+    <tr><td><b>Instagram + WhatsApp</b></td><td>Hasta 2 flujos en total, preguntas frecuentes, captura de datos básicos y paso a una persona.</td><td class="p">$175</td><td class="rd">10,500</td></tr>
+    <tr><td><b>Sistema avanzado multicanal</b></td><td>Hasta 5 flujos, etiquetas, clasificación de prospectos, rutas de atención, lógica condicional y pruebas.</td><td class="p">$275</td><td class="rd">16,500</td></tr>
+    <tr><td><b>Mantenimiento mensual</b></td><td>Revisión del sistema y hasta 3 ajustes pequeños en flujos existentes. No incluye automatizaciones nuevas.</td><td class="p">$45</td><td class="rd">2,700</td></tr>
+  </table>
+  <p class="note">Los flujos de Instagram requieren una cuenta profesional con los permisos y conexiones necesarios. Meta aplica ventanas y reglas de mensajería: no se envían mensajes masivos ni no solicitados. En WhatsApp, la automatización avanzada puede requerir plataforma o API con cargos por uso. Suscripciones, consumo de IA y cargos de terceros se pagan aparte.</p>
+  <div class="foot"><span>Jorge Almonte · @jorgealmonteia</span><span>3 / 5</span></div>
+</section>
+
+<!-- 4 · PAQUETES + CÓMO TRABAJAMOS -->
+<section class="page">
+  <div class="top"><span><b>@JORGEALMONTEIA</b> · CATÁLOGO 2026</span><span>TARIFAS DE LANZAMIENTO</span></div>
+  <h2><span class="n">04 ·</span> Paquetes combinados</h2>
+  <p class="sub">Para negocios que quieren publicar contenido y atender mejor a sus clientes al mismo tiempo.</p>
+  <div class="grid2">
+    <div class="card"><h3>CONTENIDO + INSTAGRAM</h3><div class="price">US$180<small>RD$10,800 · primer mes</small></div>
+      <ul style="margin-top:2mm"><li>4 videos para redes sociales</li><li>1 flujo de comentario a mensaje o palabra clave</li><li>Mensaje inicial con enlace o llamada a la acción</li><li>Desde el 2.º mes: videos US$120 / RD$7,200; mantenimiento opcional US$45</li></ul></div>
+    <div class="card dest"><span class="badge">PRESENCIA COMPLETA</span><h3>PRESENCIA 360</h3><div class="price">US$349<small>RD$21,000 · primer mes</small></div>
+      <ul style="margin-top:2mm"><li>8 videos para redes sociales</li><li>1 flujo de Instagram y 1 flujo de WhatsApp</li><li>Preguntas frecuentes y captura de consultas</li><li>Desde el 2.º mes: videos US$220; mantenimiento opcional US$45</li></ul></div>
+  </div>
+
+  <h2 class="sect"><span class="n">05 ·</span> Cómo trabajamos</h2>
+  <table>
+    <tr><td style="width:34%"><b>1. Conocemos tu negocio</b></td><td>Me cuentas qué vendes, a quién quieres llegar y qué preguntas te hacen más.</td></tr>
+    <tr><td><b>2. Definimos el plan</b></td><td>Acordamos cantidad de videos, estilo, canal y automatizaciones.</td></tr>
+    <tr><td><b>3. Creo y configuro</b></td><td>Guiones, voz, animación, mensajes y flujos según lo contratado.</td></tr>
+    <tr><td><b>4. Revisas y aprobamos</b></td><td>Validas el contenido y probamos las respuestas antes de entregar o activar.</td></tr>
+  </table>
+
+  <h2 class="sect"><span class="n">06 ·</span> Condiciones claras</h2>
+  <ul style="margin-top:2mm">
+    <li><b style="color:#fff">Reserva:</b> los proyectos individuales y las configuraciones empiezan con 50 % de anticipo; el balance se paga antes de entregar o activar. Los planes mensuales se pagan por adelantado.</li>
+    <li><b style="color:#fff">Ajustes:</b> cada paquete incluye las rondas indicadas. Los cambios de idea, de guion aprobado o de formato después de producir pueden cotizarse aparte.</li>
+    <li><b style="color:#fff">Materiales:</b> tú facilitas logo, datos correctos, fotos y los permisos de uso de imágenes y voces. Solo se clona o usa una voz con autorización de su titular.</li>
+    <li><b style="color:#fff">Costos externos:</b> suscripciones de plataformas, créditos de IA, anuncios, licencias especiales y cargos de mensajería los paga el cliente.</li>
+    <li><b style="color:#fff">Resultados:</b> entrego producción y configuración según lo acordado; no se garantizan ventas, seguidores ni una cantidad específica de consultas.</li>
+  </ul>
+  <div class="foot"><span>Jorge Almonte · @jorgealmonteia</span><span>4 / 5</span></div>
+</section>
+
+<!-- 5 · PRECIOS RD + CIERRE -->
+<section class="page">
+  <div class="top"><span><b>@JORGEALMONTEIA</b> · CATÁLOGO 2026</span><span>LA VEGA · REPÚBLICA DOMINICANA</span></div>
+  <h2>Precios en <span class="hl">US$</span> y en <span class="hl">RD$</span></h2>
+  <p class="sub">Tarifas de lanzamiento. En República Dominicana puedes pagar en pesos con la tasa de referencia de este catálogo.</p>
+  <div class="rate">
+    <div class="h">TASA DE REFERENCIA</div><div class="h">US$1 = RD$60.16</div><div class="h">FECHA</div>
+    <div>Conversión estimada</div><div><b>30 de noviembre de 2026</b></div><div>Redondeo a RD$100</div>
+  </div>
+  <p class="note">Los precios en pesos están redondeados y pueden actualizarse si cambia la tasa. Precios de lanzamiento sujetos al alcance y a la disponibilidad.</p>
+
+  <div class="sect">
+    <p class="bar">ANTES DE DECIDIR</p>
+    <div class="grid2">
+      <div class="card"><h3>👀 Mira cómo trabajo</h3><p class="desc" style="margin-bottom:0">Todos los reels de <b>@jorgealmonteia</b> están hechos con este proceso: mi personaje, mi voz clonada, subtítulos y demostraciones de mensajes automáticos.</p></div>
+      <div class="card dest"><h3>🎁 Pide tu ejemplo</h3><p class="desc" style="margin-bottom:0">Te preparo una idea de video aplicada a tu negocio y te digo qué mensajes automáticos te ayudarían.</p></div>
+    </div>
+  </div>
+
+  <div class="sect">
+    <p class="bar">PARA EMPEZAR, CUÉNTAME</p>
+    <ul>
+      <li>Nombre del negocio y qué vendes.</li>
+      <li>A qué tipo de cliente quieres llegar.</li>
+      <li>En qué redes publicas y por dónde te escriben más (Instagram o WhatsApp).</li>
+      <li>Las 3 preguntas que más te repiten y tu horario.</li>
+      <li>Si tienes logo, colores, fotos o un estilo que te guste.</li>
+      <li>Si quieres usar tu voz: una muestra y tu autorización.</li>
+    </ul>
+  </div>
+
+  <div class="cta" style="margin-top:7mm">
+    <h3>¿Listo para que tu negocio se vea y atienda mejor?</h3>
+    <p class="desc" style="font-size:9.5pt;color:#E7E3F5">Escríbeme por Instagram a <b>@jorgealmonteia</b>:</p>
+    <span class="kw">CONTENIDO</span> <span style="font-size:8.5pt;color:var(--m)">→ videos</span>&nbsp;&nbsp;
+    <span class="kw">AUTOMATIZAR</span> <span style="font-size:8.5pt;color:var(--m)">→ mensajes</span>&nbsp;&nbsp;
+    <span class="kw">QUIERO MI EJEMPLO</span>
+    <p class="note" style="margin-top:3mm">Jorge Almonte · Videos con IA y automatización · La Vega, República Dominicana</p>
+  </div>
+  <div class="foot"><span>Jorge Almonte · @jorgealmonteia</span><span>5 / 5</span></div>
+</section>
+</body>
+</html>
