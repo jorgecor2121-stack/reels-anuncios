@@ -65,3 +65,6 @@ Cuando responda a las 3 preguntas, contestar en 2–3 mensajes cortos, sin tecni
   Es la guía oficial para quien muestra interés. Solo se envía cuando Jorge lo autorice. Si responden "QUIERO MI EJEMPLO", se escala a Jorge.
 - **Catálogo con precios (30-nov-2026):** `guias/servicios/catalogo-servicios-2026-jorge-almonte.pdf` (fuente: `guias/src/catalogo.html`).
   **Lo envía solo Jorge, o Claude con su permiso explícito para esa persona.** Las reglas de no dar precios por mensaje siguen vigentes para Claude.
+- **Guía corta AUTOMATIZAR (30-nov-2026):** `guias/guia-automatizar.pdf`, con portada en `guias/portada-automatizar.png`. Son 5 páginas: lo que se pierde al contestar tarde, cómo funciona en 4 pasos, lo que casi nadie dice (sin detalles técnicos) y la oferta con «QUIERO MI EJEMPLO».
+  Enlace: https://raw.githubusercontent.com/jorgecor2121-stack/reels-anuncios/main/guias/guia-automatizar.pdf
+  Solo se envía cuando Jorge lo diga. Si responden "QUIERO MI EJEMPLO", se escala a Jorge.
