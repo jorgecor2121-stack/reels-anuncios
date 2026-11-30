@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía rápida — Videos con tu voz, sin grabarte</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  :root { --bg:#0B0B14; --bg2:#1A1030; --y:#FFD23F; --p:#FF3E7F; --t:#fff; --m:#B9B4D0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Montserrat, sans-serif; color: var(--t); background: var(--bg); }
+  .page { width: 1080px; height: 1350px; padding: 110px 100px; position: relative; overflow: hidden;
+          background: linear-gradient(150deg, var(--bg) 0%, var(--bg2) 100%); page-break-after: always; }
+  .page::before { content:""; position:absolute; width:700px; height:700px; border-radius:50%; background:var(--p);
+          filter: blur(160px); opacity:.25; top:-250px; left:-250px; }
+  .page::after { content:""; position:absolute; width:700px; height:700px; border-radius:50%; background:var(--y);
+          filter: blur(160px); opacity:.18; bottom:-300px; right:-250px; }
+  .page > * { position: relative; z-index: 1; }
+  .tag { display:inline-block; background:var(--p); color:#fff; font-weight:800; font-size:26px; padding:10px 24px; border-radius:40px; letter-spacing:2px; }
+  h1 { font-size: 112px; font-weight: 900; line-height: 1.02; margin-top: 50px; }
+  h2 { font-size: 66px; font-weight: 900; line-height: 1.08; margin: 30px 0 40px; }
+  .hl { background: var(--y); color: var(--bg); padding: 0 18px; border-radius: 14px; }
+  p, li { font-size: 34px; line-height: 1.5; color: var(--m); font-weight: 500; }
+  p b, li b { color: var(--t); font-weight: 800; }
+  .big { font-size: 44px; color: var(--t); font-weight: 700; line-height: 1.35; }
+  .card { background: rgba(255,255,255,.07); border: 3px solid rgba(255,255,255,.12); border-radius: 32px; padding: 36px 40px; margin-bottom: 28px; }
+  .card.y { border-color: var(--y); }
+  .card.p { border-color: var(--p); }
+  .card h3 { font-size: 38px; font-weight: 900; margin-bottom: 12px; }
+  .card.y h3 { color: var(--y); } .card.p h3 { color: var(--p); }
+  .num { font-size: 200px; font-weight: 900; color: var(--y); line-height: 1; }
+  ol.tpl { list-style: none; counter-reset: c; }
+  ol.tpl li { counter-increment: c; background: rgba(255,255,255,.06); border-radius: 22px; padding: 20px 28px 20px 96px; margin-bottom: 16px; position: relative; font-size: 31px; color: var(--t); font-weight: 600; }
+  ol.tpl li::before { content: counter(c); position: absolute; left: 26px; top: 14px; font-size: 44px; font-weight: 900; color: var(--y); }
+  .check li { list-style: none; padding-left: 70px; position: relative; margin-bottom: 26px; }
+  .check li::before { content: "☐"; position: absolute; left: 0; top: -6px; font-size: 48px; color: var(--y); }
+  .ba { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  .foot { position: absolute; bottom: 70px; left: 100px; right: 100px; display: flex; justify-content: space-between; font-size: 26px; color: var(--m); font-weight: 700; }
+  .compacta .card { padding: 26px 34px; margin-bottom: 20px; }
+  .compacta .card p { font-size: 30px; line-height: 1.4; }
+  .compacta h2 { margin-bottom: 28px; }
+</style>
+</head>
+<body>
+<section class="page">
+  <span class="tag">GUÍA RÁPIDA</span>
+  <h1>Videos con <span class="hl">tu voz</span>, sin grabarte</h1>
+  <p class="big" style="margin-top:60px">Cómo se hacen los videos que ves en mi perfil: narrados con mi propia voz, sin micrófono y sin repetir tomas.</p>
+  <div style="margin-top:80px">
+    <p>✅ Cómo funciona, en 4 pasos</p>
+    <p>✅ Lo que casi nadie te dice</p>
+    <p>✅ Cómo aprender a hacerlo tú</p>
+  </div>
+  <div class="foot"><span>@jorgealmonteia</span><span>1 / 4</span></div>
+</section>
+
+<section class="page">
+  <span class="tag">ASÍ FUNCIONA</span>
+  <h2>4 pasos, de la idea al <span class="hl">video</span></h2>
+  <ol class="tpl">
+    <li><b>Tu voz, una sola vez.</b> Una grabación corta tuya leyendo un texto. Con eso la IA aprende cómo suenas.</li>
+    <li><b>El guion.</b> Lo que quieres decir, en 20 a 30 segundos: un problema, una idea, una invitación.</li>
+    <li><b>La IA lo narra.</b> Escribes el texto y sale con tu voz. Si algo no te gusta, cambias una palabra, no repites la grabación.</li>
+    <li><b>El video.</b> Animación, subtítulos y música encima de tu voz. Lo revisas y se publica.</li>
+  </ol>
+  <p style="margin-top:30px">Solo se usa <b>tu propia voz</b>, o una voz con permiso por escrito de su dueño.</p>
+  <div class="foot"><span>@jorgealmonteia</span><span>2 / 4</span></div>
+</section>
+
+<section class="page compacta">
+  <span class="tag">LO QUE CASI NADIE TE DICE</span>
+  <h2>La IA no hace el video <span class="hl">bueno</span> por ti</h2>
+  <div class="card y"><h3>Los primeros 3 segundos</h3><p>En mi cuenta, la mitad de la gente se iba antes del segundo 3. Lo que cambió el resultado no fue la voz: fue <b>cómo empieza</b> el video.</p></div>
+  <div class="card p"><h3>El texto que lee la IA</h3><p>Un guion escrito "para leer" suena robótico aunque sea tu voz. Hay una forma de escribir <b>para que suene hablado</b>.</p></div>
+  <div class="card y"><h3>La calidad de tu grabación</h3><p>Lo que grabes al principio define cómo sonará todo después. Hay detalles sencillos que <b>hacen la diferencia</b>.</p></div>
+  <div class="foot"><span>@jorgealmonteia</span><span>3 / 4</span></div>
+</section>
+
+<section class="page">
+  <span class="tag">TU TURNO</span>
+  <h2>¿Quieres aprender a <span class="hl">hacerlo tú</span>?</h2>
+  <p class="big">Te puedo enseñar el proceso completo, paso a paso:</p>
+  <div style="margin-top:40px">
+    <p>🎙️ Cómo preparar tu voz para que suene natural</p>
+    <p>✍️ Cómo escribir guiones que la gente escucha hasta el final</p>
+    <p>🎬 Cómo convertirlo en video con animación y subtítulos</p>
+    <p>📅 Cómo dejar listos los videos de toda la semana</p>
+  </div>
+  <div class="card y" style="margin-top:60px"><h3>👉 Respóndeme por mensaje</h3><p>Escríbeme <b>"QUIERO APRENDER"</b> y te cuento cómo lo hacemos.</p></div>
+  <div class="foot"><span>@jorgealmonteia</span><span>4 / 4</span></div>
+</section>
+</body>
+</html>
