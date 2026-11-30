@@ -160,5 +160,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-021",
+    "fecha": "2026-11-30T15:09:43-04:00",
+    "tema": "Manual vs. automático",
+    "tipo": "Reel 2 · AUTORIDAD",
+    "pilar": "Automatización",
+    "gancho": "Mismo cliente, mismo mensaje. Mira la diferencia.",
+    "duracion_s": 27.83,
+    "enlace": "https://www.instagram.com/reel/DgYHzflIy0x/",
+    "media_id": "18291470758290930",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
