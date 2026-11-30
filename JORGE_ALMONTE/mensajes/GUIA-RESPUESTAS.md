@@ -59,4 +59,4 @@ Cuando responda a las 3 preguntas, contestar en 2–3 mensajes cortos, sin tecni
 ## Si Jorge ya escribió a mano en la conversación (regla del 30-nov-2026)
 - **No responder nada.** Si la persona contesta, **avisar a Jorge antes**: notificación al celular y resumen en la sesión con @usuario, qué escribió y una sugerencia de respuesta. Jorge decide.
 - Guía corta para quien quiere aprender a hacer videos con su voz: `guias/guia-videos-voz.pdf`. La portada para la tarjeta del mensaje está en `guias/portada-videos-voz.png`.
-  Cuenta el proceso sin los detalles técnicos y termina invitando a escribir "QUIERO APRENDER". Solo se envía cuando Jorge lo diga.
+  Cuenta el proceso sin los detalles técnicos y termina ofreciendo el servicio y un video de ejemplo: «Respóndeme "QUIERO MI EJEMPLO"». Si responden eso, escalar a Jorge. Solo se envía cuando Jorge lo diga.
