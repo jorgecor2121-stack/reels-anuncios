@@ -60,3 +60,6 @@ Cuando responda a las 3 preguntas, contestar en 2–3 mensajes cortos, sin tecni
 - **No responder nada.** Si la persona contesta, **avisar a Jorge antes**: notificación al celular y resumen en la sesión con @usuario, qué escribió y una sugerencia de respuesta. Jorge decide.
 - Guía corta para quien quiere aprender a hacer videos con su voz: `guias/guia-videos-voz.pdf`. La portada para la tarjeta del mensaje está en `guias/portada-videos-voz.png`.
   Cuenta el proceso sin los detalles técnicos y termina ofreciendo el servicio y un video de ejemplo: «Respóndeme "QUIERO MI EJEMPLO"». Si responden eso, escalar a Jorge. Solo se envía cuando Jorge lo diga.
+- **Presentación de servicios de Jorge (30-nov-2026):** `guias/servicios/guia-servicios-jorge-almonte.pdf`. Son 5 páginas: videos con tu marca (Jorge los crea, o acompaña para que la persona aprenda), el proceso, mensajes automáticos y "¿Lo vemos aplicado a tu negocio? → QUIERO MI EJEMPLO".
+  Enlace: https://raw.githubusercontent.com/jorgecor2121-stack/reels-anuncios/main/guias/servicios/guia-servicios-jorge-almonte.pdf
+  Es la guía oficial para quien muestra interés. Solo se envía cuando Jorge lo autorice. Si responden "QUIERO MI EJEMPLO", se escala a Jorge.
