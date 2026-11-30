@@ -10,6 +10,7 @@ import { StudioSunset } from "./scenes/StudioSunset";
 import { StudioCafe } from "./scenes/StudioCafe";
 import { StudioBoutique } from "./scenes/StudioBoutique";
 import { StudioEscenario } from "./scenes/StudioEscenario";
+import { StudioLetras } from "./scenes/StudioLetras";
 import { OutfitProvider, Vestimenta } from "./avatar2d/outfit";
 import { poseAtFrame, Segment } from "./avatar2d/timeline";
 import { mouthAt, speechDuration } from "./avatar2d/lipsync";
@@ -23,7 +24,7 @@ const BAJAR = 330; // cuánto se baja el estudio para dejar arriba el espacio de
 export type AvatarMotionProps = MotionProps & {
   audio: string; // narración en public/ (solo para mover la boca; el audio se mezcla aparte)
   gestos: Segment[]; // poses del avatar por segundo
-  entorno?: "clasico" | "neon" | "atardecer" | "cafe" | "boutique" | "escenario";
+  entorno?: "clasico" | "neon" | "atardecer" | "cafe" | "boutique" | "escenario" | "letras";
   vestimenta?: Vestimenta;
   escalaEscena?: number; // tamaño de las escenas de arriba (0.6 por defecto)
   // Datos que aparecen flotando a los lados del avatar mientras hablas
@@ -148,6 +149,8 @@ const Personaje: React.FC<{ p: AvatarMotionProps }> = ({ p }) => {
           : ent === "atardecer" ? <StudioSunset pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} />
           : ent === "cafe" ? <StudioCafe pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} />
           : ent === "escenario" ? <StudioEscenario pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} />
+          : ent === "letras" ? <StudioLetras pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)}
+              texto={p.lineas[Math.max(0, li)]?.text} idx={Math.max(0, li)} enFrase={li >= 0 ? frame - Math.round(p.lineas[li].start * fps) : 99} />
           : ent === "boutique" ? <StudioBoutique pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} />
           : <Studio pose={pose} glow={glow} />}
       </OutfitProvider>
@@ -212,7 +215,7 @@ export const ReelAvatarMotion: React.FC<AvatarMotionProps> = (p) => {
       {(p.reacciones ?? []).map((r, i) => <Reaccion key={i} r={r} />)}
       {(p.chips ?? []).map((c, i) => <Chip key={i} c={c} i={i} />)}
       {/* oscurece arriba para que las escenas se lean */}
-      <AbsoluteFill style={{ background: e === "escenario" ? "linear-gradient(180deg, rgba(6,11,34,1) 0%, rgba(6,11,34,.92) 32%, rgba(6,11,34,0) 46%)" : e === "boutique" ? (p.arriba ? "linear-gradient(180deg, rgba(58,30,36,1) 0%, rgba(58,30,36,.92) 26%, rgba(58,30,36,0) 38%)" : "linear-gradient(180deg, rgba(58,30,36,1) 0%, rgba(58,30,36,.92) 32%, rgba(58,30,36,0) 48%)") : e === "cafe" ? "linear-gradient(180deg, rgba(30,16,10,1) 0%, rgba(30,16,10,.92) 32%, rgba(30,16,10,0) 48%)" : e === "atardecer" ? "linear-gradient(180deg, rgba(26,18,32,1) 0%, rgba(26,18,32,.92) 32%, rgba(26,18,32,0) 48%)" : e === "neon" ? "linear-gradient(180deg, rgba(7,6,15,1) 0%, rgba(7,6,15,.92) 32%, rgba(7,6,15,0) 50%)" : "linear-gradient(180deg, rgba(10,5,3,1) 0%, rgba(10,5,3,.9) 32%, rgba(10,5,3,0) 50%)" }} />
+      <AbsoluteFill style={{ background: e === "letras" ? "linear-gradient(180deg, rgba(10,8,6,.96) 0%, rgba(10,8,6,.88) 30%, rgba(10,8,6,0) 43%)" : e === "escenario" ? "linear-gradient(180deg, rgba(6,11,34,1) 0%, rgba(6,11,34,.92) 32%, rgba(6,11,34,0) 46%)" : e === "boutique" ? (p.arriba ? "linear-gradient(180deg, rgba(58,30,36,1) 0%, rgba(58,30,36,.92) 26%, rgba(58,30,36,0) 38%)" : "linear-gradient(180deg, rgba(58,30,36,1) 0%, rgba(58,30,36,.92) 32%, rgba(58,30,36,0) 48%)") : e === "cafe" ? "linear-gradient(180deg, rgba(30,16,10,1) 0%, rgba(30,16,10,.92) 32%, rgba(30,16,10,0) 48%)" : e === "atardecer" ? "linear-gradient(180deg, rgba(26,18,32,1) 0%, rgba(26,18,32,.92) 32%, rgba(26,18,32,0) 48%)" : e === "neon" ? "linear-gradient(180deg, rgba(7,6,15,1) 0%, rgba(7,6,15,.92) 32%, rgba(7,6,15,0) 50%)" : "linear-gradient(180deg, rgba(10,5,3,1) 0%, rgba(10,5,3,.9) 32%, rgba(10,5,3,0) 50%)" }} />
       {/* barra de progreso + marca */}
       <div style={{ position: "absolute", top: 110, left: 90, right: 90, height: 8, borderRadius: 4, background: "rgba(255,255,255,.12)" }}>
         <div style={{ width: `${Math.min(1, t / p.fin) * 100}%`, height: "100%", borderRadius: 4, background: "linear-gradient(90deg,#FF8A3D,#FFD23F)" }} />
@@ -226,7 +229,7 @@ export const ReelAvatarMotion: React.FC<AvatarMotionProps> = (p) => {
       </div>
       {p.gancho ? <Gancho g={p.gancho} /> : null}
       {/* subtítulos entre la escena y la cabeza */}
-      <div style={{ position: "absolute", top: p.cine ? 1620 : p.arriba || e === "escenario" ? 1690 : 850, left: 30, right: 30, textAlign: "center", ...(p.cine || p.arriba || e === "escenario" ? { background: "rgba(40,18,24,.82)", borderRadius: 28, padding: "14px 10px" } : {}) }}><Subs p={p} t={t} ws={ws} /></div>
+      <div style={{ position: "absolute", top: p.cine ? 1620 : p.arriba || e === "escenario" || e === "letras" ? 1690 : 850, left: 30, right: 30, textAlign: "center", ...(p.cine || p.arriba || e === "escenario" || e === "letras" ? { background: "rgba(40,18,24,.82)", borderRadius: 28, padding: "14px 10px" } : {}) }}><Subs p={p} t={t} ws={ws} /></div>
       {p.cine ? <Cine p={p} t={t} /> : null}
     </AbsoluteFill>
   );

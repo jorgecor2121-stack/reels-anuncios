@@ -1,6 +1,6 @@
 {
   "modalidad": "presentador",
-  "entorno": "clasico",
+  "entorno": "letras",
   "vestimenta": "polo",
   "resaltar": [
     "mitad",
@@ -95,10 +95,12 @@
         "waveBoth"
       ],
       "escena": {
-        "tipo": "dm",
-        "palabra": "CONTENIDO",
-        "titulo": "¿Videos así para tu negocio?",
-        "respuesta": "Te explico cómo 🙌"
+        "tipo": "comentar",
+        "pregunta": "¿Quieres videos así para tu negocio?",
+        "opciones": [
+          "VIDEO"
+        ],
+        "nota": "Comenta y te escribo por mensaje 📩"
       },
       "visual": "Tarjeta Guardar."
     }

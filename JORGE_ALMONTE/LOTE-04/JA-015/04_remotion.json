@@ -1,6 +1,6 @@
 {
   "tipo": "avatar",
-  "entorno": "clasico",
+  "entorno": "letras",
   "vestimenta": "polo",
   "escalaEscena": 0.78,
   "marca": "@jorgealmonteia",
@@ -27,12 +27,12 @@
       "duration": 4.989
     },
     {
-      "text": "¿Quieres videos como estos para tu negocio? Escríbeme CONTENIDO por mensaje y te explico cómo.",
+      "text": "¿Quieres videos así para tu negocio? Comenta VIDEO y te escribo para explicarte cómo.",
       "start": 19.113,
-      "duration": 5.878
+      "duration": 5.799
     }
   ],
-  "fin": 26.41,
+  "fin": 26.33,
   "resaltar": [
     "mitad",
     "tres",
@@ -83,10 +83,12 @@
       "badge": "LA CORRECCIÓN"
     },
     {
-      "tipo": "dm",
-      "palabra": "CONTENIDO",
-      "titulo": "¿Videos así para tu negocio?",
-      "respuesta": "Te explico cómo 🙌"
+      "tipo": "comentar",
+      "pregunta": "¿Quieres videos así para tu negocio?",
+      "opciones": [
+        "VIDEO"
+      ],
+      "nota": "Comenta y te escribo por mensaje 📩"
     }
   ],
   "planos": [
@@ -150,11 +152,11 @@
       "pose": "pointFront"
     },
     {
-      "start": 21.17,
+      "start": 21.14,
       "pose": "heart"
     },
     {
-      "start": 23.23,
+      "start": 23.17,
       "pose": "waveBoth"
     }
   ],
