@@ -196,5 +196,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-020",
+    "fecha": "2026-12-01T10:26:53-04:00",
+    "tema": "¿Te da pena grabarte?",
+    "tipo": "Reel 1 · ALCANCE",
+    "pilar": "Contenido con IA",
+    "gancho": "¿Te da pena grabarte? A mí también me daba.",
+    "duracion_s": 22.5,
+    "enlace": "https://www.instagram.com/reel/DgaMPaGhxaQ/",
+    "media_id": "17941594101126523",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
