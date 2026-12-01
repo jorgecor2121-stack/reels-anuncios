@@ -178,5 +178,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-019",
+    "fecha": "2026-11-30T23:43:48-04:00",
+    "tema": "El cliente de las 9 p. m.",
+    "tipo": "Reel 3 · CONVERSIÓN",
+    "pilar": "Automatización",
+    "gancho": "Alguien pregunta por una casa a las nueve de la noche.",
+    "duracion_s": 24.57,
+    "enlace": "https://www.instagram.com/reel/DgZCpORRVmY/",
+    "media_id": "18656820334027750",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
