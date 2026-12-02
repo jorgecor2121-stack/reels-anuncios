@@ -214,5 +214,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-028",
+    "fecha": "2026-12-02T11:44:20-04:00",
+    "tema": "6 horas = \"no me importa\"",
+    "tipo": "Reel 1 · ALCANCE",
+    "pilar": "Automatización",
+    "gancho": "Respondiste seis horas después.",
+    "duracion_s": 18.5,
+    "enlace": "https://www.instagram.com/reel/Dgc55UmyJRF/",
+    "media_id": "18088010417713480",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
