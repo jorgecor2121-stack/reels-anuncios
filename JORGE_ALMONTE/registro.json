@@ -232,5 +232,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-026",
+    "fecha": "2026-12-02T13:01:49-04:00",
+    "tema": "Reservas sin teléfono",
+    "tipo": "Reel 2 · AUTORIDAD",
+    "pilar": "Automatización",
+    "gancho": "Así toma reservas un restaurante sin contestar el teléfono.",
+    "duracion_s": 24.8,
+    "enlace": "https://www.instagram.com/reel/DgdCwngihPE/",
+    "media_id": "18394944001230673",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
