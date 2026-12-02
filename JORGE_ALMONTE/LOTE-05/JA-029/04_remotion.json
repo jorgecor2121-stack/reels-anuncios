@@ -1,0 +1,217 @@
+{
+  "tipo": "avatar",
+  "entorno": "atardecer",
+  "vestimenta": "hoodie",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-029.wav",
+  "lineas": [
+    {
+      "text": "\"¿Hay cita el sábado?\" Te lo escriben justo cuando tienes las manos en un tinte.",
+      "start": 0.0,
+      "duration": 4.676
+    },
+    {
+      "text": "Cuando por fin contestas, ya reservó en otro salón.",
+      "start": 4.926,
+      "duration": 3.788
+    },
+    {
+      "text": "Mira cómo lo resuelve un asistente: le pregunta qué servicio quiere y le muestra las horas libres.",
+      "start": 8.964,
+      "duration": 6.609
+    },
+    {
+      "text": "Ella elige, queda confirmada, y tú la ves en tu agenda.",
+      "start": 15.823,
+      "duration": 4.127
+    },
+    {
+      "text": "Escríbeme AUTOMATIZAR y te muestro cómo quedaría en tu salón.",
+      "start": 20.2,
+      "duration": 4.676
+    }
+  ],
+  "fin": 26.33,
+  "resaltar": [
+    "sábado",
+    "tinte",
+    "otro",
+    "salón",
+    "servicio",
+    "horas",
+    "libres",
+    "confirmada",
+    "agenda",
+    "AUTOMATIZAR"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "💅",
+      "etiqueta": "\"¿Hay cita el sábado?\"",
+      "badge": "SALONES"
+    },
+    {
+      "tipo": "dolor",
+      "palabra": "YA RESERVÓ EN OTRO"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Salón Ana",
+      "icono": "💅",
+      "badge": "CITAS",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Hay cita el sábado?",
+          "hora": "2:15 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Hola! 💅 ¿Qué servicio quieres?",
+          "hora": "2:15 p. m."
+        },
+        {
+          "de": "cliente",
+          "texto": "Uñas",
+          "hora": "2:16 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "El sábado tengo libre: 10:00, 1:00 o 3:30",
+          "hora": "2:16 p. m."
+        }
+      ],
+      "botones": [
+        "10:00",
+        "1:00",
+        "3:30"
+      ],
+      "nota": "Simulación · ejemplo"
+    },
+    {
+      "tipo": "checklist",
+      "items": [
+        "Sáb 10:00 · Uñas",
+        "Confirmada",
+        "En tu agenda"
+      ]
+    },
+    {
+      "tipo": "dm",
+      "palabra": "AUTOMATIZAR",
+      "titulo": "¿Lo quieres en tu salón?",
+      "respuesta": "Te muestro cómo quedaría 🙌"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "general",
+    "medio",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "surprised"
+    },
+    {
+      "start": 1.64,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 3.27,
+      "pose": "ohNo"
+    },
+    {
+      "start": 4.93,
+      "pose": "sad"
+    },
+    {
+      "start": 6.25,
+      "pose": "facepalm"
+    },
+    {
+      "start": 7.58,
+      "pose": "ohNo"
+    },
+    {
+      "start": 8.96,
+      "pose": "explain"
+    },
+    {
+      "start": 11.28,
+      "pose": "phone"
+    },
+    {
+      "start": 13.59,
+      "pose": "smart"
+    },
+    {
+      "start": 15.82,
+      "pose": "ok"
+    },
+    {
+      "start": 17.27,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 18.71,
+      "pose": "proud"
+    },
+    {
+      "start": 20.2,
+      "pose": "pointFront"
+    },
+    {
+      "start": 21.84,
+      "pose": "heart"
+    },
+    {
+      "start": 23.47,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [
+    {
+      "start": 2.81,
+      "emoji": "💅"
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "¿Hay cita",
+      "el sábado?"
+    ],
+    "resaltar": 1,
+    "icono": "💅",
+    "satelites": [
+      "⏰",
+      "📱",
+      "✅"
+    ],
+    "badge": "SALONES",
+    "pose": "ohNo",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "atardecer",
+    "neon",
+    "atardecer",
+    "escenario",
+    "atardecer"
+  ],
+  "cine": true,
+  "gancho": {
+    "texto": "¿Hay cita el sábado?",
+    "emoji": "💅",
+    "resaltar": "sábado",
+    "hasta": 2.3
+  }
+}

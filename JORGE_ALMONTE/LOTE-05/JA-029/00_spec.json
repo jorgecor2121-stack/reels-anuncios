@@ -1,0 +1,164 @@
+{
+  "modalidad": "protagonista",
+  "entorno": "atardecer",
+  "vestimenta": "hoodie",
+  "resaltar": [
+    "sábado",
+    "tinte",
+    "otro",
+    "salón",
+    "servicio",
+    "horas",
+    "libres",
+    "confirmada",
+    "agenda",
+    "AUTOMATIZAR"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "surprised",
+        "phoneLook",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "💅",
+        "etiqueta": "\"¿Hay cita el sábado?\"",
+        "badge": "SALONES"
+      },
+      "visual": "Gancho: el mensaje llega con las manos ocupadas."
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "sad",
+        "facepalm",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "dolor",
+        "palabra": "YA RESERVÓ EN OTRO"
+      },
+      "visual": "Cita perdida."
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "explain",
+        "phone",
+        "smart"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Salón Ana",
+        "icono": "💅",
+        "badge": "CITAS",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Hay cita el sábado?",
+            "hora": "2:15 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "¡Hola! 💅 ¿Qué servicio quieres?",
+            "hora": "2:15 p. m."
+          },
+          {
+            "de": "cliente",
+            "texto": "Uñas",
+            "hora": "2:16 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "El sábado tengo libre: 10:00, 1:00 o 3:30",
+            "hora": "2:16 p. m."
+          }
+        ],
+        "botones": [
+          "10:00",
+          "1:00",
+          "3:30"
+        ],
+        "nota": "Simulación · ejemplo"
+      },
+      "visual": "Demostración: servicio → horas libres. [v2: chat]"
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "ok",
+        "thumbsUp",
+        "proud"
+      ],
+      "escena": {
+        "tipo": "checklist",
+        "items": [
+          "Sáb 10:00 · Uñas",
+          "Confirmada",
+          "En tu agenda"
+        ]
+      },
+      "visual": "Confirmación y agenda."
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "pointFront",
+        "heart",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "dm",
+        "palabra": "AUTOMATIZAR",
+        "titulo": "¿Lo quieres en tu salón?",
+        "respuesta": "Te muestro cómo quedaría 🙌"
+      },
+      "visual": "CTA a mensaje. [v2: dm]"
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "¿Hay cita",
+      "el sábado?"
+    ],
+    "resaltar": 1,
+    "icono": "💅",
+    "satelites": [
+      "⏰",
+      "📱",
+      "✅"
+    ],
+    "badge": "SALONES",
+    "pose": "ohNo",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [
+    {
+      "frase": 0,
+      "en": 0.6,
+      "emoji": "💅"
+    }
+  ],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "atardecer",
+    "neon",
+    "atardecer",
+    "escenario",
+    "atardecer"
+  ],
+  "gancho": {
+    "texto": "¿Hay cita el sábado?",
+    "emoji": "💅",
+    "resaltar": "sábado",
+    "hasta": 2.3
+  }
+}
