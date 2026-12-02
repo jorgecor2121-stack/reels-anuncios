@@ -1,0 +1,51 @@
+{
+ "data": [
+  {
+   "description": "The number of times your profile was visited.",
+   "id": "17841401864186655/insights/profile_views/day",
+   "name": "profile_views",
+   "period": "day",
+   "title": "Profile visits",
+   "total_value": {
+    "value": 8
+   }
+  },
+  {
+   "description": "The number of unique accounts that have seen your content, at least once, including in ads. Content includes posts, stories, reels, videos and live videos. Reach is different from impressions, which may include multiple views of your content by the same accounts. This metric is estimated and in development.",
+   "id": "17841401864186655/insights/reach/day",
+   "name": "reach",
+   "period": "day",
+   "title": "Accounts reached",
+   "total_value": {
+    "value": 151
+   }
+  },
+  {
+   "description": "The number of times your content was played or displayed. Content includes reels, posts, stories.",
+   "id": "17841401864186655/insights/views/day",
+   "name": "views",
+   "period": "day",
+   "title": "Views",
+   "total_value": {
+    "value": 202
+   }
+  },
+  {
+   "description": "Total number of unique accounts following this profile",
+   "id": "17841401864186655/insights/follower_count/day",
+   "name": "follower_count",
+   "period": "day",
+   "title": "Follower Count",
+   "values": [
+    {
+     "end_time": "2026-12-01T08:00:00+0000",
+     "value": 1
+    },
+    {
+     "end_time": "2026-12-02T08:00:00+0000",
+     "value": 0
+    }
+   ]
+  }
+ ]
+}
