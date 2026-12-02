@@ -40,27 +40,30 @@
     "2026-12-01": {
       "alcance": "JA-020",
       "autoridad": "JA-026",
-      "conversion": "JA-022"
+      "conversion": "JA-022",
+      "nota": "JA-026 y JA-022 no salieron el 1-dic (aprobación trabada); pasan al 2-dic"
     },
     "2026-12-02": {
       "alcance": "JA-023",
-      "autoridad": "JA-007",
-      "conversion": "JA-024"
+      "autoridad": "JA-026",
+      "conversion": "JA-022"
     },
     "2026-12-03": {
       "alcance": "JA-025",
       "autoridad": "PENDIENTE-NUEVO",
-      "conversion": "JA-027"
+      "conversion": "JA-024"
     },
     "2026-12-04": {
       "alcance": "JA-028",
       "autoridad": "JA-009",
-      "conversion": "JA-029"
+      "conversion": "JA-027"
     }
   },
   "pendientes_reubicar": {
     "JA-011": "no salió el 27-nov (aprobación trabada) — reubicar en semana 2",
-    "JA-005": "30-nov: no cumple FORMATO-V2 (51 s, sin demo ni CTA a mensaje); rehacer corto o descartar"
+    "JA-005": "30-nov: no cumple FORMATO-V2 (51 s, sin demo ni CTA a mensaje); rehacer corto o descartar",
+    "JA-007": "2-dic: sacado de la franja (había que reemplazarlo); revisar si cumple FORMATO-V2",
+    "JA-029": "4-dic: aún no existe; se movió para hacer sitio a JA-027"
   },
   "descartados": {
     "JA-003": "28-nov: Jorge — \"ya ese lo tenemos\" (tema repetido con «Las 4 fugas: tienes seguidores pero nadie te compra»). No publicar."
