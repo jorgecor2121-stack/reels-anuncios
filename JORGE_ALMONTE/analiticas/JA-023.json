@@ -15,6 +15,11 @@
     "lote": "LOTE-05",
     "carpeta": "JORGE_ALMONTE/LOTE-05/JA-023"
   },
-  "publicacion": null,
-  "estado": "pendiente de publicar"
+  "publicacion": {
+    "media_id": "18106911404368105",
+    "enlace": "https://www.instagram.com/reel/Dgh4gx_CV0C/",
+    "publicado_utc": "2026-12-04T14:08:22Z"
+  },
+  "estado": "publicado",
+  "duracion_publicada": 21.02
 }
