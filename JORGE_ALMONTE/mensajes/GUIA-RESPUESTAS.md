@@ -68,3 +68,7 @@ Cuando responda a las 3 preguntas, contestar en 2–3 mensajes cortos, sin tecni
 - **Guía corta AUTOMATIZAR (30-nov-2026):** `guias/guia-automatizar.pdf`, con portada en `guias/portada-automatizar.png`. Son 5 páginas: lo que se pierde al contestar tarde, cómo funciona en 4 pasos, lo que casi nadie dice (sin detalles técnicos) y la oferta con «QUIERO MI EJEMPLO».
   Enlace: https://raw.githubusercontent.com/jorgecor2121-stack/reels-anuncios/main/guias/guia-automatizar.pdf
   Solo se envía cuando Jorge lo diga. Si responden "QUIERO MI EJEMPLO", se escala a Jorge.
+
+## BARBERÍA (7-dic-2026)
+La palabra BARBERÍA (reel «¿Hay turno ahora?») la maneja **ManyChat**: ver `MANYCHAT-BARBERIA.md` y `guias/guia-barberia.pdf`.
+Claude no responde esas conversaciones. Si alguien escribe "QUIERO MI EJEMPLO" o hace preguntas que ManyChat no cubre, se avisa a Jorge en el resumen.

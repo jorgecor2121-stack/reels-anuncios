@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Guía rápida — Turnos que se agendan solos (barberías)</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @page { size: 1080px 1350px; margin: 0; }
+  :root { --bg:#0B0B14; --bg2:#1A1030; --y:#FFD23F; --p:#FF3E7F; --t:#fff; --m:#B9B4D0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Montserrat, sans-serif; color: var(--t); background: var(--bg); }
+  .page { width: 1080px; height: 1350px; padding: 110px 100px; position: relative; overflow: hidden;
+          background: linear-gradient(150deg, var(--bg) 0%, var(--bg2) 100%); page-break-after: always; }
+  .page::before { content:""; position:absolute; width:700px; height:700px; border-radius:50%; background:var(--p);
+          filter: blur(160px); opacity:.25; top:-250px; left:-250px; }
+  .page::after { content:""; position:absolute; width:700px; height:700px; border-radius:50%; background:var(--y);
+          filter: blur(160px); opacity:.18; bottom:-300px; right:-250px; }
+  .page > * { position: relative; z-index: 1; }
+  .tag { display:inline-block; background:var(--p); color:#fff; font-weight:800; font-size:26px; padding:10px 24px; border-radius:40px; letter-spacing:2px; }
+  h1 { font-size: 112px; font-weight: 900; line-height: 1.02; margin-top: 50px; }
+  h2 { font-size: 66px; font-weight: 900; line-height: 1.08; margin: 30px 0 40px; }
+  .hl { background: var(--y); color: var(--bg); padding: 0 18px; border-radius: 14px; }
+  p, li { font-size: 34px; line-height: 1.5; color: var(--m); font-weight: 500; }
+  p b, li b { color: var(--t); font-weight: 800; }
+  .big { font-size: 44px; color: var(--t); font-weight: 700; line-height: 1.35; }
+  .card { background: rgba(255,255,255,.07); border: 3px solid rgba(255,255,255,.12); border-radius: 32px; padding: 36px 40px; margin-bottom: 28px; }
+  .card.y { border-color: var(--y); }
+  .card.p { border-color: var(--p); }
+  .card h3 { font-size: 38px; font-weight: 900; margin-bottom: 12px; }
+  .card.y h3 { color: var(--y); } .card.p h3 { color: var(--p); }
+  .num { font-size: 200px; font-weight: 900; color: var(--y); line-height: 1; }
+  ol.tpl { list-style: none; counter-reset: c; }
+  ol.tpl li { counter-increment: c; background: rgba(255,255,255,.06); border-radius: 22px; padding: 20px 28px 20px 96px; margin-bottom: 16px; position: relative; font-size: 31px; color: var(--t); font-weight: 600; }
+  ol.tpl li::before { content: counter(c); position: absolute; left: 26px; top: 14px; font-size: 44px; font-weight: 900; color: var(--y); }
+  .check li { list-style: none; padding-left: 70px; position: relative; margin-bottom: 26px; }
+  .check li::before { content: "☐"; position: absolute; left: 0; top: -6px; font-size: 48px; color: var(--y); }
+  .ba { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  .foot { position: absolute; bottom: 70px; left: 100px; right: 100px; display: flex; justify-content: space-between; font-size: 26px; color: var(--m); font-weight: 700; }
+  .compacta .card { padding: 26px 34px; margin-bottom: 20px; }
+  .compacta .card p { font-size: 30px; line-height: 1.4; }
+  .compacta h2 { margin-bottom: 28px; }
+  .compacta p { font-size: 31px; line-height: 1.42; }
+  .compacta ol.tpl li { font-size: 29px; padding: 16px 24px 16px 90px; }
+  .chat { background:#0B141A; border:3px solid #2C2C38; border-radius:30px; padding:22px 24px; }
+  .b { max-width:78%; border-radius:22px; padding:14px 20px; font-size:28px; font-weight:600; line-height:1.3; margin-bottom:14px; }
+  .b.c { background:#202C33; color:#E9EDEF; border-top-left-radius:6px; }
+  .b.n { background:#005C4B; color:#E9EDEF; margin-left:auto; border-top-right-radius:6px; }
+  .b .a { display:block; font-size:18px; font-weight:900; color:var(--y); margin-bottom:4px; }
+  .b .h { display:block; font-size:18px; color:#8696A0; text-align:right; margin-top:4px; }
+</style>
+</head>
+<body>
+<section class="page">
+  <span class="tag">GUÍA PARA BARBERÍAS</span>
+  <h1>Turnos que se <span class="hl">agendan</span> solos</h1>
+  <p class="big" style="margin-top:50px">Para que nadie se vaya a la barbería de la esquina mientras tú tienes a alguien en la silla. 💈</p>
+  <div style="margin-top:70px">
+    <p>✅ Lo que pasa cuando no contestas a tiempo</p>
+    <p>✅ Cómo funciona, en 4 pasos</p>
+    <p>✅ Lo que casi nadie te dice</p>
+    <p>✅ Cómo tenerlo en tu barbería sin hacerlo tú</p>
+  </div>
+  <div class="foot"><span>@jorgealmonteia</span><span>1 / 5</span></div>
+</section>
+
+<section class="page compacta">
+  <span class="tag">LO QUE PIERDES</span>
+  <h2>Tienes las manos ocupadas… <span class="hl">y él no espera</span></h2>
+  <div class="chat">
+    <div class="b c">Klk, ¿hay turno ahora?<span class="h">3:12 p. m.</span></div>
+    <div class="b c">¿Hola?<span class="h">3:25 p. m.</span></div>
+    <div class="b n">¡Dime! Sí, ven ahora 💈<span class="h">4:05 p. m.</span></div>
+    <div class="b c">Ya me recorté en otro lado, gracias<span class="h">4:06 p. m.</span></div>
+  </div>
+  <p style="margin-top:34px">Mientras cortas, no puedes soltar la máquina para contestar. <b>El que escribe quiere saber ya</b>, y casi siempre gana la barbería que responde primero.</p>
+  <p style="margin-top:14px;font-size:24px">Conversación de ejemplo (simulación).</p>
+  <div class="foot"><span>@jorgealmonteia</span><span>2 / 5</span></div>
+</section>
+
+<section class="page compacta">
+  <span class="tag">ASÍ FUNCIONA</span>
+  <h2>4 pasos que pasan <span class="hl">solos</span></h2>
+  <ol class="tpl">
+    <li><b>Responde al momento.</b> El cliente escribe "¿hay turno?" y recibe respuesta en segundos, aunque estés cortando.</li>
+    <li><b>Muestra los turnos libres de hoy.</b> Con botones: el cliente toca la hora que le sirve, sin ir y venir de mensajes.</li>
+    <li><b>Pregunta lo necesario.</b> Qué servicio quiere (corte, barba, cerquillo…) y con qué barbero, si tienes varios.</li>
+    <li><b>Lo ves en tu lista.</b> El turno queda anotado y tú solo miras quién viene y a qué hora.</li>
+  </ol>
+  <p style="margin-top:20px">Funciona en <b>Instagram</b> y <b>WhatsApp Business</b>. También contesta lo de siempre: horario, ubicación y servicios.</p>
+  <div class="foot"><span>@jorgealmonteia</span><span>3 / 5</span></div>
+</section>
+
+<section class="page compacta">
+  <span class="tag">LO QUE CASI NADIE TE DICE</span>
+  <h2>Un bot mal hecho <span class="hl">espanta</span> clientes</h2>
+  <div class="card y"><h3>Tu barbería no es un banco</h3><p>Menús de "marque 1, marque 2" no van con una barbería. Los mensajes tienen que <b>sonar como tú</b>, con tu forma de hablar.</p></div>
+  <div class="card p"><h3>Cita o por orden de llegada</h3><p>No todas las barberías trabajan igual. El asistente se arma <b>según cómo atiendes tú</b>: turnos fijos, por llegada o mixto.</p></div>
+  <div class="card y"><h3>Las reglas de Instagram y WhatsApp</h3><p>Hay ventanas de tiempo y permisos. Si no se configuran bien, <b>los mensajes no llegan</b> o la cuenta tiene problemas.</p></div>
+  <div class="foot"><span>@jorgealmonteia</span><span>4 / 5</span></div>
+</section>
+
+<section class="page compacta">
+  <span class="tag">TU TURNO</span>
+  <h2>¿Y si tu barbería <span class="hl">contestara sola</span>?</h2>
+  <p class="big">Yo lo dejo funcionando por ti:</p>
+  <div style="margin-top:30px">
+    <p>💬 Mensajes con <b>el tono de tu barbería</b></p>
+    <p>🕒 Tus <b>horarios y servicios</b> listos para elegir</p>
+    <p>💈 Turnos que se agendan <b>mientras trabajas</b></p>
+    <p>🙋 Te pasa la conversación cuando hace falta</p>
+    <p>✅ Lo probamos juntos antes de activarlo</p>
+  </div>
+  <div class="card y" style="margin-top:40px"><h3>🎁 Antes de decidir, míralo funcionando</h3><p>Te preparo un <b>ejemplo con los servicios y horarios de tu barbería</b> para que veas cómo atendería a tus clientes.</p>
+    <p style="margin-top:18px;color:#fff;font-weight:800;font-size:34px">👉 Respóndeme <span style="color:var(--y)">"QUIERO MI EJEMPLO"</span></p></div>
+  <div class="foot"><span>@jorgealmonteia</span><span>5 / 5</span></div>
+</section>
+</body>
+</html>
