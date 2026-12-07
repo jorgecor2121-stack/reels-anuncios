@@ -358,5 +358,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-031",
+    "fecha": "2026-12-07T03:14:00-04:00",
+    "tema": "El último acceso",
+    "tipo": "Reel · ALCANCE (suspenso, parte 1)",
+    "pilar": "Tecnología",
+    "gancho": "Alguien acaba de abrir un archivo confidencial… con mi usuario. Y yo no fui.",
+    "duracion_s": 67.5,
+    "enlace": "https://www.instagram.com/reel/Dgo3bl8htPR/",
+    "media_id": "18040276217907449",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
