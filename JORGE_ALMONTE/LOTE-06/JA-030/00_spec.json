@@ -1,0 +1,11 @@
+{
+  "id": "JA-030",
+  "titulo": "¿Hay turno ahora?",
+  "franja": "AUTORIDAD (prueba de animación motion graphics)",
+  "pilar": "automatización — caso práctico (ejemplo)",
+  "nicho": "barberías",
+  "motor": "HyperFrames / estudio-motion (04_hyperframes), sin avatar",
+  "duracion_s": 23,
+  "cta": {"accion": "comentar", "palabra": "BARBERÍA"},
+  "voz": "ElevenLabs voz J, eleven_v4, stability 0.5, similarity 0.5"
+}
