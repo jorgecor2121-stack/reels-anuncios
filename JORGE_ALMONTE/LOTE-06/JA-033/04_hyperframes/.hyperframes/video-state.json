@@ -295,5 +295,16 @@
     "latest": null,
     "revisions": {},
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "00fc3801-728a-4bbd-b786-19c96c3abca0",
+      "completedAt": 1796631066696,
+      "output": "/home/user/reels-anuncios/JORGE_ALMONTE/LOTE-06/JA-033/04_hyperframes/renders/reel.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
 }
