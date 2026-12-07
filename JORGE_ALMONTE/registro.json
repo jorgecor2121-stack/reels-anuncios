@@ -340,5 +340,23 @@
     "visitas_perfil": null,
     "seguidores": null,
     "consultas": null
+  },
+  {
+    "id": "JA-030",
+    "fecha": "2026-12-07T02:23:46-04:00",
+    "tema": "¿Hay turno ahora?",
+    "tipo": "Reel · AUTORIDAD",
+    "pilar": "Automatización",
+    "gancho": "¿Hay turno ahora? Te escriben mientras tienes a alguien en la silla.",
+    "duracion_s": 23.0,
+    "enlace": "https://www.instagram.com/reel/Dgoxt4aTEAB/",
+    "media_id": "17914941966307783",
+    "reproducciones": null,
+    "retencion": null,
+    "compartidos": null,
+    "guardados": null,
+    "visitas_perfil": null,
+    "seguidores": null,
+    "consultas": null
   }
 ]
