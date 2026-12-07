@@ -7,7 +7,7 @@ La clave la inyecta el proxy del entorno; aquí solo va un marcador.
 import json, subprocess, sys, urllib.request
 from pathlib import Path
 
-VOICE_ID = json.loads((Path(__file__).parent / "elevenlabs-voice.json").read_text())["voice_id"]
+VOICE_ID = __import__("os").environ.get("VOZ_ID") or json.loads((Path(__file__).parent / "elevenlabs-voice.json").read_text())["voice_id"]  # VOZ_ID: otra voz solo cuando se pida
 MODEL = "eleven_v4"
 GAP_S = float(__import__("os").environ.get("PAUSA", "0.25"))
 import os
