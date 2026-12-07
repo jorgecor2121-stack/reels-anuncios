@@ -1,0 +1,11 @@
+{
+  "id": "JA-032",
+  "titulo": "El último acceso · Parte 2",
+  "franja": "ALCANCE · serie de suspenso (parte 2 de 2)",
+  "pilar": "tecnología / seguridad de datos — dramatización",
+  "ganador_votacion": "B (rastrear la IP) — último conteo leído 11:09 a. m.: A 0 · B 1; el conteo final de las 3 p. m. no se pudo leer (permiso de Instagram sin aprobar); B también gana en empate",
+  "motor": "HyperFrames, mismo proyecto y personaje (polo) que JA-031",
+  "duracion_s": 62.5,
+  "cta": {"accion": "SEGUIR", "hablado": "Y sígueme para la próxima historia."},
+  "voz": "ElevenLabs voz J, eleven_v4, stability 0.5, similarity 0.5, PAUSA 0.45"
+}
