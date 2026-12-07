@@ -1,0 +1,60 @@
+{
+  "total": 66.73,
+  "lines": [
+    {
+      "text": "Alguien acaba de abrir un archivo confidencial… con mi usuario. Y yo no fui.",
+      "start": 0.0,
+      "duration": 5.721
+    },
+    {
+      "text": "Son las once y cuarenta y siete de la noche. Soy el último en el piso veintitrés.",
+      "start": 6.171,
+      "duration": 5.486
+    },
+    {
+      "text": "Escribo en el chat del equipo: \"Yo no fui\"… Nadie responde.",
+      "start": 12.107,
+      "duration": 4.989
+    },
+    {
+      "text": "Once y cincuenta y dos: entra a Finanzas.",
+      "start": 17.546,
+      "duration": 3.239
+    },
+    {
+      "text": "Once y cincuenta y siete: a los servidores.",
+      "start": 21.235,
+      "duration": 3.161
+    },
+    {
+      "text": "Doce y dos… entra a mi propio perfil.",
+      "start": 24.846,
+      "duration": 3.866
+    },
+    {
+      "text": "Intento bloquear mi usuario… \"Permiso denegado. El administrador ya está conectado.\"",
+      "start": 29.162,
+      "duration": 6.426
+    },
+    {
+      "text": "La cámara del pasillo: vacía. Pero el sensor de movimiento… se acaba de activar.",
+      "start": 36.038,
+      "duration": 6.531
+    },
+    {
+      "text": "Y el último acceso viene de la Sala cuatro cero cuatro. Una sala que cerraron hace dos años, después de una filtración.",
+      "start": 43.019,
+      "duration": 7.811
+    },
+    {
+      "text": "Me quedan dos opciones. A: desconecto el servidor y pierdo todo el trabajo del día. B: me quedo y rastreo la IP.",
+      "start": 51.279,
+      "duration": 9.561
+    },
+    {
+      "text": "¿Tú qué harías? Comenta A o B… y mañana te cuento qué pasó.",
+      "start": 61.29,
+      "duration": 4.989
+    }
+  ]
+}
