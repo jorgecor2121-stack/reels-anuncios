@@ -1,0 +1,10 @@
+{
+  "id": "JA-031",
+  "titulo": "El último acceso",
+  "franja": "ALCANCE · serie de suspenso (parte 1)",
+  "pilar": "tecnología / seguridad de datos — dramatización",
+  "motor": "HyperFrames, corto cinematográfico con el personaje maestro (poses de src/avatar2d renderizadas con AvatarSolo, vestimenta polo)",
+  "duracion_s": 67.5,
+  "cta": {"accion": "comentar", "palabra": "A o B"},
+  "voz": "ElevenLabs voz J, eleven_v4, stability 0.5, similarity 0.5, PAUSA 0.45"
+}
