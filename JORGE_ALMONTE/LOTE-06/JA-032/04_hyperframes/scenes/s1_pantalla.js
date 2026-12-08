@@ -70,7 +70,7 @@
       P.sess = CINE.box(P.bloqueo, { left: "50px", top: "220px", width: "764px", height: "560px", borderRadius: "20px", background: "#050B14", border: `3px solid ${C.red}`, boxShadow: `0 0 60px ${lib.rgba(C.red, 0.4)}` });
       CINE.txt(P.sess, "NUEVA SESIÓN INICIADA", { left: "0", top: "40px", width: "764px", textAlign: "center", color: C.grey, font: mono(30, 700), letterSpacing: "4px" });
       CINE.txt(P.sess, "USUARIO ACTIVO:", { left: "0", top: "140px", width: "764px", textAlign: "center", color: C.light, font: mono(38, 700) });
-      P.name = CINE.txt(P.sess, "", { left: "0", top: "220px", width: "764px", textAlign: "center", color: "#fff", font: disp(70), letterSpacing: "-1px", whiteSpace: "nowrap" });
+      P.name = CINE.txt(P.sess, "", { left: "0", top: "225px", width: "764px", textAlign: "center", color: "#fff", font: mono(66, 800), whiteSpace: "nowrap" });
       P.from = CINE.txt(P.sess, "Desde: SALA 404 · 12:08 a. m.", { left: "0", top: "400px", width: "764px", textAlign: "center", color: C.red, font: mono(34, 700) });
       // E) reloj
       P.reloj = CINE.box(cam, { left: "108px", top: "420px", width: "864px", height: "700px" });
@@ -134,7 +134,7 @@
         at(P.deny, t, 23.4); if (t >= 23.4) P.deny.style.transform += ` translateX(${(Math.sin(t * 90) * 14 * Math.max(0, 1 - (t - 23.4) / 0.5)).toFixed(1)}px)`;
         dim.style.opacity = lib.ease.inOutCubic(lib.P(t, 25.0, 0.7)).toFixed(3);
         P.sess.style.display = t >= 26.0 ? "block" : "none"; if (t >= 26.0) P.sess.style.opacity = lib.P(t, 26.0, 0.5).toFixed(2);
-        const NM = "JORGE ALMONTE", c = Math.max(0, Math.min(NM.length, Math.floor((t - 26.5) / 0.055)));
+        const NM = "jorgealmonteia", c = Math.max(0, Math.min(NM.length, Math.floor((t - 26.5) / 0.055)));
         P.name.textContent = NM.slice(0, c) + (c < NM.length && Math.floor(t * 4) % 2 ? "▍" : "");
         P.name.style.color = t >= 27.3 ? lib.mix("#FFFFFF", C.red, 0.5 + 0.5 * Math.sin(t * 10)) : "#fff";
         P.from.style.opacity = lib.P(t, 27.6, 0.3).toFixed(2);
