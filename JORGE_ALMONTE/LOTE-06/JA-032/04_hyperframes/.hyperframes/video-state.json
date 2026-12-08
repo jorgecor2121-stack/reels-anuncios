@@ -681,11 +681,11 @@
   },
   "renders": {
     "latest": {
-      "id": "f35c7b82-c3b9-45f6-825a-56e3b3f40fdd",
-      "completedAt": 1796689886396,
+      "id": "5520e6b4-bf89-4842-828b-19680ff25938",
+      "completedAt": 1796693381035,
       "output": "/home/user/reels-anuncios/JORGE_ALMONTE/LOTE-06/JA-032/04_hyperframes/renders/reel.mp4",
       "status": "completed",
-      "revision": "9b862b5c-7d1a-4f2c-97ce-e4863d1c4e82"
+      "revision": null
     },
     "retainedRevisions": [
       "9b862b5c-7d1a-4f2c-97ce-e4863d1c4e82"
