@@ -2,11 +2,11 @@
   "id": "JA-032",
   "mediciones": {},
   "reel": {
-    "titulo": "El último acceso · Parte 2",
-    "tipo": "Reel · ALCANCE · serie de suspenso (parte 2 de 2) — dramatización",
-    "gancho": "«Ganó la B. Me quedé… y rastreé la IP.»",
+    "titulo": "El último acceso · Parte 2: Sala 404",
+    "tipo": "Reel · ALCANCE · serie de suspenso (parte 2 de 5) — dramatización",
+    "gancho": "«Elegí la opción B. Me quedé para rastrear la IP. Pero lo que encontré… no debería ser posible.»",
     "modalidad": "presentador",
-    "cta_accion": "SEGUIR",
+    "cta_accion": "COMENTAR",
     "vestimenta": null,
     "entornos": [
       null
@@ -15,6 +15,11 @@
     "lote": "LOTE-06",
     "carpeta": "JORGE_ALMONTE/LOTE-06/JA-032"
   },
-  "publicacion": null,
-  "estado": "pendiente de publicar"
+  "publicacion": {
+    "media_id": "18125067544968713",
+    "enlace": "https://www.instagram.com/reel/Dgq14sahr7W/",
+    "publicado_utc": "2026-12-08T01:39:01Z"
+  },
+  "estado": "publicado",
+  "duracion_publicada": null
 }
