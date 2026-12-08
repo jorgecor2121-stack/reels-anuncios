@@ -21,4 +21,4 @@ Referencia: video de suspenso de otra cuenta, "Véspera · Parte 3" (80 s), que 
 | 2 | Fernando Martínez | dlGxemPxFMTY7iXagmOj | 134 Hz | 159 ppm |
 | 3 | David (misterio) | K3TeN3ZVK8WnOeJ0NYqZ | 144 Hz | 152 ppm |
 | 4 | Yarv | DztwMme0Y3ValLL6YsYN | 162 Hz | 162 ppm |
-Uso: `VOZ_ID=<voice_id> VELOCIDAD=1.12 PAUSA=0.4 python3 scripts/narrar_el.py guion.txt salida/`. La voz «J» sigue siendo la predeterminada hasta que Jorge diga cuál queda.
+Uso: `VOZ_ID=<voice_id> VELOCIDAD=1.12 PAUSA=0.4 python3 scripts/narrar_el.py guion.txt salida/`. **Elegida: David (3)** — predeterminada para todos los videos desde el 8-dic-2026.

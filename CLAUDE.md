@@ -25,7 +25,9 @@ Idioma de trabajo con el usuario: español.
 - `scripts/hacer_reel.sh NN` — voz + video + mezcla en un paso.
 
 ## Voz
-- ElevenLabs, voz "J" (`scripts/elevenlabs-voice.json`), modelo `eleven_v4`, stability 0.5, similarity 0.5.
+- ElevenLabs, voz **"David"** (`K3TeN3ZVK8WnOeJ0NYqZ`, biblioteca; elegida por Jorge el 8-dic-2026 para TODOS los videos) en `scripts/elevenlabs-voice.json`,
+  modelo `eleven_v4`, stability 0.5, similarity 0.5. Ritmo de referencia: frases cortas, pausas ~0,4 s (`PAUSA=0.4`), `VELOCIDAD=1.08`–1.12.
+  Análisis del estilo en `JORGE_ALMONTE/VOZ-SUSPENSO.md`. La voz clonada "J" (`qjXqUGaPahGbBfrkqzfG`) solo si Jorge la pide (`VOZ_ID=...`).
   Son los ajustes que el usuario eligió en la web; no cambiarlos sin pedirlo.
 - La clave la inyecta el proxy del entorno (host `api.elevenlabs.io`); en el código va el marcador `proxy-injected`.
 - Plan Starter: ~39k créditos/mes, ~450 por reel.
