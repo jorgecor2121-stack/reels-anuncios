@@ -1,0 +1,25 @@
+{
+  "id": "JA-030",
+  "mediciones": {},
+  "reel": {
+    "titulo": "¿Hay turno ahora?",
+    "tipo": "Reel · AUTORIDAD · pilar automatización (caso práctico — ejemplo) · primera prueba en motion graphics (HyperFrames)",
+    "gancho": "\"¿Hay turno ahora?\" Te escriben mientras tienes a alguien en la silla.",
+    "modalidad": "presentador",
+    "cta_accion": "SEGUIR (genérico, antes de la regla de CTA)",
+    "vestimenta": null,
+    "entornos": [
+      null
+    ],
+    "duracion_s": null,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-030"
+  },
+  "publicacion": {
+    "media_id": "17914941966307783",
+    "enlace": "https://www.instagram.com/reel/Dgoxt4aTEAB/",
+    "publicado_utc": "2026-12-07T06:23:46Z"
+  },
+  "duracion_publicada": null,
+  "estado": "publicado"
+}

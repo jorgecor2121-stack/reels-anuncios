@@ -1,0 +1,20 @@
+{
+  "id": "JA-033",
+  "mediciones": {},
+  "reel": {
+    "titulo": null,
+    "tipo": null,
+    "gancho": null,
+    "modalidad": "presentador",
+    "cta_accion": "SEGUIR (genérico, antes de la regla de CTA)",
+    "vestimenta": "hoodie",
+    "entornos": [
+      null
+    ],
+    "duracion_s": null,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-033"
+  },
+  "publicacion": null,
+  "estado": "pendiente de publicar"
+}
