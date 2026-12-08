@@ -1,9 +1,7 @@
-Ganó la B. Me quedé… y rastreé la IP.
-El dispositivo: una laptop vieja. La ubicación: mi mismo piso. La Sala cuatro cero cuatro.
-Estaba a nombre de un analista que salió hace dos años… el mes de la filtración. Su usuario nunca se borró.
-Fui hasta la sala. No había nadie. Solo una pantalla encendida.
-Un programa automático. Dos años entrando con usuarios viejos… y esta noche, con el mío.
-Desconecté la laptop, cerré mis sesiones y activé la verificación en dos pasos.
-Volví a mi escritorio… y en el chat había un mensaje nuevo. Desde mi usuario: "Yo tampoco fui."
-Lo más peligroso no siempre es un hacker. Es un acceso viejo que nadie cerró.
-Revisa hoy dónde está abierta tu cuenta. Y sígueme para la próxima historia.
+Elegí la opción B. Me quedé para rastrear la IP. Pero lo que encontré… no debería ser posible.
+El acceso no venía de fuera. Venía de dentro del edificio.
+Busqué el origen en los registros… y apareció un usuario que llevaba dos años eliminado.
+Intenté bloquear la conexión. Pero antes de confirmar… alguien abrió una nueva sesión con mi propio nombre.
+Entonces recibí un mensaje desde una cuenta que había sido eliminada hace dos años.
+Abrí la cámara del pasillo. Estaba vacío. Pero entonces… el sistema detectó movimiento detrás de mi silla.
+¿Abro la puerta o reviso primero los registros? Comenta A o B. La Parte 3 continúa mañana.

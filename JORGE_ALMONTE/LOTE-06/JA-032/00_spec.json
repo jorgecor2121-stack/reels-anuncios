@@ -1,11 +1,13 @@
 {
   "id": "JA-032",
-  "titulo": "El último acceso · Parte 2",
-  "franja": "ALCANCE · serie de suspenso (parte 2 de 2)",
+  "titulo": "El último acceso · Parte 2: Sala 404",
+  "franja": "ALCANCE · serie de suspenso (parte 2 de 5)",
   "pilar": "tecnología / seguridad de datos — dramatización",
-  "ganador_votacion": "B (rastrear la IP) — último conteo leído 11:09 a. m.: A 0 · B 1; el conteo final de las 3 p. m. no se pudo leer (permiso de Instagram sin aprobar); B también gana en empate",
+  "serie": {"partes": 5, "parte_3": "continúa desde la elección A/B", "parte_4": "más peligro + verdad parcial", "parte_5": "resuelve el misterio + enseñanza real de ciberseguridad"},
+  "ganador_votacion_parte_1": "B (rastrear la IP)",
+  "brief": "prompt de dirección de Jorge (8-dic): continuación directa, sin resolver el misterio, nueva pista (NOVA_ADMIN), cliffhanger (puerta de la Sala 404 detrás de la silla)",
   "motor": "HyperFrames, mismo proyecto y personaje (polo) que JA-031",
-  "duracion_s": 62.5,
-  "cta": {"accion": "SEGUIR", "hablado": "Y sígueme para la próxima historia."},
-  "voz": "ElevenLabs voz J, eleven_v4, stability 0.5, similarity 0.5, PAUSA 0.45"
+  "duracion_s": 71.0,
+  "cta": {"accion": "COMENTAR", "hablado": "¿Abro la puerta o reviso primero los registros? Comenta A o B. La Parte 3 continúa mañana."},
+  "voz": "ElevenLabs voz J, eleven_v4, stability 0.5, similarity 0.5; cada frase colocada en su fase (03_audio/v2)"
 }

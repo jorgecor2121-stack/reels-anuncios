@@ -1,26 +1,26 @@
 # JA-032 — Publicación
-Título: El último acceso · Parte 2
-Tipo: Reel · ALCANCE · serie de suspenso (parte 2 de 2) — dramatización
-Gancho: «Ganó la B. Me quedé… y rastreé la IP.»
+Título: El último acceso · Parte 2: Sala 404
+Tipo: Reel · ALCANCE · serie de suspenso (parte 2 de 5) — dramatización
+Gancho: «Elegí la opción B. Me quedé para rastrear la IP. Pero lo que encontré… no debería ser posible.»
 Destacada: ninguna
 
 ## Caption
-Ganó la B 🔎 Me quedé y rastreé la IP… y terminó en la Sala 404.
+Elegí la B 🔎 Rastreé la IP… y el acceso venía de DENTRO del edificio.
 
-No era un hacker: era un acceso viejo que nadie cerró.
-Revisa hoy dónde está abierta tu cuenta y activa la verificación en dos pasos.
+Un usuario eliminado hace dos años. Una sesión abierta con mi nombre. Y un mensaje: «no cierres el servidor».
 
-👉 Sígueme para la próxima historia.
+👉 ¿Abro la puerta o reviso primero los registros? Comenta A o B. La Parte 3 sale mañana.
 
 (Historia ficticia · dramatización · parte 1 en mi perfil)
 
-#ciberseguridad #seguridaddigital #historiasdesuspenso #tecnologia #inteligenciaartificial #emprendedores #oficina
+#historiasdesuspenso #ciberseguridad #suspenso #tecnologia #seguridaddigital #oficina #serie
 
 ## CTA
-- Acción principal: **SEGUIR** la cuenta para la próxima historia.
-- CTA hablado: «Revisa hoy dónde está abierta tu cuenta. Y sígueme para la próxima historia.»
-- CTA en pantalla: «REVISA HOY» (2 puntos) + botón «＋ SÍGUEME» + @jorgealmonteia.
-- Comentario para fijar: ¿Sabías que un usuario que nadie borra sigue siendo una puerta abierta? 🔐 ¿Cuándo fue la última vez que revisaste tus sesiones?
+- Acción principal: **COMENTAR** A o B (decide la Parte 3).
+- CTA hablado: «¿Abro la puerta o reviso primero los registros? Comenta A o B. La Parte 3 continúa mañana.»
+- CTA en pantalla: «¿ABRES LA PUERTA O REVISAS LOS REGISTROS?» · A: ABRIR LA PUERTA · B: REVISAR LOS REGISTROS · «Comenta A o B» · PARTE 3 · MAÑANA.
+- Comentario para fijar: 🗳️ Tú decides la Parte 3: A = abro la puerta de la Sala 404 · B = reviso primero los registros. ¿Cuál eliges?
 - Respuestas preparadas (las da Jorge a mano):
-  - «¿Cómo veo dónde está abierta mi cuenta?» → «En la configuración de seguridad de cada app hay una lista de “sesiones” o “dispositivos”. Cierra las que no reconozcas.»
-  - «¿Habrá parte 3?» → «Sígueme, que la próxima historia ya viene 👀»
+  - «A» → «Valiente 😬 Anotado. Mañana vemos qué hay detrás de esa puerta.»
+  - «B» → «Con calma y con datos 🔎 Anotado. Mañana te cuento qué salió en los registros.»
+  - «¿Quién es NOVA_ADMIN?» → «Eso es justo lo que vamos a descubrir… 👀 Parte 3 mañana.»

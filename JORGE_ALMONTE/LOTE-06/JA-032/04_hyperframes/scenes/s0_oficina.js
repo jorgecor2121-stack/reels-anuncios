@@ -1,12 +1,12 @@
 // Oficina de noche, piso 23: ciudad, escritorios vacíos, pasillo, monitor y el personaje iluminado por la pantalla
 (function () {
   const { lib, C, W, H } = REEL;
-  let shade, key, warmKey, redKey, lastPose = "", root, world, poses = {}, glow, redGlow, hall, hallLight, warmRim, monitorScreen, charWrap, keysGlow, dust = [];
+  let door404, dPanel, dIn, dLeak, dFloor, shade, key, warmKey, redKey, lastPose = "", root, world, poses = {}, glow, redGlow, hall, hallLight, warmRim, monitorScreen, charWrap, keysGlow, dust = [];
   const CH = { x: 300, y: 690, w: 480 };
   const CAM = {
     wide: [1.0, 540, 900, 1.08], med: [1.75, 540, 930, 1.06], medL: [1.75, 470, 930, 1.05], cu: [2.7, 540, 860, 1.06],
-    ecu: [3.7, 540, 830, 1.05], zoom: [1.9, 520, 880, 2.0], final: [1.2, 540, 700, 1.04] };
-  REEL.scene({ id: "oficina", start: 0, end: 62.5, z: 0,
+    ecu: [3.7, 540, 830, 1.05], zoom: [1.9, 520, 880, 2.0], final: [1.2, 540, 700, 1.04], detras: [1.35, 400, 790, 1.12] };
+  REEL.scene({ id: "oficina", start: 0, end: 71, z: 0,
     mount(r) {
       root = r;
       world = CINE.box(r, { left: "0", top: "0", width: W + "px", height: H + "px", transformOrigin: "0 0" });
@@ -47,6 +47,16 @@
         background: `linear-gradient(90deg, ${lib.rgba(C.warm, 0.95)}, ${lib.rgba(C.warm, 0.55)})` });
       warmRim = CINE.box(world, { left: "0", top: "500px", width: "700px", height: "1000px", opacity: 0,
         background: `radial-gradient(60% 50% at 0% 45%, ${lib.rgba(C.warm, 0.35)}, transparent 70%)`, mixBlendMode: "screen" });
+      // la puerta de la Sala 404, detrás de su silla (solo aparece al final)
+      door404 = CINE.box(world, { left: "150px", top: "500px", width: "260px", height: "600px", opacity: 0 });
+      CINE.box(door404, { left: "-14px", top: "-14px", width: "288px", height: "614px", border: "14px solid #0D141F", background: "#000" });
+      dIn = CINE.box(door404, { left: "0", top: "0", width: "260px", height: "600px", background: "radial-gradient(60% 40% at 50% 45%, rgba(255,59,78,0.22), #000 75%)" });
+      dLeak = CINE.box(door404, { left: "0", top: "0", width: "6px", height: "600px", background: "rgba(255,90,100,0.9)", boxShadow: "0 0 24px rgba(255,59,78,0.9)", opacity: 0 });
+      dPanel = CINE.box(door404, { left: "0", top: "0", width: "260px", height: "600px", background: "linear-gradient(90deg,#151D2A,#0C121B)", border: "2px solid #1E2A3C", transformOrigin: "0 50%" });
+      CINE.box(dPanel, { left: "216px", top: "300px", width: "16px", height: "52px", borderRadius: "6px", background: "#3D4A5E" });
+      [40, 330].forEach((y) => CINE.box(dPanel, { left: "28px", top: y + "px", width: "204px", height: "230px", border: "2px solid #1B2535" }));
+      CINE.txt(door404, "SALA 404", { left: "40px", top: "-74px", width: "180px", height: "46px", borderRadius: "6px", background: "#141C28", color: "#6C7D98", textAlign: "center", lineHeight: "46px", font: `800 26px ${REEL.FONT.mono}`, letterSpacing: "3px" });
+      dFloor = CINE.box(world, { left: "120px", top: "1080px", width: "420px", height: "60px", opacity: 0, background: "radial-gradient(50% 50% at 30% 0%, rgba(255,59,78,0.35), transparent 70%)" });
       // personaje (todas las poses, se muestra una)
       charWrap = CINE.box(world, { left: CH.x + "px", top: CH.y + "px", width: CH.w + "px", height: CH.w + "px", transformOrigin: "50% 100%" });
       ["lookDown", "surprised", "sad", "skeptic", "turnLeft", "oops", "thinking", "ohNo", "base", "lookLeft", "lookRight", "lookUp", "tired", "blink"].forEach((p) => {
@@ -104,6 +114,12 @@
       charWrap.style.filter = `brightness(${(dark * flick * 1.15).toFixed(3)}) saturate(0.85) contrast(1.12) drop-shadow(8px -2px 16px rgba(60,141,255,0.35))`;
       key.style.opacity = flick.toFixed(3); warmKey.style.opacity = (hallOn * 0.65).toFixed(3); redKey.style.opacity = (ra * (0.6 + 0.4 * Math.sin(t * 30))).toFixed(3);
       monitorScreen.style.background = ra > 0.05 ? lib.mix("#0B1D36", "#5A0E18", ra) : "#0B1D36";
+      // Sala 404: surge de la sombra detrás de él y la puerta se abre despacio
+      const dOn = k === "detras" ? lib.ease.inOutCubic(lib.P(t, 54.0, 1.2)) : 0, op = lib.ease.inOutCubic(lib.P(t, 55.6, 3.4));
+      door404.style.opacity = dOn.toFixed(3); dFloor.style.opacity = (dOn * op).toFixed(3);
+      dPanel.style.transform = `perspective(1200px) rotateY(${(-62 * op).toFixed(1)}deg)`;
+      dLeak.style.opacity = (op > 0.01 && op < 0.15 ? 1 : 0).toString();
+      if (k === "detras") { charWrap.style.filter = `brightness(${(0.55 * flick).toFixed(3)}) saturate(0.7) contrast(1.15)`; glow.style.opacity = (0.6 * flick).toFixed(3); }
       dust.forEach((d) => { d.n.style.transform = `translate(${(d.x + Math.sin(t * 0.4 + d.ph) * 30).toFixed(1)}px,${(d.y - ((t * d.sp) % 400)).toFixed(1)}px)`; d.n.style.opacity = (0.3 + 0.3 * Math.sin(t + d.ph)).toFixed(2); });
     } });
 })();

@@ -2,7 +2,7 @@
 (function () {
   const { lib, C, FONT } = REEL;
   let wrap, line, spans = [], cur = -1, grain, gctx, gimg;
-  REEL.scene({ id: "subs", start: 0, end: 62.5, z: 100,
+  REEL.scene({ id: "subs", start: 0, end: 71, z: 100,
     mount(root) {
       // grano y viñeta de película
       const cv = lib.el("canvas", { position: "absolute", left: "0", top: "0", width: "1080px", height: "1920px", opacity: 0.08, mixBlendMode: "overlay" }, root);
@@ -18,7 +18,7 @@
       let gi = -1;
       SUBS.forEach((g, i) => { if (t >= g.s - 0.05 && t < g.e + 0.4) gi = i; });
       if (gi >= 0 && SUBS[gi + 1] && t >= SUBS[gi + 1].s - 0.05) gi++;
-      if (t >= 54.0) gi = -1;   // en el cierre mandan los rótulos
+      if (t >= 59.2) gi = -1;   // negro y cierre: mandan los rótulos
       if (gi !== cur) { line.innerHTML = ""; spans = []; if (gi >= 0) SUBS[gi].w.forEach((w) => { const s = lib.el("span", { margin: "0 9px", display: "inline-block" }, line); s.textContent = w[0]; spans.push(s); }); cur = gi; }
       wrap.style.opacity = gi < 0 ? 0 : 1;
       if (gi < 0) return;

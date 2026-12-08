@@ -1,0 +1,40 @@
+{
+  "total": 47.778,
+  "lines": [
+    {
+      "text": "Elegí la opción B. Me quedé para rastrear la IP. Pero lo que encontré… no debería ser posible.",
+      "start": 0.0,
+      "duration": 7.158
+    },
+    {
+      "text": "El acceso no venía de fuera. Venía de dentro del edificio.",
+      "start": 7.158,
+      "duration": 4.676
+    },
+    {
+      "text": "Busqué el origen en los registros… y apareció un usuario que llevaba dos años eliminado.",
+      "start": 11.833,
+      "duration": 6.034
+    },
+    {
+      "text": "Intenté bloquear la conexión. Pero antes de confirmar… alguien abrió una nueva sesión con mi propio nombre.",
+      "start": 17.868,
+      "duration": 7.471
+    },
+    {
+      "text": "Entonces recibí un mensaje desde una cuenta que había sido eliminada hace dos años.",
+      "start": 25.339,
+      "duration": 6.034
+    },
+    {
+      "text": "Abrí la cámara del pasillo. Estaba vacío. Pero entonces… el sistema detectó movimiento detrás de mi silla.",
+      "start": 31.373,
+      "duration": 8.516
+    },
+    {
+      "text": "¿Abro la puerta o reviso primero los registros? Comenta A o B. La Parte 3 continúa mañana.",
+      "start": 39.889,
+      "duration": 7.889
+    }
+  ]
+}
