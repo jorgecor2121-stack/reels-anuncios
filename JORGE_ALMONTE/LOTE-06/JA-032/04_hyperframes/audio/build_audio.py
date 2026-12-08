@@ -81,7 +81,8 @@ add(load(f"{SFX}/ping.mp3"), 66.1, 0.3); add(load(f"{SFX}/sparkle.mp3"), 68.36, 
 # en el negro (59.2–62.6) se apaga el aire: corte seco
 ambg = np.ones(N); ambg[(tt >= 59.2) & (tt < 62.6)] = 0.0
 voice = load("assets/narracion.wav"); v = np.zeros(N); v[: min(N, len(voice))] = voice[:N]
-mix = v * 0.9 + fx * 0.22 + (amb * ambg + drone) * 0.16
+v /= max(1e-6, np.abs(v).max()); v = np.tanh(v * 2.2) / np.tanh(2.2)   # voz al frente: normalizada y comprimida
+mix = v * 1.0 + fx * 0.09 + (amb * ambg + drone) * 0.07   # pedido de Jorge (8-dic): la voz mucho más alta que el ambiente
 mix /= max(1e-6, np.abs(mix).max()) / 0.9
-subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", "assets/audio.wav"], input=mix.tobytes(), check=True)
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f64le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", "loudnorm=I=-13:TP=-1.0:LRA=9", "-ar", "48000", "-ac", "2", "assets/audio.wav"], input=mix.tobytes(), check=True)
 print("ok")
