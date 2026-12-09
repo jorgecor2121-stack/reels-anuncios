@@ -79,6 +79,7 @@ música `scripts/musica_cine.py`. Úsala cuando el usuario pida un reel "cinemat
 6. Commit y push del guion, props y video a `main`.
 
 ## Publicar en Instagram (Composio, toolkit `instagram`, cuenta del usuario, ahora @jorgealmonteia)
+**Cuenta (9-dic-2026):** en Composio hay dos Instagram conectados; en este repo usar SIEMPRE `account: "jorgealmonteia"` (en el workbench `run_composio_tool(..., account="jorgealmonteia")`). Nunca @theblack.clinic.
 1. `INSTAGRAM_POST_IG_USER_MEDIA` con `ig_user_id: "me"`, `media_type: "REELS"`, `video_url` (enlace raw de arriba), `caption`, `share_to_feed: true`.
    Si existe `portadas/reel-NN.jpg`, añade `cover_url: https://raw.githubusercontent.com/jorgecor2121-stack/reels-anuncios/main/portadas/reel-NN.jpg`.
    Si `publicar/reel-NN.txt` existe, úsalo tal cual como caption.
