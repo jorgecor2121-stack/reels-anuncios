@@ -1,0 +1,20 @@
+{
+  "total": 11.962,
+  "lines": [
+    {
+      "text": "Señor, nosotros no lo hemos llamado.",
+      "start": 0.0,
+      "duration": 3.161
+    },
+    {
+      "text": "Hay una solicitud de acceso desde un dispositivo nuevo.",
+      "start": 3.561,
+      "duration": 4.127
+    },
+    {
+      "text": "No, señor. Esa solicitud acaba de entrar.",
+      "start": 8.088,
+      "duration": 3.474
+    }
+  ]
+}

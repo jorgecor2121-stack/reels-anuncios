@@ -1,0 +1,14 @@
+{
+  "id": "JA-035",
+  "titulo": "La llamada · Parte 2: El número oficial",
+  "franja": "ALCANCE · serie de suspenso sobre estafas digitales (parte 2 de 5)",
+  "pilar": "seguridad digital — dramatización centrada en la víctima y en las señales de alerta (sin instrucciones de fraude)",
+  "serie": {"codigo": "JA-034", "partes": 5, "titulos": ["El banco me llamó", "El número oficial", "La recuperación de cuenta", "El verdadero número", "Quién estaba detrás de la llamada"]},
+  "brief": "prompt de Jorge (9-dic) «PROYECTO JA-034 — LA LLAMADA · PARTE 2: EL NÚMERO OFICIAL»; el público eligió la opción C (colgar y llamar al número oficial)",
+  "continuidad": "empieza donde termina la Parte 1; no resume ni resuelve; no revela quién está detrás ni cómo consiguieron los datos",
+  "formato": "primera persona (mi teléfono y la app de un banco ficticio) con primeros planos del mismo protagonista (misma ropa y rasgos)",
+  "motor": "HyperFrames (04_hyperframes)",
+  "duracion_s": 88.0,
+  "cta": {"accion": "COMENTAR", "hablado": "¿Bloqueo también mi línea o espero a que el banco termine la investigación? Comenta A o B. La Parte 3 continúa mañana."},
+  "voz": "Narrador: ElevenLabs «David» (K3TeN3ZVK8WnOeJ0NYqZ), eleven_v4 0.5/0.5; operadora: «Daniela – Customer service» (bhgqRDLyu59DnGyrLFoz) con filtro de teléfono"
+}
