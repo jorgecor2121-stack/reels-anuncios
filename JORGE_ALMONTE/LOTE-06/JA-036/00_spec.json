@@ -1,0 +1,14 @@
+{
+  "id": "JA-036",
+  "titulo": "La llamada · Parte 3: La recuperación de cuenta",
+  "franja": "ALCANCE · serie de suspenso sobre estafas digitales (parte 3 de 5)",
+  "pilar": "seguridad digital — dramatización centrada en la víctima y en las señales de alerta (sin instrucciones de fraude)",
+  "serie": {"codigo": "JA-034", "partes": 5, "titulos": ["El banco me llamó", "El número oficial", "La recuperación de cuenta", "El verdadero número", "Quién estaba detrás de la llamada"]},
+  "brief": "Jorge (10-dic): «crea la otra parte B» — sigue la opción B de la Parte 2 (esperar al banco)",
+  "continuidad": "empieza donde termina la Parte 2 («Sabemos que llamaste al banco»); no resuelve, no revela quién está detrás ni cómo; deja la pista de que el caso «no existe» para la Parte 4",
+  "formato": "primera persona (mi teléfono, banco ficticio) con primeros planos del mismo protagonista",
+  "motor": "HyperFrames (04_hyperframes)",
+  "duracion_s": 80.0,
+  "cta": {"accion": "COMENTAR", "hablado": "¿Voy en persona al banco o llamo a la policía? Comenta A o B. La Parte 4 continúa mañana."},
+  "voz": "Narrador: «David» (K3TeN3ZVK8WnOeJ0NYqZ); operadora: «Daniela – Customer service» (bhgqRDLyu59DnGyrLFoz); segundo operador: «Brian – Customer Service» (OTSj1sNdhDt4uHjiInem); ambos con filtro de teléfono"
+}
