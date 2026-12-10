@@ -48,7 +48,27 @@ if (!pptr || !chrome) throw new Error("Falta Chrome o puppeteer-core: corre `npx
       a.forEach((x, i) => { const y = b[i]; if (!y || y.txt !== x.txt) return;
         if (Math.max(Math.abs(x.l - y.l), Math.abs(x.t - y.t), Math.abs(x.r - y.r), Math.abs(x.b - y.b)) > 1.5) return;
         if (x.l < S.L - 1 || x.r > W - S.R + 1 || x.t < S.T - 1 || x.b > H - S.B + 1) bad.push(`"${x.txt.slice(0, 28)}" [${Math.round(x.l)},${Math.round(x.t)} → ${Math.round(x.r)},${Math.round(x.b)}]`); });
-      return bad;
+      // dentro del teléfono: nada se sale de la pantalla (margen 20 px) y ningún texto queda cortado
+      const scr = document.getElementById("pantalla");
+      if (scr && scr.offsetParent !== null) {
+        const R = scr.getBoundingClientRect(), k = R.width / scr.offsetWidth;
+        for (const el of scr.querySelectorAll("*")) {
+          if (el.offsetParent === null || el.closest("[data-libre]")) continue;
+          let op = 1; for (let a2 = el; a2 && a2 !== scr; a2 = a2.parentElement) op *= parseFloat(getComputedStyle(a2).opacity);
+          if (op < 0.5) continue;
+          if (el.parentElement === scr) continue;
+          const cs = getComputedStyle(el), leaf = el.childElementCount === 0 && el.textContent.trim();
+          const visual = cs.backgroundColor !== "rgba(0, 0, 0, 0)" || cs.backgroundImage !== "none" || parseFloat(cs.borderTopWidth) > 0 || el.tagName === "svg";
+          let r;
+          if (leaf) { const rg = document.createRange(); rg.selectNodeContents(el); r = rg.getBoundingClientRect(); if (visual) { const q = el.getBoundingClientRect(); r = { left: Math.min(r.left, q.left), right: Math.max(r.right, q.right), top: Math.min(r.top, q.top), bottom: Math.max(r.bottom, q.bottom), width: 9, height: 9 }; } }
+          else if (visual) r = el.getBoundingClientRect(); else continue;
+          if (r.width < 2 || r.height < 2) continue;
+          const m = 20 * k, name = (el.textContent || el.tagName).trim().slice(0, 26);
+          if (r.left < R.left + m - 1 || r.right > R.right - m + 1 || r.top < R.top - 1 || r.bottom > R.bottom + 1) bad.push(`PANTALLA "${name}" se sale [${Math.round((r.left - R.left) / k)},${Math.round((r.top - R.top) / k)} → ${Math.round((r.right - R.left) / k)},${Math.round((r.bottom - R.top) / k)}]`);
+          if (el.childElementCount === 0 && el.textContent.trim() && el.scrollWidth > el.clientWidth + 2) bad.push(`CORTADO "${name}" (${el.scrollWidth} > ${el.clientWidth})`);
+        }
+      }
+      return [...new Set(bad)];
     }, t);
     hits.forEach((h) => fuera.push(`FUERA DE ZONA t=${t}: ${h}`));
     const f = path.join(out, `t${t.toFixed(4).padStart(7, "0")}.png`);

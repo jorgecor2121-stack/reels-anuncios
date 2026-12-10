@@ -8,8 +8,7 @@
     CINE.txt(b, text, { left: "150px", top: "0", color: C.light, font: `900 46px ${FONT.display}`, lineHeight: "142px", whiteSpace: "nowrap" }); return b; };
   REEL.scene({ id: "titulos", start: 0, end: 81, z: 50,
     mount(r) {
-      tag = CINE.txt(r, "DRAMATIZACIÓN · FICCIÓN", { right: "120px", top: "170px", color: "rgba(232,241,255,0.55)", font: `600 22px ${FONT.mono}`, letterSpacing: "3px" });
-      CINE.txt(r, "CIFRAS DE EJEMPLO", { right: "120px", top: "204px", color: "rgba(232,241,255,0.45)", font: `600 20px ${FONT.mono}`, letterSpacing: "3px" }).className = "ej";
+      tag = CINE.txt(r, "DRAMATIZACIÓN · FICCIÓN · CIFRAS DE EJEMPLO", { left: "220px", top: "156px", width: "640px", height: "40px", borderRadius: "20px", background: "rgba(3,6,12,0.78)", border: "1px solid rgba(232,241,255,0.14)", color: "rgba(232,241,255,0.7)", textAlign: "center", font: `600 18px ${FONT.mono}`, lineHeight: "38px", letterSpacing: "1px", whiteSpace: "nowrap", zIndex: 3 });
       cta = CINE.box(r, { left: "108px", top: "230px", width: "864px", height: "1300px" });
       q = CINE.box(cta, { left: "0", top: "60px", width: "864px", textAlign: "center", color: C.light, font: `900 70px ${FONT.display}`, lineHeight: "1.08", letterSpacing: "-1px" });
       q.innerHTML = `¿QUÉ HAGO<br><span style="color:${C.red}">AHORA?</span>`;
@@ -21,7 +20,7 @@
     },
     render(lt, t) {
       TT = t;
-      tag.style.opacity = t < 7 || t >= 70.6 ? 1 : 0;
+      tag.style.opacity = t < 7 || t >= 70.6 ? 1 : 0; tag.style.top = t >= 70.6 ? "156px" : "156px";
       cta.style.display = t >= 70.6 ? "block" : "none";
       if (t < 70.6) return;
       show(q, 70.65); show(oa, 71.0); show(ob, 72.0); show(com, 73.55); show(p3, 75.55); show(brand, 76.2);
