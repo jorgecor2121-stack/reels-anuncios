@@ -3,10 +3,10 @@
   const { lib, C, W, H } = REEL;
   let root, world, poses = {}, wrap, cool, redK, rim, lastPose = "", glowRed;
   const POSES = { escucha: [[13.4, "thinking"], [14.4, "lookDown"]], alivio: [[28.0, "lookDown"], [29.0, "base"], [30.4, "blink"], [30.55, "base"]],
-    pregunta: [[49.0, "skeptic"], [50.2, "thinking"]], helado: [[58.6, "surprised"], [60.2, "worried"]], mirada: [[69.4, "lookDown"], [69.85, "base"]] };
+    pregunta: [[49.0, "skeptic"], [50.2, "thinking"]], helado: [[58.6, "surprised"], [60.2, "worried"]], mirada: [[69.4, "lookDown"], [69.85, "base"]], pregunta2: [[73.79, "skeptic"], [75.6, "thinking"]] };
   // [escala inicial, final, desplazamiento y]
-  const CAM = { escucha: [1.0, 1.06, 0], alivio: [1.0, 1.08, 0], helado: [1.12, 1.2, -40], pregunta: [1.04, 1.1, -10], mirada: [1.08, 1.12, -20] };
-  REEL.scene({ id: "personaje", start: 0, end: 81, z: 12,
+  const CAM = { escucha: [1.0, 1.06, 0], alivio: [1.0, 1.08, 0], helado: [1.12, 1.2, -40], pregunta: [1.04, 1.1, -10], pregunta2: [1.0, 1.08, -10], mirada: [1.08, 1.12, -20] };
+  REEL.scene({ id: "personaje", start: 0, end: 200, warp: true, z: 12,
     mount(r) {
       root = r;
       CINE.box(r, { inset: "0", background: "linear-gradient(180deg,#05090F 0%,#020306 100%)" });
@@ -28,13 +28,14 @@
       const sh = CINE.shotAt(t);
       root.style.display = sh[2] === "pj" ? "block" : "none";
       if (sh[2] !== "pj") return;
+      t = CINE.tc(t);   // en los insertos, el tiempo nuevo
       const k = sh[3], [s0, s1, dy] = CAM[k], u = lib.P(t, sh[0], sh[1] - sh[0]), s = s0 + (s1 - s0) * lib.ease.inOutCubic(u);
       const fixed = k === "mirada", jx = fixed ? 0 : Math.sin(t * 1.4) * 3, jy = fixed ? 0 : Math.cos(t * 1.1) * 3;
       world.style.transform = `translate(${jx.toFixed(1)}px,${(dy + jy).toFixed(1)}px) scale(${s.toFixed(4)})`;
       let p = POSES[k][0][1]; for (const [a, n] of POSES[k]) if (t >= a) p = n;
       for (const n in poses) poses[n].style.display = n === p ? "block" : "none";
       if (p !== lastPose) { const m = `url(assets/personaje/${p}.png)`; [cool, rim, redK].forEach((x) => { x.style.webkitMaskImage = m; x.style.maskImage = m; }); lastPose = p; }
-      const a = CINE.lastAlert(t), ra = t - a >= 0 ? Math.max(0, 1 - (t - a) / 2.2) : 0, flick = 0.88 + 0.08 * Math.sin(t * 11) * Math.sin(t * 2.7);
+      const ra = CINE.INS ? 0 : CINE.alertK(t), flick = 0.88 + 0.08 * Math.sin(t * 11) * Math.sin(t * 2.7);
       const red = k === "helado" || k === "mirada" ? 0.55 : 0;
       wrap.style.filter = `brightness(${(0.72 * flick).toFixed(3)}) saturate(0.8) contrast(1.15)`;
       rim.style.opacity = flick.toFixed(3); redK.style.opacity = Math.max(red, ra).toFixed(3);

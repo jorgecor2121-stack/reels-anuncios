@@ -10,8 +10,10 @@ op = [l.strip() for f in ("02_guion_operadora.txt", "02_guion_operador2.txt") fo
 TXT = {"H": "Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo."}
 for i, l in enumerate(gu): TXT[f"N{i}"] = l
 for i, l in enumerate(op): TXT[f"O{i}"] = "«" + l + "»"
+for i, l in enumerate(l.strip() for l in open(f"{A}/../02_guion_extra.txt") if l.strip()): TXT[f"X{i}"] = l
+TXT["O2"] = "«" + open(f"{A}/../02_guion_operador2b.txt").read().strip() + "»"
 # orden y silencio ANTES de cada línea
-ORDEN = [("H", 0.3), ("N0", 0.35), ("N1", 0.3), ("O0", 0.3), ("N2", 0.5), ("N3", 0.9), ("N4", 0.4), ("N5", 0.4), ("O1", 0.3), ("N6", 0.7), ("N7", 1.0)]
+ORDEN = [("H", 0.3), ("N0", 0.35), ("N1", 0.3), ("O0", 0.3), ("N2", 0.5), ("X0", 0.6), ("N3", 0.7), ("N4", 0.4), ("X1", 0.35), ("N5", 0.6), ("O1", 0.3), ("X2", 0.5), ("O2", 0.3), ("N6", 0.6), ("N7", 1.0)]
 PHONE = "highpass=f=320,lowpass=f=3300,acompressor=threshold=0.1:ratio=6,volume=1.6"
 segs, t, out, timeline = [], 0.0, [], []
 norm = lambda s: re.sub(r"[^\wáéíóúñü]", "", s.lower())

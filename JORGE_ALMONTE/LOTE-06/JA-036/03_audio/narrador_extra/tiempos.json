@@ -1,0 +1,20 @@
+{
+  "total": 23.639,
+  "lines": [
+    {
+      "text": "Me serví un vaso de agua. Abrí la aplicación y revisé mis cuentas, una por una. Todo parecía en orden.",
+      "start": 0.0,
+      "duration": 7.393
+    },
+    {
+      "text": "Intenté recuperarla con mi correo. Pero el código no me llegaba a mí… se enviaba a un correo que yo no conocía.",
+      "start": 7.793,
+      "duration": 7.889
+    },
+    {
+      "text": "Le pregunté si alguien del banco me había llamado a las seis y cincuenta. Revisó el sistema en silencio. Y me dijo:",
+      "start": 16.082,
+      "duration": 7.158
+    }
+  ]
+}

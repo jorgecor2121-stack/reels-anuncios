@@ -40,7 +40,7 @@
     const k = lib.ease.outBack(lib.P(t, t0, d)); n.style.opacity = lib.P(t, t0, 0.12).toFixed(2); n.style.transform = `translateY(${((1 - k) * 30).toFixed(1)}px) scale(${(0.94 + 0.06 * k).toFixed(3)})`; };
   const card = (p, y, h, col) => CINE.box(p, { left: M + "px", top: y + "px", width: CW + "px", height: h + "px", borderRadius: "28px", background: "rgba(14,24,40,0.96)", border: `2px solid ${lib.rgba(col, 0.85)}`, boxShadow: `0 0 36px ${lib.rgba(col, 0.2)}`, overflow: "hidden" });
 
-  REEL.scene({ id: "telefono", start: 0, end: 80, z: 10,
+  REEL.scene({ id: "telefono", start: 0, end: 200, warp: true, z: 10,
     mount(r) {
       root = r;
       // cuarto oscuro detrás del teléfono (desenfocado): ventana del atardecer fría, lámpara cálida lejana
@@ -179,16 +179,35 @@
       E.hiQ = row(400, "TU BANCO", "Servicio al cliente · 4:57", "6:50 p. m.", C.light);
       row(550, "+1 (809) 555-0142", "Seguridad · Fraude · 2:51", "6:42 p. m.", C.red);
       E.hiMark = center(hi, "¿CON QUIÉN HABLÉ?", 760, { color: C.accent, font: disp(58, 900) });
+      // inserto 1: reviso mis cuentas (todo en orden)
+      const sd = layer("saldo", "linear-gradient(180deg,#0B1A30 0%,#050A14 70%)"); HR.push(status(sd));
+      ico(sd, M, 130, 110); T(sd, "TU BANCO", M + 136, 140, { color: C.light, font: disp(46, 900) }); T(sd, "Mis cuentas", M + 136, 196, { color: C.grey, font: mono(26, 700) });
+      const acc = (y, a, b) => { const c = card(sd, y, 150, C.grey); T(c, a, 34, 26, { color: C.light, font: disp(40, 800), whiteSpace: "nowrap" });
+        T(c, b, 34, 86, { color: C.grey, font: mono(26, 700) }); T(c, "✓", CW - 100, 36, { width: "60px", textAlign: "center", color: C.green, font: disp(60, 900) }); return c; };
+      E.sd1 = acc(330, "Cuenta de ahorros", "••4821 · sin movimientos"); E.sd2 = acc(510, "Cuenta corriente", "••1093 · sin movimientos"); E.sd3 = acc(690, "Tarjeta de crédito", "••7710 · sin movimientos");
+      E.sdOk = pill(sd, M, 900, CW, C.green, "✓ TODO EN ORDEN", 34); E.sdOk.style.height = "90px"; E.sdOk.style.lineHeight = "86px"; E.sdOk.style.borderRadius = "45px";
+      // inserto 2: el código de recuperación va a otro correo
+      const cd = layer("codigo", "linear-gradient(180deg,#0B1A30 0%,#050A14 70%)"); HR.push(status(cd));
+      lock(cd, SW / 2 - 70, 130, 140, C.cyan);
+      center(cd, "RECUPERAR ACCESO", 300, { color: C.light, font: disp(60), letterSpacing: "-1px", whiteSpace: "nowrap" });
+      E.cdBtn = T(cd, "Enviar código a mi correo", M, 420, { width: CW + "px", height: "120px", borderRadius: "60px", background: C.blue, color: "#fff", textAlign: "center", font: disp(40, 800), lineHeight: "120px", whiteSpace: "nowrap" });
+      E.cdWait = center(cd, "", 590, { color: C.grey, font: mono(32, 700) });
+      E.cdC = card(cd, 670, 210, C.red); T(E.cdC, "CÓDIGO ENVIADO A", 34, 28, { color: C.grey, font: mono(26, 700), letterSpacing: "2px" });
+      T(E.cdC, "m•••••@•••••.com", 34, 76, { color: C.red, font: mono(52, 800), whiteSpace: "nowrap" }); T(E.cdC, "Correo no reconocido", 34, 150, { color: C.grey, font: mono(26, 700) });
+      E.cdSt = stamp(cd, 940, 50);
+      // inserto 3: el banco no tiene registro de mi llamada (en la llamada con la otra persona)
+      E.c4 = card(cl, 650, 220, C.cyan); E.c4a = T(E.c4, "", 34, 28, { color: C.grey, font: mono(26, 700), letterSpacing: "2px" });
+      E.c4b = T(E.c4, "", 34, 80, { width: CW - 68 + "px", color: C.light, font: disp(46, 900), lineHeight: "1.12" });
     },
     render(lt, t) {
       const sh = CINE.shotAt(t);
       root.style.display = sh[2] === "tel" ? "block" : "none";
       if (sh[2] !== "tel") return;
-      const sc = sh[3], ck = sh[4], [s0, s1, fx, fy, px, py, rot] = CAM[ck], u = lib.P(t, sh[0], sh[1] - sh[0]);
+      const sc = sh[3], ck = sh[4], [s0, s1, fx, fy, px, py, rot] = CAM[ck], tn = CINE.tc(t), ins = CINE.INS, u = lib.P(tn, sh[0], sh[1] - sh[0]);
       const s = s0 + (s1 - s0) * lib.ease.inOutCubic(u);
-      const a = CINE.lastAlert(t), ra = t - a >= 0 ? Math.max(0, 1 - (t - a) / 2.2) : 0;
+      const ra = CINE.alertK(t);
       const hk = ck === "mesa" || ck === "fija" ? 0 : (ck === "sacude" ? 2.2 : 1) * (1 + ra * 2);
-      let jx = (Math.sin(t * 1.7) * 4 + Math.sin(t * 5.3) * 1.5) * hk, jy = (Math.cos(t * 1.3) * 4 + Math.sin(t * 4.1) * 1.2) * hk, jr = Math.sin(t * 0.9) * 0.4 * hk;
+      let jx = (Math.sin(tn * 1.7) * 4 + Math.sin(tn * 5.3) * 1.5) * hk, jy = (Math.cos(tn * 1.3) * 4 + Math.sin(tn * 4.1) * 1.2) * hk, jr = Math.sin(tn * 0.9) * 0.4 * hk;
       if (sc === "aviso" && t >= 63.7 && ((t - 63.7) % 1.0) < 0.45) { jx += Math.sin(t * 160) * 6; jr += Math.sin(t * 140) * 0.6; }   // vibra
       cam.style.transformOrigin = `${fx}px ${fy}px`;
       cam.style.transform = `translate(${(px - fx + jx).toFixed(1)}px,${(py - fy + jy).toFixed(1)}px) scale(${s.toFixed(4)}) rotate(${(rot + jr).toFixed(2)}deg)`;
@@ -197,11 +216,11 @@
       hook.style.display = ck === "mesa" ? "block" : "none";
       if (ck === "mesa") { hookA.style.opacity = lib.P(t, 0.3, 0.2).toFixed(2); hookB.style.opacity = lib.P(t, 2.0, 0.2).toFixed(2);
         hookB.style.transform = `translateX(${(t > 2.0 && t < 2.3 ? Math.sin(t * 90) * 10 : 0).toFixed(1)}px)`; }
-      const redScreen = ["clave"].includes(sc) || (sc === "aviso" && t >= 64.7) || sc === "noexiste" && t >= 56.7 || sc === "correo" && t >= 38.0 || sc === "mensaje" && t >= 67.3;
-      glowRed.style.opacity = Math.max(ra * (0.65 + 0.35 * Math.sin(t * 22)), redScreen ? 0.4 + 0.1 * Math.sin(t * 6) : 0).toFixed(3);
-      glowBlue.style.opacity = redScreen ? 0.2 : (0.85 + 0.1 * Math.sin(t * 2.3)).toFixed(3);
+      const redScreen = ["clave"].includes(sc) || (sc === "codigo" && tn >= 60.1) || (sc === "registro" && tn >= 83.6) || (sc === "aviso" && t >= 64.7) || sc === "noexiste" && t >= 56.7 || sc === "correo" && t >= 38.0 || sc === "mensaje" && t >= 67.3;
+      glowRed.style.opacity = Math.max(ra * (0.65 + 0.35 * Math.sin(tn * 22)), redScreen ? 0.4 + 0.1 * Math.sin(tn * 6) : 0).toFixed(3);
+      glowBlue.style.opacity = redScreen ? 0.2 : (0.85 + 0.1 * Math.sin(tn * 2.3)).toFixed(3);
       phone.style.boxShadow = `0 40px 120px rgba(0,0,0,0.8), 0 0 ${(80 + ra * 80).toFixed(0)}px ${lib.rgba(redScreen || ra > 0.1 ? C.red : C.blue, 0.25 + ra * 0.3)}`;
-      const key = { caso: "call", consejo: "call", caso2: "call", noexiste: "call", aviso: "reloj" }[sc] || sc;
+      const key = { caso: "call", consejo: "call", caso2: "call", noexiste: "call", registro: "call", aviso: "reloj" }[sc] || sc;
       for (const n in L) L[n].style.display = n === key ? "block" : "none";
       const hh = CINE.hora(t); HR.forEach((n) => (n.textContent = hh));
       if (key === "mensaje") { const fin = t >= 66.0;
@@ -209,12 +228,18 @@
         if (fin) { pop(E.bub2, t, 67.37, 0.3); pop(E.bub2t, t, 67.6); } else { E.bub2.style.display = E.bub2t.style.display = "none"; } }
       if (key === "espera") { pop(E.es1, t, 10.2); pop(E.es2, t, 11.9); }
       if (key === "call") {
-        const second = sc === "caso2" || sc === "noexiste";
-        E.clTimer.textContent = CINE.mmss(CINE.callSecs(t)); E.waveLbl.textContent = second ? "Operador · otra persona" : "Operadora";
-        const talk = (t >= 20.74 && t < 25.32) || (t >= 54.73 && t < 58.23), f = Math.floor(t * 20);
+        const second = sc === "caso2" || sc === "noexiste" || sc === "registro", rg = sc === "registro";
+        E.clTimer.textContent = CINE.mmss(rg ? Math.floor((58.4 - 48.6 + ins.lt) * 1.3) : CINE.callSecs(t)); E.waveLbl.textContent = second ? "Operador · otra persona" : "Operadora";
+        const talk = rg ? tn >= 81.16 && tn < 84.89 : (t >= 20.74 && t < 25.32) || (t >= 54.73 && t < 58.23), f = Math.floor(tn * 20);
         E.bars.forEach((b, i) => { const h = 10 + (talk ? (0.25 + 0.75 * lib.hash(i, f)) * 180 * (0.6 + 0.4 * Math.sin(i * 0.5 + t * 3)) : 4 * lib.hash(i, f));
-          b.style.height = h.toFixed(0) + "px"; b.style.top = (110 - h / 2).toFixed(0) + "px"; b.style.background = sc === "noexiste" && t >= 56.7 ? C.red : C.green; });
-        [E.c1, E.c2, E.c3, E.clStamp].forEach((n) => (n.style.display = "none"));
+          b.style.height = h.toFixed(0) + "px"; b.style.top = (110 - h / 2).toFixed(0) + "px"; b.style.background = (sc === "noexiste" && t >= 56.7) || (rg && tn >= 83.6) ? C.red : C.green; });
+        [E.c1, E.c2, E.c3, E.c4, E.clStamp].forEach((n) => (n.style.display = "none")); E.c2.style.opacity = 1; E.clStamp.style.top = "1000px";
+        if (rg) { const res = tn >= 82.6; E.c4.style.borderColor = res ? C.red : lib.rgba(C.cyan, 0.85);
+          E.c4a.textContent = res ? "LLAMADAS REGISTRADAS HOY" : "REVISANDO EL SISTEMA";
+          E.c4b.textContent = res ? "0 llamadas con usted" : "Buscando llamada de las 6:50" + ".".repeat(1 + Math.floor(tn * 2) % 3);
+          E.c4b.style.color = res ? C.red : C.light; pop(E.c4, tn, 78.1);
+          fit(E.clStamp, "SIN REGISTRO", 58); pop(E.clStamp, tn, 83.6, 0.25); E.clStamp.style.top = "900px";
+          if (tn >= 83.6) E.clStamp.style.transform = `rotate(-3deg) scale(${(1.3 - 0.3 * lib.ease.outExpo(lib.P(tn, 83.6, 0.25))).toFixed(3)})`; }
         if (sc === "caso") { pop(E.c1, t, 15.5); pop(E.c2, t, 17.3); }
         if (sc === "consejo") pop(E.c3, t, 21.8);
         if (sc === "caso2") pop(E.c2, t, 52.0);
@@ -223,10 +248,10 @@
         E.waveLbl.style.color = talk ? C.light : C.grey;
       }
       if (key === "reloj") { const av = sc === "aviso";
-        E.rlH.textContent = av ? "7:47" : "7:20";
+        E.rlH.textContent = av ? "7:47" : hh;
         E.rlIco.textContent = av ? "💬" : "✉"; E.rlIco.style.background = av ? C.red : C.blue;
         E.rlA.textContent = av ? "+1 (809) 555-0142" : "Correo · TU BANCO"; E.rlB.textContent = av ? "Nuevo mensaje" : "Su recuperación de cuenta fue aprobada";
-        pop(E.rlN, t, av ? 64.7 : 33.4, 0.45); E.rlM.style.display = av && t >= 65.8 ? "block" : "none"; }
+        pop(E.rlN, t, av ? 64.7 : ins ? 999 : 33.4, 0.45); E.rlM.style.display = av && t >= 65.8 ? "block" : "none"; }
       if (key === "correo") { fit(E.coSt, "YO NO APROBÉ NADA", 58); pop(E.coSt, t, 38.0, 0.25); if (t >= 38.0) E.coSt.style.transform = `rotate(-3deg) scale(${(1.3 - 0.3 * lib.ease.outExpo(lib.P(t, 38.0, 0.25))).toFixed(3)})`; }
       if (key === "app") { const go = t >= 40.8, err = t >= 42.2;
         E.apBtn.textContent = err ? "Ingresar" : go ? "Ingresando" + ".".repeat(1 + Math.floor(t * 3) % 3) : "Ingresar";
@@ -235,6 +260,14 @@
       if (key === "clave") pop(E.cvC, t, 44.6);
       if (key === "saliente") { const p = (t * 1.1) % 1; E.saRing.style.transform = `scale(${(1 + p * 0.5).toFixed(3)})`; E.saRing.style.opacity = (1 - p).toFixed(2);
         E.saDots.textContent = "Llamando" + ".".repeat(1 + Math.floor(t * 2) % 3); }
+      if (key === "saldo") { pop(E.sd1, tn, 34.6); pop(E.sd2, tn, 35.9); pop(E.sd3, tn, 36.5); pop(E.sdOk, tn, 37.4, 0.4); }
+      if (key === "codigo") { const sent = tn >= 55.0, waiting = tn >= 56.0 && tn < 58.8;
+        E.cdBtn.textContent = sent ? "Código enviado" : "Enviar código a mi correo"; E.cdBtn.style.background = sent ? "#3A4A60" : C.blue;
+        E.cdBtn.style.transform = tn >= 54.9 && tn < 55.1 ? "scale(0.96)" : "none";
+        E.cdWait.textContent = waiting ? "Esperando el código" + ".".repeat(1 + Math.floor(tn * 2) % 3) : tn >= 58.8 ? "No me llegó a mí" : "";
+        E.cdWait.style.color = tn >= 58.8 ? C.red : C.grey;
+        pop(E.cdC, tn, 58.8); fit(E.cdSt, "ESE CORREO NO ES MÍO", 54); pop(E.cdSt, tn, 60.1, 0.25);
+        if (tn >= 60.1) E.cdSt.style.transform = `rotate(-3deg) scale(${(1.3 - 0.3 * lib.ease.outExpo(lib.P(tn, 60.1, 0.25))).toFixed(3)})`; }
       if (key === "historial") { E.hiQ.style.background = t >= 60.2 ? lib.rgba(C.accent, 0.10 + 0.06 * Math.sin(t * 6)) : "none"; pop(E.hiMark, t, 60.6); }
     } });
 })();

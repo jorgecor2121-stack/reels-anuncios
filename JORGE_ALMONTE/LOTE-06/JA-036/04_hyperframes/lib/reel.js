@@ -121,8 +121,9 @@
       const on = t >= s.start && (t < s.end || (s.end >= DURATION && t <= s.end));
       s.el.style.display = on ? "block" : "none";   // display, nunca visibility
       if (!on || s.broken) continue;
-      const lt = t - s.start;
-      try { s.render(lt, t); if (s.hud) { const hh = typeof s.hud === "function" ? s.hud(lt, t) : s.hud; if (hh) tone = hh; } }
+      const wp = s.warp && window.CINE && CINE.warp ? CINE.warp(t) : t;   // escenas con inserto: tiempo de la versión de 80 s
+      const lt = wp - s.start;
+      try { s.render(lt, wp, t); if (s.hud) { const hh = typeof s.hud === "function" ? s.hud(lt, t) : s.hud; if (hh) tone = hh; } }
       catch (e) { console.error("[REEL] render", s.id, lt, e); }
     }
     renderHud(t, tone);

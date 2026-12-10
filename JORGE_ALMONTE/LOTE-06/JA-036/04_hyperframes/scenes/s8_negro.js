@@ -2,7 +2,7 @@
 (function () {
   const { lib, C, FONT, W } = REEL;
   let root, red, refl, fin, frame;
-  REEL.scene({ id: "negro", start: 0, end: 81, z: 40,
+  REEL.scene({ id: "negro", start: 0, end: 200, warp: true, z: 40,
     mount(r) {
       root = r;
       CINE.box(r, { inset: "0", background: "#000" });

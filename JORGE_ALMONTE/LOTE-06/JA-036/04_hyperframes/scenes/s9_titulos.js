@@ -6,7 +6,7 @@
   const opt = (p, letter, text, col, top) => { const b = CINE.box(p, { left: "0", top: top + "px", width: "864px", height: "150px", borderRadius: "24px", background: "rgba(8,14,26,0.92)", border: `4px solid ${col}` });
     CINE.txt(b, letter, { left: "24px", top: "21px", width: "100px", height: "100px", borderRadius: "20px", background: col, color: C.dark, textAlign: "center", font: `900 70px ${FONT.display}`, lineHeight: "100px" });
     CINE.txt(b, text, { left: "150px", top: "0", color: C.light, font: `900 46px ${FONT.display}`, lineHeight: "142px", whiteSpace: "nowrap" }); return b; };
-  REEL.scene({ id: "titulos", start: 0, end: 81, z: 50,
+  REEL.scene({ id: "titulos", start: 0, end: 200, warp: true, z: 50,
     mount(r) {
       tag = CINE.txt(r, "DRAMATIZACIÓN · FICCIÓN · CIFRAS DE EJEMPLO", { left: "220px", top: "156px", width: "640px", height: "40px", borderRadius: "20px", background: "rgba(3,6,12,0.78)", border: "1px solid rgba(232,241,255,0.14)", color: "rgba(232,241,255,0.7)", textAlign: "center", font: `600 18px ${FONT.mono}`, lineHeight: "38px", letterSpacing: "1px", whiteSpace: "nowrap", zIndex: 3 });
       cta = CINE.box(r, { left: "108px", top: "230px", width: "864px", height: "1300px" });
