@@ -1,83 +1,123 @@
 # Informe de análisis — reels JA
 
-Generado: 2026-12-02T23:43:22Z · Fuente: Instagram vía Composio (solo lectura).
+Generado: 2026-12-10T23:17:54Z · Fuente: Instagram vía Composio (solo lectura).
 Leyenda: **real** = dato de Instagram · *calc.* = calculado aquí a partir de datos reales · *cuenta* = métrica de toda la cuenta, **no atribuible** a un reel.
 
 ## Tabla comparativa (última medición disponible de cada reel)
 
 | ID | Título | Medición | Reprod. | Alcance | Me gusta | Coment. | Compart. | Guard. | Prom. visto (s) | Retención *calc.* | Saltos 3 s | CTA |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| JA-001 | La inteligencia artificial no es el futuro | 48h | 144 | 123 | 3 | 0 | 0 | 0 | 6.18 | 12.4 % | 55.1 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-002 | Videos profesionales sin aparecer frente a una cámara | 48h | 144 | 116 | 3 | 0 | 0 | 0 | 6.47 | 15.3 % | 64.9 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-004 | Deja de hacerlo todo a mano | 48h | 148 | 131 | 1 | 0 | 0 | 0 | 6.89 | 13.6 % | 46.5 % | GUARDAR |
-| JA-012 | ¿Otra vez te preguntan el precio? | 48h | 282 | 245 | 10 | 0 | 0 | 0 | 6.16 | 21.1 % | 42.9 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-013 | Clientas que pierdes de noche | 48h | 135 | 118 | 1 | 0 | 0 | 0 | 8.61 | 32.7 % | 42.4 % | COMPARTIR |
-| JA-014 | ¿Tienen para hoy? (todo el día) | 48h | 154 | 137 | 0 | 0 | 0 | 0 | 7.83 | 32.0 % | 44 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-015 | Perdí a la mitad en 3 segundos | 48h | 72 | 58 | 1 | 0 | 0 | 1 | 5.35 | 20.3 % | 68.3 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-016 | No es mi voz grabada (es IA) | 48h | 159 | 140 | 3 | 2 | 0 | 0 | 7.54 | 24.5 % | 49.3 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-017 | Videos de tu menú sin grabar | 48h | 135 | 119 | 1 | 0 | 0 | 0 | 4.88 | 17.6 % | 62.5 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-018 | ¿Tienes talla M? (11 p. m.) | 48h | 1320 | 1091 | 19 | 0 | 1 | 0 | 16.71 | 69.8 % | 32.1 % | COMPARTIR |
-| JA-019 | El cliente de las 9 p. m. | 24h | 140 | 125 | 0 | 0 | 0 | 0 | 6.74 | 27.4 % | 44 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-020 | ¿Te da pena grabarte? | 24h | 167 | 139 | 3 | 0 | 0 | 0 | 6.83 | 30.4 % | 45 % | COMPARTIR |
-| JA-021 | Manual vs. automático | 48h | 174 | 131 | 2 | 0 | 0 | 0 | 11.59 | 41.6 % | 44.4 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-026 | Reservas sin teléfono | sin medir | — | — | — | — | — | — | — | — | — | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-028 | 6 horas = "no me importa" | sin medir | — | — | — | — | — | — | — | — | — | COMPARTIR |
+| JA-001 | La inteligencia artificial no es el futuro | 7d | 149 | 127 | 3 | 0 | 0 | 0 | 6.0 | 12.0 % | 56.8 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-002 | Videos profesionales sin aparecer frente a una cámara | 7d | 163 | 127 | 3 | 0 | 0 | 0 | 6.37 | 15.1 % | 66.1 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-004 | Deja de hacerlo todo a mano | 7d | 152 | 136 | 1 | 0 | 0 | 0 | 6.68 | 13.2 % | 48.9 % | GUARDAR |
+| JA-009 | Graba un día, publica toda la semana | 48h | 50 | 43 | 1 | 0 | 0 | 0 | 4.29 | 9.6 % | 82.1 % | COMPARTIR |
+| JA-012 | ¿Otra vez te preguntan el precio? | 7d | 299 | 254 | 10 | 0 | 0 | 0 | 6.18 | 21.2 % | 43.9 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-013 | Clientas que pierdes de noche | 7d | 145 | 127 | 1 | 0 | 0 | 0 | 8.21 | 31.2 % | 45.2 % | COMPARTIR |
+| JA-014 | ¿Tienen para hoy? (todo el día) | 7d | 164 | 141 | 1 | 0 | 0 | 0 | 8.08 | 33.0 % | 44.9 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-015 | Perdí a la mitad en 3 segundos | 7d | 79 | 64 | 1 | 0 | 0 | 1 | 5.49 | 20.8 % | 66.2 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-016 | No es mi voz grabada (es IA) | 7d | 166 | 145 | 4 | 2 | 0 | 0 | 7.45 | 24.2 % | 51 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-017 | Videos de tu menú sin grabar | 7d | 145 | 125 | 2 | 0 | 0 | 0 | 5.06 | 18.3 % | 62.7 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-018 | ¿Tienes talla M? (11 p. m.) | 7d | 1346 | 1112 | 19 | 0 | 1 | 0 | 16.5 | 68.9 % | 32.7 % | COMPARTIR |
+| JA-019 | El cliente de las 9 p. m. | 7d | 147 | 132 | 0 | 0 | 0 | 0 | 6.49 | 26.4 % | 46.2 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-020 | ¿Te da pena grabarte? | 7d | 174 | 146 | 3 | 0 | 0 | 0 | 6.62 | 29.5 % | 46.9 % | COMPARTIR |
+| JA-021 | Manual vs. automático | 7d | 179 | 136 | 2 | 0 | 0 | 0 | 11.28 | 40.6 % | 45.8 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-022 | Trabajos lindos, Instagram abandonado | 7d | 172 | 140 | 1 | 0 | 0 | 0 | 4.93 | 19.1 % | 58 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-023 | La IA no te quita clientes | 48h | 155 | 137 | 1 | 0 | 0 | 0 | 5.79 | 27.5 % | 55.7 % | COMPARTIR |
+| JA-024 | 3 señales para automatizar | 48h | 93 | 82 | 1 | 0 | 0 | 0 | 5.87 | 20.5 % | 59.3 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-025 | De una foto a un anuncio | 7d | 174 | 150 | 1 | 0 | 0 | 0 | 6.21 | 29.1 % | 44.3 % | COMPARTIR |
+| JA-026 | Reservas sin teléfono | 7d | 149 | 123 | 0 | 0 | 0 | 0 | 5.98 | 24.1 % | 56 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-028 | 6 horas = "no me importa" | 7d | 278 | 231 | 2 | 0 | 0 | 0 | 7.37 | 39.9 % | 43 % | COMPARTIR |
+| JA-030 | ¿Hay turno ahora? | 48h | 157 | 131 | 4 | 0 | 0 | 0 | 6.14 | — | 61.2 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-031 | El último acceso | 48h | 217 | 181 | 7 | 3 | 0 | 0 | 11.17 | — | 46.5 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-032 | El último acceso · Parte 2: Sala 404 | 48h | 100 | 85 | 1 | 0 | 0 | 0 | 8.95 | — | 56.8 % | COMENTAR |
+| JA-034 | La llamada · Parte 1: El banco me llamó | 48h | 240 | 184 | 2 | 3 | 0 | 0 | 20.5 | — | 51.3 % | COMENTAR |
+| JA-035 | La llamada · Parte 2: El número oficial | 24h | 63 | 47 | 0 | 3 | 0 | 0 | 16.95 | — | 88.7 % | COMENTAR |
+| JA-036 | La llamada · Parte 3: La recuperación de cuenta | sin medir | — | — | — | — | — | — | — | — | — | COMENTAR |
 
-Pendientes de publicar (sin métricas): JA-003, JA-005, JA-006, JA-007, JA-008, JA-009, JA-010, JA-011, JA-022, JA-023, JA-024, JA-025, JA-027, JA-029.
+Pendientes de publicar (sin métricas): JA-003, JA-005, JA-006, JA-007, JA-008, JA-010, JA-011, JA-027, JA-029, JA-033.
 
 ## Comparación contra JA-001 (misma ventana de medición)
 
-- **JA-002 vs JA-001 (48h)**: reproducciones 144 vs 144 · retención 15.3 % vs 12.4 % · saltos 3 s 64.9 % vs 55.1 %
-- **JA-004 vs JA-001 (48h)**: reproducciones 148 vs 144 · retención 13.6 % vs 12.4 % · saltos 3 s 46.5 % vs 55.1 %
-- **JA-012 vs JA-001 (48h)**: reproducciones 282 vs 144 · retención 21.1 % vs 12.4 % · saltos 3 s 42.9 % vs 55.1 %
-- **JA-013 vs JA-001 (48h)**: reproducciones 135 vs 144 · retención 32.7 % vs 12.4 % · saltos 3 s 42.4 % vs 55.1 %
-- **JA-014 vs JA-001 (48h)**: reproducciones 154 vs 144 · retención 32.0 % vs 12.4 % · saltos 3 s 44 % vs 55.1 %
-- **JA-015 vs JA-001 (48h)**: reproducciones 72 vs 144 · retención 20.3 % vs 12.4 % · saltos 3 s 68.3 % vs 55.1 %
-- **JA-016 vs JA-001 (48h)**: reproducciones 159 vs 144 · retención 24.5 % vs 12.4 % · saltos 3 s 49.3 % vs 55.1 %
-- **JA-017 vs JA-001 (48h)**: reproducciones 135 vs 144 · retención 17.6 % vs 12.4 % · saltos 3 s 62.5 % vs 55.1 %
-- **JA-018 vs JA-001 (48h)**: reproducciones 1320 vs 144 · retención 69.8 % vs 12.4 % · saltos 3 s 32.1 % vs 55.1 %
-- **JA-019 vs JA-001 (24h)**: reproducciones 140 vs 143 · retención 27.4 % vs 12.4 % · saltos 3 s 44 % vs 54.8 %
-- **JA-020 vs JA-001 (24h)**: reproducciones 167 vs 143 · retención 30.4 % vs 12.4 % · saltos 3 s 45 % vs 54.8 %
-- **JA-021 vs JA-001 (48h)**: reproducciones 174 vs 144 · retención 41.6 % vs 12.4 % · saltos 3 s 44.4 % vs 55.1 %
+- **JA-002 vs JA-001 (7d)**: reproducciones 163 vs 149 · retención 15.1 % vs 12.0 % · saltos 3 s 66.1 % vs 56.8 %
+- **JA-004 vs JA-001 (7d)**: reproducciones 152 vs 149 · retención 13.2 % vs 12.0 % · saltos 3 s 48.9 % vs 56.8 %
+- **JA-009 vs JA-001 (48h)**: reproducciones 50 vs 144 · retención 9.6 % vs 12.4 % · saltos 3 s 82.1 % vs 55.1 %
+- **JA-012 vs JA-001 (7d)**: reproducciones 299 vs 149 · retención 21.2 % vs 12.0 % · saltos 3 s 43.9 % vs 56.8 %
+- **JA-013 vs JA-001 (7d)**: reproducciones 145 vs 149 · retención 31.2 % vs 12.0 % · saltos 3 s 45.2 % vs 56.8 %
+- **JA-014 vs JA-001 (7d)**: reproducciones 164 vs 149 · retención 33.0 % vs 12.0 % · saltos 3 s 44.9 % vs 56.8 %
+- **JA-015 vs JA-001 (7d)**: reproducciones 79 vs 149 · retención 20.8 % vs 12.0 % · saltos 3 s 66.2 % vs 56.8 %
+- **JA-016 vs JA-001 (7d)**: reproducciones 166 vs 149 · retención 24.2 % vs 12.0 % · saltos 3 s 51 % vs 56.8 %
+- **JA-017 vs JA-001 (7d)**: reproducciones 145 vs 149 · retención 18.3 % vs 12.0 % · saltos 3 s 62.7 % vs 56.8 %
+- **JA-018 vs JA-001 (7d)**: reproducciones 1346 vs 149 · retención 68.9 % vs 12.0 % · saltos 3 s 32.7 % vs 56.8 %
+- **JA-019 vs JA-001 (7d)**: reproducciones 147 vs 149 · retención 26.4 % vs 12.0 % · saltos 3 s 46.2 % vs 56.8 %
+- **JA-020 vs JA-001 (7d)**: reproducciones 174 vs 149 · retención 29.5 % vs 12.0 % · saltos 3 s 46.9 % vs 56.8 %
+- **JA-021 vs JA-001 (7d)**: reproducciones 179 vs 149 · retención 40.6 % vs 12.0 % · saltos 3 s 45.8 % vs 56.8 %
+- **JA-022 vs JA-001 (7d)**: reproducciones 172 vs 149 · retención 19.1 % vs 12.0 % · saltos 3 s 58 % vs 56.8 %
+- **JA-023 vs JA-001 (48h)**: reproducciones 155 vs 144 · retención 27.5 % vs 12.4 % · saltos 3 s 55.7 % vs 55.1 %
+- **JA-024 vs JA-001 (48h)**: reproducciones 93 vs 144 · retención 20.5 % vs 12.4 % · saltos 3 s 59.3 % vs 55.1 %
+- **JA-025 vs JA-001 (7d)**: reproducciones 174 vs 149 · retención 29.1 % vs 12.0 % · saltos 3 s 44.3 % vs 56.8 %
+- **JA-026 vs JA-001 (7d)**: reproducciones 149 vs 149 · retención 24.1 % vs 12.0 % · saltos 3 s 56 % vs 56.8 %
+- **JA-028 vs JA-001 (7d)**: reproducciones 278 vs 149 · retención 39.9 % vs 12.0 % · saltos 3 s 43 % vs 56.8 %
+- **JA-030 vs JA-001 (48h)**: reproducciones 157 vs 144 · retención None % vs 12.4 % · saltos 3 s 61.2 % vs 55.1 %
+- **JA-031 vs JA-001 (48h)**: reproducciones 217 vs 144 · retención None % vs 12.4 % · saltos 3 s 46.5 % vs 55.1 %
+- **JA-032 vs JA-001 (48h)**: reproducciones 100 vs 144 · retención None % vs 12.4 % · saltos 3 s 56.8 % vs 55.1 %
+- **JA-034 vs JA-001 (48h)**: reproducciones 240 vs 144 · retención None % vs 12.4 % · saltos 3 s 51.3 % vs 55.1 %
+- **JA-035 vs JA-001 (24h)**: reproducciones 63 vs 143 · retención None % vs 12.4 % · saltos 3 s 88.7 % vs 54.8 %
 
 ## Patrones (promedio de la última medición, solo reels medidos)
 
 **Por modalidad:**
-- presentador (n=8): retención 26.2 % · saltos 3 s 49.1 % · interacciones/1000 alcance 21.5
-- cine/protagonista (n=5): retención 29.8 % · saltos 3 s 49.7 % · interacciones/1000 alcance 13.7
+- presentador (n=17): retención 19.1 % · saltos 3 s 53.4 % · interacciones/1000 alcance 23.9
+- cine/protagonista (n=8): retención 24.9 % · saltos 3 s 56.5 % · interacciones/1000 alcance 12.9
 
 **Por CTA:**
-- SEGUIR (genérico, antes de la regla de CTA) (n=9): retención 23.6 % · saltos 3 s 52.8 % · interacciones/1000 alcance 20.6
-- GUARDAR (n=1): retención 13.6 % · saltos 3 s 46.5 % · interacciones/1000 alcance 7.6
-- COMPARTIR (n=3): retención 44.3 % · saltos 3 s 39.8 % · interacciones/1000 alcance 16.1
+- SEGUIR (genérico, antes de la regla de CTA) (n=14): retención 19.7 % · saltos 3 s 54.6 % · interacciones/1000 alcance 21.6
+- GUARDAR (n=1): retención 13.2 % · saltos 3 s 48.9 % · interacciones/1000 alcance 7.4
+- COMPARTIR (n=7): retención 33.7 % · saltos 3 s 50.0 % · interacciones/1000 alcance 13.2
+- COMENTAR (n=3): retención 0.0 % · saltos 3 s 65.6 % · interacciones/1000 alcance 36.1
 
 **Por duración:**
-- 45–60 s (n=2): retención 13.0 % · saltos 3 s 50.8 % · interacciones/1000 alcance 16.0
-- ≤45 s (n=11): retención 30.2 % · saltos 3 s 49.1 % · interacciones/1000 alcance 19.0
+- 45–60 s (n=2): retención 12.6 % · saltos 3 s 52.8 % · interacciones/1000 alcance 15.5
+- ≤45 s (n=23): retención 21.7 % · saltos 3 s 54.5 % · interacciones/1000 alcance 20.8
 
 
 ## Recomendaciones
 
 Confianza actual: **alta**. Con pocos videos, las diferencias pueden ser azar; se confirman con más datos.
-- JA-001: 55.1 % salta en los primeros 3 s → el gancho «La inteligencia artificial no viene a reemplazar a todos… pero sí puede dejar atrás a quienes no aprendan a usarla.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-001: retención 12.4 % → acortar o dar un giro antes del segundo 6.
-- JA-002: 64.9 % salta en los primeros 3 s → el gancho «¿Y si pudieras producir videos profesionales sin tener que aparecer frente a una cámara?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-002: retención 15.3 % → acortar o dar un giro antes del segundo 6.
-- JA-004: 46.5 % salta en los primeros 3 s → el gancho «¿Cuánto tiempo pierde tu negocio haciendo tareas que una automatización podría hacer sola?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-004: retención 13.6 % → acortar o dar un giro antes del segundo 7.
-- JA-012: 42.9 % salta en los primeros 3 s → el gancho «¿Cuántas veces al día te escriben solo para preguntar el precio?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-012: retención 21.1 % → acortar o dar un giro antes del segundo 6.
-- JA-013: 42.4 % salta en los primeros 3 s → el gancho «Tu salón pierde clientas a las diez de la noche… y tú ni te enteras.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-014: 44 % salta en los primeros 3 s → el gancho «¿Tu repostería contesta "¿tienen para hoy?" todo el santo día?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-015: 68.3 % salta en los primeros 3 s → el gancho «La mitad de la gente se fue de mi video en los primeros tres segundos.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-015: retención 20.3 % → acortar o dar un giro antes del segundo 5.
-- JA-016: 49.3 % salta en los primeros 3 s → el gancho «Esta no es mi voz grabada. Es mi voz clonada con inteligencia artificial.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-016: retención 24.5 % → acortar o dar un giro antes del segundo 8.
-- JA-017: 62.5 % salta en los primeros 3 s → el gancho «Tu restaurante necesita videos cada semana… y tú no tienes ni tiempo de comer.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-017: retención 17.6 % → acortar o dar un giro antes del segundo 5.
-- JA-019: 44 % salta en los primeros 3 s → el gancho «Alguien pregunta por una casa a las nueve de la noche.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-020: 45 % salta en los primeros 3 s → el gancho «¿Te da pena grabarte? A mí también me daba.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-021: 44.4 % salta en los primeros 3 s → el gancho «Mismo cliente, mismo mensaje. Mira la diferencia.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-001: 56.8 % salta en los primeros 3 s → el gancho «La inteligencia artificial no viene a reemplazar a todos… pero sí puede dejar atrás a quienes no aprendan a usarla.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-001: retención 12.0 % → acortar o dar un giro antes del segundo 6.
+- JA-002: 66.1 % salta en los primeros 3 s → el gancho «¿Y si pudieras producir videos profesionales sin tener que aparecer frente a una cámara?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-002: retención 15.1 % → acortar o dar un giro antes del segundo 6.
+- JA-004: 48.9 % salta en los primeros 3 s → el gancho «¿Cuánto tiempo pierde tu negocio haciendo tareas que una automatización podría hacer sola?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-004: retención 13.2 % → acortar o dar un giro antes del segundo 7.
+- JA-009: 82.1 % salta en los primeros 3 s → el gancho «¿No tienes tiempo de crear contenido todos los días? Entonces no lo hagas todos los días.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-009: retención 9.6 % → acortar o dar un giro antes del segundo 4.
+- JA-012: 43.9 % salta en los primeros 3 s → el gancho «¿Cuántas veces al día te escriben solo para preguntar el precio?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-012: retención 21.2 % → acortar o dar un giro antes del segundo 6.
+- JA-013: 45.2 % salta en los primeros 3 s → el gancho «Tu salón pierde clientas a las diez de la noche… y tú ni te enteras.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-014: 44.9 % salta en los primeros 3 s → el gancho «¿Tu repostería contesta "¿tienen para hoy?" todo el santo día?» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-015: 66.2 % salta en los primeros 3 s → el gancho «La mitad de la gente se fue de mi video en los primeros tres segundos.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-015: retención 20.8 % → acortar o dar un giro antes del segundo 5.
+- JA-016: 51 % salta en los primeros 3 s → el gancho «Esta no es mi voz grabada. Es mi voz clonada con inteligencia artificial.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-016: retención 24.2 % → acortar o dar un giro antes del segundo 7.
+- JA-017: 62.7 % salta en los primeros 3 s → el gancho «Tu restaurante necesita videos cada semana… y tú no tienes ni tiempo de comer.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-017: retención 18.3 % → acortar o dar un giro antes del segundo 5.
+- JA-019: 46.2 % salta en los primeros 3 s → el gancho «Alguien pregunta por una casa a las nueve de la noche.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-020: 46.9 % salta en los primeros 3 s → el gancho «¿Te da pena grabarte? A mí también me daba.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-021: 45.8 % salta en los primeros 3 s → el gancho «Mismo cliente, mismo mensaje. Mira la diferencia.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-022: 58 % salta en los primeros 3 s → el gancho «Tu salón hace trabajos lindos… y tu Instagram parece abandonado.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-022: retención 19.1 % → acortar o dar un giro antes del segundo 5.
+- JA-023: 55.7 % salta en los primeros 3 s → el gancho «La inteligencia artificial no te va a quitar los clientes.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-024: 59.3 % salta en los primeros 3 s → el gancho «Si te pasa una de estas tres cosas, tu negocio ya necesita respuestas automáticas.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-024: retención 20.5 % → acortar o dar un giro antes del segundo 6.
+- JA-025: 44.3 % salta en los primeros 3 s → el gancho «Esto era una foto. Ahora es un anuncio.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-026: 56 % salta en los primeros 3 s → el gancho «Así toma reservas un restaurante sin contestar el teléfono.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-026: retención 24.1 % → acortar o dar un giro antes del segundo 6.
+- JA-028: 43 % salta en los primeros 3 s → el gancho «Respondiste seis horas después.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-030: 61.2 % salta en los primeros 3 s → el gancho «"¿Hay turno ahora?" Te escriben mientras tienes a alguien en la silla.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-031: 46.5 % salta en los primeros 3 s → el gancho ««Alguien acaba de abrir un archivo confidencial… con mi usuario. Y yo no fui.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-032: 56.8 % salta en los primeros 3 s → el gancho ««Elegí la opción B. Me quedé para rastrear la IP. Pero lo que encontré… no debería ser posible.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-034: 51.3 % salta en los primeros 3 s → el gancho ««Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-035: 88.7 % salta en los primeros 3 s → el gancho ««Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 
 ## Limitaciones de los datos
 

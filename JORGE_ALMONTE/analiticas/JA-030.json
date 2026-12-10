@@ -1,6 +1,87 @@
 {
   "id": "JA-030",
-  "mediciones": {},
+  "mediciones": {
+    "24h": {
+      "consultado_utc": "2026-12-10T23:17:53Z",
+      "horas_desde_publicacion": 88.9,
+      "reales": {
+        "fuente": "Instagram Graph API vía Composio · INSTAGRAM_GET_IG_MEDIA_INSIGHTS (period=lifetime)",
+        "crudo": "JORGE_ALMONTE/analiticas/crudo/JA-030_24h_20261210T231753Z_reel.json",
+        "reproducciones": 157,
+        "alcance": 131,
+        "me_gusta": 4,
+        "comentarios": 0,
+        "compartidos": 0,
+        "guardados": 0,
+        "interacciones_totales": 4,
+        "tiempo_promedio_visto_s": 6.14,
+        "tiempo_total_visto_s": 871.9,
+        "saltos_primeros_3s_pct": 61.2
+      },
+      "calculados": {
+        "nota": "Calculados por este script a partir de los datos reales; no vienen de Instagram.",
+        "retencion_promedio_pct": null,
+        "guardados_por_1000_alcance": 0.0,
+        "compartidos_por_1000_alcance": 0.0,
+        "comentarios_por_1000_alcance": 0.0,
+        "interacciones_por_1000_alcance": 30.5
+      },
+      "no_disponible": {
+        "curva_de_retencion": "La API no la ofrece; se usa retención promedio = tiempo promedio / duración.",
+        "visitas_al_perfil_por_reel": "La API no la ofrece para reels.",
+        "seguidores_por_reel": "La API no la ofrece para reels."
+      },
+      "cuenta_no_atribuible": {
+        "fuente": "Instagram Graph API vía Composio · INSTAGRAM_GET_USER_INSIGHTS (period=day)",
+        "crudo": "JORGE_ALMONTE/analiticas/crudo/JA-030_24h_20261210T231753Z_cuenta.json",
+        "nota": "Métrica de TODA la cuenta en ese periodo. La API no permite atribuir visitas al perfil ni seguidores nuevos a un reel individual: NO es un resultado de este reel.",
+        "visitas_al_perfil": 2,
+        "seguidores_nuevos": 2,
+        "alcance_cuenta": 80,
+        "reproducciones_cuenta": 208
+      }
+    },
+    "48h": {
+      "consultado_utc": "2026-12-10T23:17:53Z",
+      "horas_desde_publicacion": 88.9,
+      "reales": {
+        "fuente": "Instagram Graph API vía Composio · INSTAGRAM_GET_IG_MEDIA_INSIGHTS (period=lifetime)",
+        "crudo": "JORGE_ALMONTE/analiticas/crudo/JA-030_48h_20261210T231753Z_reel.json",
+        "reproducciones": 157,
+        "alcance": 131,
+        "me_gusta": 4,
+        "comentarios": 0,
+        "compartidos": 0,
+        "guardados": 0,
+        "interacciones_totales": 4,
+        "tiempo_promedio_visto_s": 6.14,
+        "tiempo_total_visto_s": 871.9,
+        "saltos_primeros_3s_pct": 61.2
+      },
+      "calculados": {
+        "nota": "Calculados por este script a partir de los datos reales; no vienen de Instagram.",
+        "retencion_promedio_pct": null,
+        "guardados_por_1000_alcance": 0.0,
+        "compartidos_por_1000_alcance": 0.0,
+        "comentarios_por_1000_alcance": 0.0,
+        "interacciones_por_1000_alcance": 30.5
+      },
+      "no_disponible": {
+        "curva_de_retencion": "La API no la ofrece; se usa retención promedio = tiempo promedio / duración.",
+        "visitas_al_perfil_por_reel": "La API no la ofrece para reels.",
+        "seguidores_por_reel": "La API no la ofrece para reels."
+      },
+      "cuenta_no_atribuible": {
+        "fuente": "Instagram Graph API vía Composio · INSTAGRAM_GET_USER_INSIGHTS (period=day)",
+        "crudo": "JORGE_ALMONTE/analiticas/crudo/JA-030_48h_20261210T231753Z_cuenta.json",
+        "nota": "Métrica de TODA la cuenta en ese periodo. La API no permite atribuir visitas al perfil ni seguidores nuevos a un reel individual: NO es un resultado de este reel.",
+        "visitas_al_perfil": 2,
+        "seguidores_nuevos": 2,
+        "alcance_cuenta": 80,
+        "reproducciones_cuenta": 208
+      }
+    }
+  },
   "reel": {
     "titulo": "¿Hay turno ahora?",
     "tipo": "Reel · AUTORIDAD · pilar automatización (caso práctico — ejemplo) · primera prueba en motion graphics (HyperFrames)",
