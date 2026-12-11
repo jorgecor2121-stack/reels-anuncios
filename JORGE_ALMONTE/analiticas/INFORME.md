@@ -1,6 +1,6 @@
 # Informe de análisis — reels JA
 
-Generado: 2026-12-10T23:17:54Z · Fuente: Instagram vía Composio (solo lectura).
+Generado: 2026-12-11T23:16:59Z · Fuente: Instagram vía Composio (solo lectura).
 Leyenda: **real** = dato de Instagram · *calc.* = calculado aquí a partir de datos reales · *cuenta* = métrica de toda la cuenta, **no atribuible** a un reel.
 
 ## Tabla comparativa (última medición disponible de cada reel)
@@ -22,8 +22,8 @@ Leyenda: **real** = dato de Instagram · *calc.* = calculado aquí a partir de d
 | JA-020 | ¿Te da pena grabarte? | 7d | 174 | 146 | 3 | 0 | 0 | 0 | 6.62 | 29.5 % | 46.9 % | COMPARTIR |
 | JA-021 | Manual vs. automático | 7d | 179 | 136 | 2 | 0 | 0 | 0 | 11.28 | 40.6 % | 45.8 % | SEGUIR (genérico, antes de la regla de CTA) |
 | JA-022 | Trabajos lindos, Instagram abandonado | 7d | 172 | 140 | 1 | 0 | 0 | 0 | 4.93 | 19.1 % | 58 % | SEGUIR (genérico, antes de la regla de CTA) |
-| JA-023 | La IA no te quita clientes | 48h | 155 | 137 | 1 | 0 | 0 | 0 | 5.79 | 27.5 % | 55.7 % | COMPARTIR |
-| JA-024 | 3 señales para automatizar | 48h | 93 | 82 | 1 | 0 | 0 | 0 | 5.87 | 20.5 % | 59.3 % | SEGUIR (genérico, antes de la regla de CTA) |
+| JA-023 | La IA no te quita clientes | 7d | 155 | 137 | 1 | 0 | 0 | 0 | 5.79 | 27.5 % | 55.7 % | COMPARTIR |
+| JA-024 | 3 señales para automatizar | 7d | 95 | 83 | 1 | 0 | 0 | 0 | 5.74 | 20.1 % | 60.2 % | SEGUIR (genérico, antes de la regla de CTA) |
 | JA-025 | De una foto a un anuncio | 7d | 174 | 150 | 1 | 0 | 0 | 0 | 6.21 | 29.1 % | 44.3 % | COMPARTIR |
 | JA-026 | Reservas sin teléfono | 7d | 149 | 123 | 0 | 0 | 0 | 0 | 5.98 | 24.1 % | 56 % | SEGUIR (genérico, antes de la regla de CTA) |
 | JA-028 | 6 horas = "no me importa" | 7d | 278 | 231 | 2 | 0 | 0 | 0 | 7.37 | 39.9 % | 43 % | COMPARTIR |
@@ -31,8 +31,8 @@ Leyenda: **real** = dato de Instagram · *calc.* = calculado aquí a partir de d
 | JA-031 | El último acceso | 48h | 217 | 181 | 7 | 3 | 0 | 0 | 11.17 | — | 46.5 % | SEGUIR (genérico, antes de la regla de CTA) |
 | JA-032 | El último acceso · Parte 2: Sala 404 | 48h | 100 | 85 | 1 | 0 | 0 | 0 | 8.95 | — | 56.8 % | COMENTAR |
 | JA-034 | La llamada · Parte 1: El banco me llamó | 48h | 240 | 184 | 2 | 3 | 0 | 0 | 20.5 | — | 51.3 % | COMENTAR |
-| JA-035 | La llamada · Parte 2: El número oficial | 24h | 63 | 47 | 0 | 3 | 0 | 0 | 16.95 | — | 88.7 % | COMENTAR |
-| JA-036 | La llamada · Parte 3: La recuperación de cuenta | sin medir | — | — | — | — | — | — | — | — | — | COMENTAR |
+| JA-035 | La llamada · Parte 2: El número oficial | 48h | 66 | 50 | 0 | 3 | 0 | 0 | 17.38 | — | 85.7 % | COMENTAR |
+| JA-036 | La llamada · Parte 3: La recuperación de cuenta | 24h | 149 | 112 | 1 | 0 | 0 | 0 | 16.62 | — | 58.7 % | COMENTAR |
 
 Pendientes de publicar (sin métricas): JA-003, JA-005, JA-006, JA-007, JA-008, JA-010, JA-011, JA-027, JA-029, JA-033.
 
@@ -52,8 +52,8 @@ Pendientes de publicar (sin métricas): JA-003, JA-005, JA-006, JA-007, JA-008, 
 - **JA-020 vs JA-001 (7d)**: reproducciones 174 vs 149 · retención 29.5 % vs 12.0 % · saltos 3 s 46.9 % vs 56.8 %
 - **JA-021 vs JA-001 (7d)**: reproducciones 179 vs 149 · retención 40.6 % vs 12.0 % · saltos 3 s 45.8 % vs 56.8 %
 - **JA-022 vs JA-001 (7d)**: reproducciones 172 vs 149 · retención 19.1 % vs 12.0 % · saltos 3 s 58 % vs 56.8 %
-- **JA-023 vs JA-001 (48h)**: reproducciones 155 vs 144 · retención 27.5 % vs 12.4 % · saltos 3 s 55.7 % vs 55.1 %
-- **JA-024 vs JA-001 (48h)**: reproducciones 93 vs 144 · retención 20.5 % vs 12.4 % · saltos 3 s 59.3 % vs 55.1 %
+- **JA-023 vs JA-001 (7d)**: reproducciones 155 vs 149 · retención 27.5 % vs 12.0 % · saltos 3 s 55.7 % vs 56.8 %
+- **JA-024 vs JA-001 (7d)**: reproducciones 95 vs 149 · retención 20.1 % vs 12.0 % · saltos 3 s 60.2 % vs 56.8 %
 - **JA-025 vs JA-001 (7d)**: reproducciones 174 vs 149 · retención 29.1 % vs 12.0 % · saltos 3 s 44.3 % vs 56.8 %
 - **JA-026 vs JA-001 (7d)**: reproducciones 149 vs 149 · retención 24.1 % vs 12.0 % · saltos 3 s 56 % vs 56.8 %
 - **JA-028 vs JA-001 (7d)**: reproducciones 278 vs 149 · retención 39.9 % vs 12.0 % · saltos 3 s 43 % vs 56.8 %
@@ -61,23 +61,24 @@ Pendientes de publicar (sin métricas): JA-003, JA-005, JA-006, JA-007, JA-008, 
 - **JA-031 vs JA-001 (48h)**: reproducciones 217 vs 144 · retención None % vs 12.4 % · saltos 3 s 46.5 % vs 55.1 %
 - **JA-032 vs JA-001 (48h)**: reproducciones 100 vs 144 · retención None % vs 12.4 % · saltos 3 s 56.8 % vs 55.1 %
 - **JA-034 vs JA-001 (48h)**: reproducciones 240 vs 144 · retención None % vs 12.4 % · saltos 3 s 51.3 % vs 55.1 %
-- **JA-035 vs JA-001 (24h)**: reproducciones 63 vs 143 · retención None % vs 12.4 % · saltos 3 s 88.7 % vs 54.8 %
+- **JA-035 vs JA-001 (48h)**: reproducciones 66 vs 144 · retención None % vs 12.4 % · saltos 3 s 85.7 % vs 55.1 %
+- **JA-036 vs JA-001 (24h)**: reproducciones 149 vs 143 · retención None % vs 12.4 % · saltos 3 s 58.7 % vs 54.8 %
 
 ## Patrones (promedio de la última medición, solo reels medidos)
 
 **Por modalidad:**
-- presentador (n=17): retención 19.1 % · saltos 3 s 53.4 % · interacciones/1000 alcance 23.9
+- presentador (n=18): retención 18.0 % · saltos 3 s 53.6 % · interacciones/1000 alcance 22.9
 - cine/protagonista (n=8): retención 24.9 % · saltos 3 s 56.5 % · interacciones/1000 alcance 12.9
 
 **Por CTA:**
-- SEGUIR (genérico, antes de la regla de CTA) (n=14): retención 19.7 % · saltos 3 s 54.6 % · interacciones/1000 alcance 21.6
+- SEGUIR (genérico, antes de la regla de CTA) (n=14): retención 19.6 % · saltos 3 s 54.7 % · interacciones/1000 alcance 21.6
 - GUARDAR (n=1): retención 13.2 % · saltos 3 s 48.9 % · interacciones/1000 alcance 7.4
 - COMPARTIR (n=7): retención 33.7 % · saltos 3 s 50.0 % · interacciones/1000 alcance 13.2
-- COMENTAR (n=3): retención 0.0 % · saltos 3 s 65.6 % · interacciones/1000 alcance 36.1
+- COMENTAR (n=4): retención 0.0 % · saltos 3 s 63.1 % · interacciones/1000 alcance 28.3
 
 **Por duración:**
 - 45–60 s (n=2): retención 12.6 % · saltos 3 s 52.8 % · interacciones/1000 alcance 15.5
-- ≤45 s (n=23): retención 21.7 % · saltos 3 s 54.5 % · interacciones/1000 alcance 20.8
+- ≤45 s (n=24): retención 20.8 % · saltos 3 s 54.6 % · interacciones/1000 alcance 20.2
 
 
 ## Recomendaciones
@@ -107,8 +108,8 @@ Confianza actual: **alta**. Con pocos videos, las diferencias pueden ser azar; s
 - JA-022: 58 % salta en los primeros 3 s → el gancho «Tu salón hace trabajos lindos… y tu Instagram parece abandonado.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 - JA-022: retención 19.1 % → acortar o dar un giro antes del segundo 5.
 - JA-023: 55.7 % salta en los primeros 3 s → el gancho «La inteligencia artificial no te va a quitar los clientes.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-024: 59.3 % salta en los primeros 3 s → el gancho «Si te pasa una de estas tres cosas, tu negocio ya necesita respuestas automáticas.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-024: retención 20.5 % → acortar o dar un giro antes del segundo 6.
+- JA-024: 60.2 % salta en los primeros 3 s → el gancho «Si te pasa una de estas tres cosas, tu negocio ya necesita respuestas automáticas.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-024: retención 20.1 % → acortar o dar un giro antes del segundo 6.
 - JA-025: 44.3 % salta en los primeros 3 s → el gancho «Esto era una foto. Ahora es un anuncio.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 - JA-026: 56 % salta en los primeros 3 s → el gancho «Así toma reservas un restaurante sin contestar el teléfono.» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 - JA-026: retención 24.1 % → acortar o dar un giro antes del segundo 6.
@@ -117,7 +118,8 @@ Confianza actual: **alta**. Con pocos videos, las diferencias pueden ser azar; s
 - JA-031: 46.5 % salta en los primeros 3 s → el gancho ««Alguien acaba de abrir un archivo confidencial… con mi usuario. Y yo no fui.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 - JA-032: 56.8 % salta en los primeros 3 s → el gancho ««Elegí la opción B. Me quedé para rastrear la IP. Pero lo que encontré… no debería ser posible.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 - JA-034: 51.3 % salta en los primeros 3 s → el gancho ««Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
-- JA-035: 88.7 % salta en los primeros 3 s → el gancho ««Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-035: 85.7 % salta en los primeros 3 s → el gancho ««Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
+- JA-036: 58.7 % salta en los primeros 3 s → el gancho ««Una llamada puede vaciarte la cuenta. Y lo peor… es que puedes ser tú quien autorice todo.»» no detiene; probar arranque con movimiento + texto grande y frase más corta.
 
 ## Limitaciones de los datos
 
