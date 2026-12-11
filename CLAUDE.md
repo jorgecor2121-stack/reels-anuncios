@@ -10,6 +10,7 @@ Idioma de trabajo con el usuario: español.
   integrada en el guion, con beneficio concreto; `07_publicacion.md` lleva sección `## CTA` (hablado, pantalla, comentario fijado, respuestas).
 - Publicaciones con ID `JA-NNN` en `JORGE_ALMONTE/LOTE-XX/JA-NNN/` (00_spec, 01_investigacion, 02_guion, 03_audio, 04_escenas/04_remotion,
   05_render.mp4, 06_portada.jpg, 07_publicacion.md, 08_qc.md). Props con `python3 scripts/ja_props.py <carpeta>`.
+- **Portadas (11-dic-2026):** siempre con llamada a la atención, estilo suspenso: gancho arriba (línea blanca + palabra clave en MAYÚSCULAS roja), protagonista grande con expresión fuerte, insignia amarilla «Parte N · ¿…?» en series. Nunca un fotograma suelto. Detalle en `SISTEMA-MAESTRO.md` → PORTADAS.
 - Personaje maestro: `JORGE_ALMONTE/personaje/personaje-maestro.jpg` (no modificar `src/avatar2d`).
 - Publicación: el usuario autorizó publicar en automático los reels que pasen MI control de calidad (`08_qc.md` con "APROBADO"), que incluye verificar el CTA.
 

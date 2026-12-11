@@ -100,6 +100,15 @@ La música debe acompañar la historia sin competir con la narración.
 Añade efectos de sonido cuando aporten significado.
 PORTADAS DE INSTAGRAM
 Cada Reel debe tener una portada diseñada individualmente.
+
+**Portada con llamada a la atención (pedido de Jorge, 11-dic-2026; referencia: perfil de suspenso tipo @darklabs1).**
+Nunca un fotograma suelto del video. Siempre una portada diseñada así:
+* Arriba, el gancho en 2–3 líneas: una línea blanca normal + la palabra clave en MAYÚSCULAS, gruesa y en ROJO
+  (p. ej. «Otro hombre usa / TU NOMBRE», «El reloj / YA CORRE», «¿Quién toca / LA PUERTA?»). Frase que despierte curiosidad o miedo, sin revelar el giro.
+* Al centro/abajo, el protagonista grande, de pecho para arriba, con expresión fuerte (miedo, sorpresa, sospecha), sobre fondo oscuro rojo/azul.
+* En series: insignia amarilla redondeada con «Parte N · ¿pregunta?» (p. ej. «Parte 4 · ¿quién era?»).
+* Todo lo importante dentro del recorte 3:4 de la cuadrícula del perfil (centro 1080×1440); texto enorme, legible en miniatura.
+* Las portadas de una misma serie comparten diseño (misma composición y colores) y cambian gancho y expresión.
 Formato maestro: 1080 × 1920 píxeles.
 Diseño:
 
