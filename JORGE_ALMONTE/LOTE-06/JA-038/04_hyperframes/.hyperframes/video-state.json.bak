@@ -163,6 +163,10 @@
     "snapshots/a/t42.5000.png": {
       "hash": "1bd3e77fa50120b247606285e788b950ad247282832946e63c844adce55aca9d",
       "content": "/root/.cache/hyperframes/history/e45d3353-2bc9-4250-ac73-97993546bfaa/blobs/1b/1bd3e77fa50120b247606285e788b950ad247282832946e63c844adce55aca9d"
+    },
+    "snapshots/b/t40.5000.png": {
+      "hash": "29ab2b6640a128f7639e9ce361ce272d93963a2e345d4fe38f867e029c7cf2e2",
+      "content": "/root/.cache/hyperframes/history/e45d3353-2bc9-4250-ac73-97993546bfaa/blobs/29/29ab2b6640a128f7639e9ce361ce272d93963a2e345d4fe38f867e029c7cf2e2"
     }
   },
   "revisions": {},
@@ -178,9 +182,9 @@
   },
   "renders": {
     "latest": {
-      "id": "c28ed6c1-e712-49fc-ae42-fc032af728ba",
-      "completedAt": 1797050468547,
-      "output": "/home/user/reels-anuncios/JORGE_ALMONTE/LOTE-06/JA-037/04_hyperframes/renders/reel.mp4",
+      "id": "27fa9b72-7c7c-4f74-8699-fcb6a7560d3a",
+      "completedAt": 1797090386764,
+      "output": "/home/user/reels-anuncios/JORGE_ALMONTE/LOTE-06/JA-038/04_hyperframes/renders/reel.mp4",
       "status": "completed",
       "revision": null
     },
