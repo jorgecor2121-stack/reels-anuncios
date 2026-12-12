@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:A;src:url(Archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+html,body{margin:0;background:#050506}
+#c{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 60%,#1a1b22 0%,#050506 65%);font-family:A}
+.t1{position:absolute;top:300px;left:0;width:1080px;text-align:center;color:#F2F2F0;font-weight:800;font-size:76px;font-stretch:90%;line-height:1.05}
+.t2{position:absolute;top:480px;left:0;width:1080px;text-align:center;color:#FF4D5E;font-weight:900;font-size:190px;font-stretch:80%;line-height:.95;letter-spacing:-.01em;text-shadow:0 0 40px rgba(255,77,94,.35)}
+.badge{position:absolute;top:1480px;left:50%;transform:translateX(-50%) rotate(-2deg);background:#FFD23F;color:#050506;font-weight:900;font-size:56px;font-stretch:88%;padding:16px 38px;border-radius:14px;white-space:nowrap}
+svg{position:absolute;left:0;top:0}
+</style></head><body><div id="c">
+<div class="t1">La IA puede crear tu negocio…</div>
+<div class="t2">PERO NO<br>ESTO</div>
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+ <defs><filter id="gl" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="16" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+ <!-- robot construyendo la tienda (atrás) -->
+ <g stroke="#5E6675" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity=".9">
+  <path d="M640 1440 L640 1250 L960 1250 L960 1440 Z M615 1250 L650 1170 L950 1170 L985 1250 M700 1440 L700 1340 L760 1340 L760 1440 M820 1330 L920 1330 L920 1270 L820 1270 Z"/>
+ </g>
+ <g stroke="#5E6675" stroke-width="8" fill="none" stroke-linecap="round"><rect x="120" y="1150" width="90" height="70" rx="12"/><rect x="112" y="1232" width="106" height="120" rx="10"/><line x1="165" y1="1150" x2="165" y2="1118"/><line x1="140" y1="1352" x2="140" y2="1440"/><line x1="190" y1="1352" x2="190" y2="1440"/><line x1="218" y1="1260" x2="270" y2="1215"/></g>
+ <circle cx="165" cy="1110" r="10" fill="#FFD23F"/><circle cx="146" cy="1185" r="8" fill="#FFD23F"/><circle cx="184" cy="1185" r="8" fill="#FFD23F"/>
+ <!-- el producto que de verdad necesita el cliente -->
+ <g filter="url(#gl)"><circle cx="800" cy="1040" r="62" fill="#FFD23F"/></g>
+ <text x="800" y="1072" text-anchor="middle" font-family="A" font-weight="900" font-size="90" fill="#050506">?</text>
+ <!-- protagonista grande, asustado, manos a la cabeza -->
+ <g stroke="#F2F2F0" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <line x1="470" y1="1090" x2="470" y2="1300"/>
+  <line x1="470" y1="1300" x2="405" y2="1440"/><line x1="470" y1="1300" x2="535" y2="1440"/>
+  <path d="M470 1130 L395 1060 L420 940"/><path d="M470 1130 L545 1060 L520 940"/>
+ </g>
+ <circle cx="470" cy="990" r="84" fill="#F2F2F0"/>
+ <ellipse cx="440" cy="975" rx="11" ry="15" fill="#050506"/><ellipse cx="500" cy="975" rx="11" ry="15" fill="#050506"/>
+ <ellipse cx="470" cy="1030" rx="18" ry="22" fill="#050506"/>
+ <path d="M422 948 L455 958 M518 948 L485 958" stroke="#050506" stroke-width="7" stroke-linecap="round"/>
+ <g stroke="#FFD23F" stroke-width="9" stroke-linecap="round"><line x1="330" y1="900" x2="300" y2="870"/><line x1="610" y1="900" x2="640" y2="870"/><line x1="470" y1="860" x2="470" y2="820"/></g>
+</svg>
+<div class="badge">¿Herramienta o negocio?</div>
+</div></body></html>

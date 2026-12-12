@@ -1,0 +1,14 @@
+{
+  "id": "JA-038",
+  "titulo": "La IA puede crear un negocio, pero no puede hacer esto por ti",
+  "franja": "AUTORIDAD · reflexión educativa",
+  "pilar": "IA para negocios — la herramienta no es el negocio; entender al cliente",
+  "brief": "Jorge (12-dic): prompt maestro de reels animados minimalistas (fondo negro, figuras blancas, texto corto, revelación) + guion «La IA puede crear un negocio, pero no puede hacer esto por ti»",
+  "formato": "animación minimalista: fondo negro, personajes blancos de línea, objetos sencillos (computadora, tienda, robot, teléfono, producto), textos cortos que entran palabra a palabra; gancho visual en el segundo 0 («UN NEGOCIO CON IA»)",
+  "motor": "HyperFrames (04_hyperframes)",
+  "duracion_s": 64.0,
+  "cta": {"accion": "COMENTAR", "hablado": "Coméntame qué crearías tú con inteligencia artificial."},
+  "voz": "Narrador: «David» (K3TeN3ZVK8WnOeJ0NYqZ), PAUSA 0.4, VELOCIDAD 1.1, atempo 1.04",
+  "nota": "ejemplo ilustrativo; sin cifras de ganancias ni casos presentados como reales",
+  "portada": "«La IA puede crear tu negocio…» / «PERO NO ESTO» (rojo), protagonista grande asustado con manos a la cabeza, robot y tienda detrás, «?» amarillo, insignia «¿Herramienta o negocio?» (portada/portada.html)"
+}

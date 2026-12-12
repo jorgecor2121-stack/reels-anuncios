@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>La IA no puede hacer esto</title>
+  <script src="assets/gsap.min.js"></script>
+  <style>
+    @font-face { font-family: "Archivo"; src: url("assets/fonts/Archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+    @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/InstrumentSerif-Italic.woff2") format("woff2"); font-style: italic; }
+    @font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono.woff2") format("woff2"); font-weight: 100 800; }
+    html, body { margin: 0; background: #03060C; }
+    #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; -webkit-font-smoothing: antialiased; }
+    #stage { position: absolute; inset: 0; background: #03060C; }
+    #scenes, #hud { position: absolute; inset: 0; }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="64" data-fps="60">
+    <section id="stage" class="clip" data-start="0" data-duration="64" data-track-index="1">
+      <div id="scenes"></div>
+      <div id="hud"></div>
+    </section>
+    <audio id="mix" src="assets/audio.wav" data-start="0" data-duration="64" data-track-index="2"></audio>
+  </div>
+  <script src="config.js"></script>
+  <script src="lib/reel.js"></script>
+  <script src="lib/words.js"></script>
+  <script src="lib/cine.js"></script>
+  <script src="scenes/s1_mundo.js"></script>
+  <script src="scenes/sz_subs.js"></script>
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines["main"] = REEL.boot();
+  </script>
+</body>
+</html>
