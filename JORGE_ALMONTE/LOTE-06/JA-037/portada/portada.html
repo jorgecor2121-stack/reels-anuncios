@@ -1,0 +1,40 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Archivo;src:url(../04_hyperframes/assets/fonts/Archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:JBM;src:url(../04_hyperframes/assets/fonts/JetBrainsMono.woff2) format("woff2");font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#030306;font-family:Archivo,sans-serif;position:relative}
+.abs{position:absolute}
+.bg{inset:0;background:radial-gradient(60% 40% at 50% 58%,rgba(255,40,60,.55),transparent 70%),radial-gradient(90% 60% at 50% 100%,#3a0610 0%,#0a0208 60%,#030306 100%)}
+.scan{inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px)}
+.mon{left:70px;top:560px;width:940px;height:820px;border-radius:24px;border:3px solid rgba(255,59,78,.35);background:linear-gradient(180deg,rgba(40,8,16,.7),rgba(10,4,8,.4));transform:perspective(1600px) rotateY(-6deg) rotate(-2deg);filter:blur(1.5px)}
+.row{position:absolute;left:44px;width:852px;height:96px;border-radius:14px;border:2px solid rgba(255,90,100,.35);color:rgba(255,200,205,.55);font:800 40px JBM,monospace;padding:24px 26px;white-space:nowrap}
+.pj{left:-10px;top:640px;width:1100px;height:1100px;filter:brightness(.95) contrast(1.25) saturate(1.1) drop-shadow(0 0 60px rgba(255,40,60,.55))}
+.tint{left:-10px;top:640px;width:1100px;height:1100px;-webkit-mask:url(surprised.png) center/100% 100%;mask:url(surprised.png) center/100% 100%;background:radial-gradient(60% 60% at 30% 35%,rgba(255,40,60,.75),transparent 70%);mix-blend-mode:screen}
+.l1{left:0;top:250px;width:1080px;text-align:center;color:#fff;font:900 96px Archivo;letter-spacing:-2px;text-shadow:0 6px 30px rgba(0,0,0,.9)}
+.l2{left:0;top:350px;width:1080px;text-align:center;color:#FF2E45;font:900 170px Archivo;font-stretch:80%;letter-spacing:-4px;line-height:1;text-shadow:0 0 50px rgba(255,46,69,.7),0 8px 30px rgba(0,0,0,.9)}
+.l2b{left:7px;top:345px;width:1080px;text-align:center;color:rgba(89,216,255,.4);font:900 170px Archivo;font-stretch:80%;letter-spacing:-4px;line-height:1;mix-blend-mode:screen;clip-path:inset(47% 0 47% 0)}
+.badge{left:240px;top:1520px;width:600px;height:110px;border-radius:55px;background:#FFD23F;color:#03060C;text-align:center;font:900 52px Archivo;line-height:110px;box-shadow:0 10px 40px rgba(0,0,0,.7)}
+.stamp{left:150px;top:1395px;width:780px;height:100px;border:8px solid #FF3B4E;border-radius:14px;color:#FF3B4E;background:rgba(0,0,0,.65);text-align:center;font:900 60px Archivo;line-height:84px;transform:rotate(-4deg);box-shadow:0 0 40px rgba(255,59,78,.5)}
+.num{left:0;top:500px;width:1080px;text-align:center;color:#E8F1FF;font:800 46px JBM,monospace;letter-spacing:2px}
+.num s{text-decoration-color:#FF3B4E;text-decoration-thickness:6px}
+.fade{left:0;top:1480px;width:1080px;height:440px;background:linear-gradient(180deg,transparent,#120308 55%,#050206)}
+.vig{inset:0;box-shadow:inset 0 0 260px rgba(0,0,0,.95)}
+</style></head><body>
+<div class="abs bg"></div>
+<div class="abs mon">
+  <div class="row" style="top:60px">TIPO · EXTENSIÓN 4471</div>
+  <div class="row" style="top:180px">UBICACIÓN · RED INTERNA</div>
+  <div class="row" style="top:300px">TITULAR · —</div>
+</div>
+<img class="abs pj" src="surprised.png">
+<div class="abs tint"></div>
+<div class="abs fade"></div>
+<div class="abs scan"></div>
+<div class="abs vig"></div>
+<div class="abs l1">La llamada salió</div>
+<div class="abs l2">DE ADENTRO</div>
+<div class="abs l2b">DE ADENTRO</div>
+<div class="abs num"><s>+1 (809) 555-0142</s></div>
+<div class="abs stamp">LÍNEA INTERNA</div>
+<div class="abs badge">Parte 4 · ¿quién era?</div>
+</body></html>

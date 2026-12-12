@@ -1,0 +1,15 @@
+{
+  "id": "JA-037",
+  "titulo": "La llamada · Parte 4: El verdadero número",
+  "franja": "ALCANCE · serie de suspenso sobre estafas digitales (parte 4 de 5)",
+  "pilar": "seguridad digital — dramatización centrada en la víctima y en las señales de alerta (sin instrucciones de fraude)",
+  "serie": {"codigo": "JA-034", "partes": 5, "titulos": ["El banco me llamó", "El número oficial", "La recuperación de cuenta", "El verdadero número", "Quién estaba detrás de la llamada"]},
+  "brief": "Jorge (12-dic): «la otra parte portada mas intensa» — la Parte 3 no tenía votos: sigue la opción A (ir en persona al banco)",
+  "continuidad": "empieza donde termina la Parte 3 («Gracias por esperar»); revela que el número es una extensión interna del banco, sin decir quién está detrás ni cómo lo hicieron; deja el giro «Él no es el dueño de la cuenta» para la Parte 5",
+  "formato": "primera persona (mi teléfono, banco ficticio) + el monitor de la ejecutiva + primeros planos del mismo protagonista; gancho visual en el segundo 0 (destello del giro: «UNA LLAMADA. DESDE ADENTRO»)",
+  "motor": "HyperFrames (04_hyperframes)",
+  "duracion_s": 72.0,
+  "cta": {"accion": "COMENTAR", "hablado": "¿Me quedo y demuestro quién soy, o me voy a denunciarlo por mi cuenta? Comenta A o B. La Parte 5 continúa mañana."},
+  "voz": "Narrador: «David» (K3TeN3ZVK8WnOeJ0NYqZ); ejecutiva (en persona): «Leticia – Kind and Attentive» (EjKV3T7hQ8EC0wGROKqj)",
+  "portada": "estilo suspenso intenso: «La llamada salió / DE ADENTRO» (rojo), número tachado, protagonista sorprendido con luz roja, sello «LÍNEA INTERNA», insignia «Parte 4 · ¿quién era?» (portada/portada.html)"
+}
