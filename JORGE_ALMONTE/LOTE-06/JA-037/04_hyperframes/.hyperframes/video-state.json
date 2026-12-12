@@ -262,11 +262,11 @@
   },
   "renders": {
     "latest": {
-      "id": "69d78890-35d8-4a6b-8f84-44563f315708",
-      "completedAt": 1796879068632,
-      "output": "/home/user/reels-anuncios/JORGE_ALMONTE/LOTE-06/JA-036/04_hyperframes/renders/reel.mp4",
+      "id": "c28ed6c1-e712-49fc-ae42-fc032af728ba",
+      "completedAt": 1797050468547,
+      "output": "/home/user/reels-anuncios/JORGE_ALMONTE/LOTE-06/JA-037/04_hyperframes/renders/reel.mp4",
       "status": "completed",
-      "revision": "e61f0fc3-9775-42d9-b745-0f207568376c"
+      "revision": null
     },
     "retainedRevisions": [
       "e61f0fc3-9775-42d9-b745-0f207568376c"
