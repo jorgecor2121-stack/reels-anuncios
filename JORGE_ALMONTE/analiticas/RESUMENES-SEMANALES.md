@@ -26,3 +26,25 @@ Datos reales de Instagram, a cifras de vida al 30-nov ~11:45 p. m. RD. Las venta
 1. Hacer **3 variantes de "¿Tienes en talla M?"** para otros nichos con la misma estructura (frase textual del cliente + hora + chat): "¿Tienen para hoy?" (repostería, rehacerlo así), "¿Hay cita el sábado?" (salón), "¿Cuánto es el delivery?" (comida).
 2. Ganchos con **la pregunta textual del cliente**, no con "tu negocio". Probar sacar la frase grande al inicio en 1 de cada 3 reels para comparar.
 3. Mantener 20–25 s. Añadir un CTA doble suave en los de alcance: "compártelo con alguien que venda ropa… y si es tu caso, escríbeme AUTOMATIZAR".
+
+## Semana 2026-12-14
+Datos reales de Instagram (cifras de vida al 14-dic ~7:16 p. m. RD). Muestra: 7 reels con medición reciente (JA-030, 031, 032, 034, 035, 036, 037), en ventanas distintas (7d o 48h), así que la comparación es orientativa. Confianza **baja**.
+
+**Lo mejor de la semana**
+1. **La llamada · Parte 1: El banco me llamó** (suspenso, 76 s, CTA comentar A/B): 240 reproducciones a 48 h · **20.5 s de promedio visto** (el más alto de la cuenta en segundos absolutos) · 3 comentarios · 51.3 % se fue en 3 s.
+2. **El último acceso** (7d): 219 reproducciones · 11.0 s vistos · 47.1 % se fue en 3 s · 7 me gusta y 3 comentarios (el mejor en interacción de la semana).
+
+**Lo más flojo**
+- **La llamada · Parte 4: El verdadero número** (48h): 38 reproducciones · 6.2 s vistos · 68.8 % se fue en 3 s · 0 interacciones.
+- **La llamada · Parte 2: El número oficial** (48h): 66 reproducciones · 85.7 % se fue en 3 s (el peor arranque de la cuenta), aunque quien se quedó vio 17.4 s.
+- **¿Hay turno ahora?** (7d): 163 reproducciones · 61.4 % se fue en 3 s.
+
+**Hipótesis**
+- La serie «La llamada» **retiene mucho a quien entra** (16–20 s vistos en las partes 1–3) pero **pierde público parte a parte**: 240 → 66 → 149 → 38 reproducciones a 48 h. Las partes que empiezan "en medio de la historia" (2 y 4) son las que más gente salta al inicio: quien no vio la anterior no entiende el gancho.
+- Compartidos y guardados siguen en 0 en todos los reels de la semana: ningún reel está generando la señal que lleva a gente que no nos sigue.
+- La referencia sigue siendo **¿Tienes talla M? (11 p. m.)**: 1,346 reproducciones, 32.7 % de saltos y 68.9 % visto. Nada de esta semana se le acerca.
+
+**3 recomendaciones para los próximos guiones**
+1. Si sigue la serie, que cada parte **se entienda sola en los 2 primeros segundos** (una frase que resuma la situación: "Un falso banco me vació la cuenta… y hoy descubrí quién fue"), y cerrarla en la Parte 5 sin alargarla más.
+2. Volver a la fórmula probada de «¿Tienes talla M?» (pregunta textual del cliente + hora + nicho + chat) con «¿Cuánto cuesta el corte?» y «¿Todavía hay delivery?», de 20–25 s, como propone `SECUENCIA-ALCANCE.md`.
+3. Pedir **una sola acción que genere alcance** (compartir o guardar) en los reels de alcance, con un motivo concreto ("compártelo con alguien que tenga un salón"), y medir si sale de 0 compartidos.
