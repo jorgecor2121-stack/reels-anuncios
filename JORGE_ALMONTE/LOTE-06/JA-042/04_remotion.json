@@ -1,0 +1,212 @@
+{
+  "tipo": "motion",
+  "entorno": "cafe",
+  "vestimenta": "hoodie",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-042.wav",
+  "lineas": [
+    {
+      "text": "Las tres preguntas que más me hacen por mensaje ya tienen respuesta. Te las regalo: cópialas.",
+      "start": 0.0,
+      "duration": 5.329
+    },
+    {
+      "text": "Cuando me preguntan el precio: \"Cuesta tanto e incluye esto. ¿Te lo separo?\"",
+      "start": 5.729,
+      "duration": 5.486
+    },
+    {
+      "text": "Cuando me preguntan el horario: \"Hoy abrimos hasta las ocho. ¿Te reservo un turno?\"",
+      "start": 11.615,
+      "duration": 5.329
+    },
+    {
+      "text": "Cuando me preguntan dónde estoy: \"Aquí tienes la ubicación. ¿Vienes hoy o mañana?\"",
+      "start": 17.344,
+      "duration": 5.878
+    },
+    {
+      "text": "Guarda este video para tenerlas a mano.",
+      "start": 23.621,
+      "duration": 2.351
+    }
+  ],
+  "fin": 27.57,
+  "resaltar": [
+    "tres",
+    "preguntas",
+    "Cópialas",
+    "precio",
+    "separo",
+    "horario",
+    "turno",
+    "ubicación",
+    "hoy",
+    "mañana",
+    "Guarda"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "📋",
+      "etiqueta": "3 respuestas para copiar",
+      "badge": "PLANTILLAS"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Mi negocio",
+      "icono": "💬",
+      "badge": "PRECIO",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Precio?",
+          "hora": ""
+        },
+        {
+          "de": "negocio",
+          "texto": "Cuesta RD$1,200 (ejemplo) e incluye el envío. ¿Te lo separo?",
+          "hora": ""
+        }
+      ],
+      "nota": "Plantilla · ejemplo"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Mi negocio",
+      "icono": "💬",
+      "badge": "HORARIO",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Hasta qué hora abren?",
+          "hora": ""
+        },
+        {
+          "de": "negocio",
+          "texto": "Hoy abrimos hasta las 8:00 p. m. ¿Te reservo un turno?",
+          "hora": ""
+        }
+      ],
+      "nota": "Plantilla · ejemplo"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Mi negocio",
+      "icono": "💬",
+      "badge": "UBICACIÓN",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Dónde están?",
+          "hora": ""
+        },
+        {
+          "de": "negocio",
+          "texto": "Aquí tienes la ubicación. ¿Vienes hoy o mañana?",
+          "hora": ""
+        }
+      ],
+      "nota": "Plantilla · ejemplo"
+    },
+    {
+      "tipo": "seguir",
+      "usuario": "jorgealmonteia",
+      "titulo": "Guárdalo para tenerlas a mano",
+      "accion": "guardar"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "explain"
+    },
+    {
+      "start": 1.87,
+      "pose": "idea"
+    },
+    {
+      "start": 3.73,
+      "pose": "you"
+    },
+    {
+      "start": 5.73,
+      "pose": "presentRight"
+    },
+    {
+      "start": 7.65,
+      "pose": "ok"
+    },
+    {
+      "start": 9.57,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 11.62,
+      "pose": "presentLeft"
+    },
+    {
+      "start": 13.48,
+      "pose": "smart"
+    },
+    {
+      "start": 15.35,
+      "pose": "you"
+    },
+    {
+      "start": 17.34,
+      "pose": "pointRight"
+    },
+    {
+      "start": 19.4,
+      "pose": "ok"
+    },
+    {
+      "start": 21.46,
+      "pose": "thumbsWink"
+    },
+    {
+      "start": 23.62,
+      "pose": "heart"
+    },
+    {
+      "start": 24.44,
+      "pose": "proud"
+    },
+    {
+      "start": 25.27,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "Copia estas",
+      "3 RESPUESTAS"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Plantillas · guárdalo",
+    "pose": "explain",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe"
+  ],
+  "cine": true
+}

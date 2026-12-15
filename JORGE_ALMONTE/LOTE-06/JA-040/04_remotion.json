@@ -1,0 +1,197 @@
+{
+  "tipo": "motion",
+  "entorno": "neon",
+  "vestimenta": "blazer",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-040.wav",
+  "lineas": [
+    {
+      "text": "\"¿Todavía hay delivery?\" Me lo escribieron a las diez y cincuenta y dos de la noche.",
+      "start": 0.0,
+      "duration": 4.754
+    },
+    {
+      "text": "Lo vi a la mañana siguiente… y esa noche pidieron en otro sitio.",
+      "start": 5.154,
+      "duration": 4.754
+    },
+    {
+      "text": "Ahí aprendí que el hambre no espera: el que contesta primero se lleva el pedido.",
+      "start": 10.309,
+      "duration": 5.799
+    },
+    {
+      "text": "Ahora tengo una respuesta automática con el menú, el horario y cómo pedir: contesta en segundos, aunque yo esté en la cocina.",
+      "start": 16.508,
+      "duration": 8.281
+    },
+    {
+      "text": "Compártelo con alguien que tenga un restaurante.",
+      "start": 25.189,
+      "duration": 2.691
+    }
+  ],
+  "fin": 29.48,
+  "resaltar": [
+    "delivery",
+    "diez",
+    "noche",
+    "mañana",
+    "otro",
+    "sitio",
+    "hambre",
+    "primero",
+    "pedido",
+    "automática",
+    "menú",
+    "segundos",
+    "Compártelo"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "🛵",
+      "etiqueta": "\"¿Todavía hay delivery?\" · 10:52 p. m.",
+      "badge": "RESTAURANTES"
+    },
+    {
+      "tipo": "dolor",
+      "palabra": "PIDIERON EN OTRO SITIO"
+    },
+    {
+      "tipo": "antesDespues",
+      "antes": "Contestar mañana",
+      "despues": "Contestar al momento",
+      "badge": "EN COMIDA"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Sabor Criollo",
+      "icono": "🍲",
+      "badge": "10:52 P. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Todavía hay delivery?",
+          "hora": "10:52 p. m."
+        },
+        {
+          "de": "negocio",
+          "texto": "¡Sí! Entregamos hasta las 11:30 p. m. Aquí está el menú del día (ejemplo).",
+          "hora": "10:52 p. m.",
+          "auto": true
+        },
+        {
+          "de": "negocio",
+          "texto": "¿Qué te enviamos?",
+          "hora": "10:52 p. m.",
+          "auto": true
+        }
+      ],
+      "nota": "Simulación · ejemplo",
+      "botones": [
+        "Ver menú",
+        "Pedir"
+      ]
+    },
+    {
+      "tipo": "seguir",
+      "usuario": "jorgealmonteia",
+      "titulo": "Envíaselo a quien tenga un restaurante",
+      "accion": "compartir"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "surprised"
+    },
+    {
+      "start": 1.66,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 3.33,
+      "pose": "ohNo"
+    },
+    {
+      "start": 5.15,
+      "pose": "sad"
+    },
+    {
+      "start": 6.82,
+      "pose": "facepalm"
+    },
+    {
+      "start": 8.48,
+      "pose": "ohNo"
+    },
+    {
+      "start": 10.31,
+      "pose": "explain"
+    },
+    {
+      "start": 12.34,
+      "pose": "smart"
+    },
+    {
+      "start": 14.37,
+      "pose": "you"
+    },
+    {
+      "start": 16.51,
+      "pose": "idea"
+    },
+    {
+      "start": 19.41,
+      "pose": "explain"
+    },
+    {
+      "start": 22.3,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 25.19,
+      "pose": "pointRight"
+    },
+    {
+      "start": 26.13,
+      "pose": "heart"
+    },
+    {
+      "start": 27.07,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "¿Todavía hay",
+      "DELIVERY?"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Restaurantes · 10:52 p. m.",
+    "pose": "ohNo",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "neon",
+    "neon",
+    "cafe",
+    "cafe",
+    "cafe"
+  ],
+  "cine": true
+}

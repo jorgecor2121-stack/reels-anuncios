@@ -1,0 +1,158 @@
+{
+  "id": "JA-041",
+  "titulo": "Encuentra el error",
+  "franja": "ALCANCE · secuencia de alcance, pieza 3",
+  "modalidad": "primera persona (sin personaje en el video)",
+  "entorno": "neon",
+  "vestimenta": "polo",
+  "resaltar": [
+    "venta",
+    "errores",
+    "uno",
+    "dos",
+    "tres",
+    "cuatro",
+    "horas",
+    "precio",
+    "comprar",
+    "rapidez",
+    "paso",
+    "Comenta"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "skeptic",
+        "phoneLook",
+        "doubt"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Mi tienda",
+        "icono": "🛍️",
+        "badge": "9:14 A. M.",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "Hola, ¿cuánto cuesta el bolso negro?",
+            "hora": "9:14 a. m."
+          },
+          {
+            "de": "negocio",
+            "texto": "Hola",
+            "hora": "1:20 p. m."
+          },
+          {
+            "de": "negocio",
+            "texto": "Escríbeme por privado",
+            "hora": "1:21 p. m."
+          }
+        ],
+        "nota": "Simulación · ejemplo de lo que NO hacer"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "thinking",
+        "thinkUp",
+        "youTilt"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "🔍",
+        "etiqueta": "¿Cuántos errores ves?",
+        "badge": "RETO"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "countOnHand",
+        "oneRaised",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "checklist",
+        "items": [
+          "Tardó 4 horas",
+          "No dio el precio",
+          "Sin siguiente paso"
+        ]
+      },
+      "visual": ""
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "explain",
+        "smart",
+        "thumbsUp"
+      ],
+      "escena": {
+        "tipo": "trio",
+        "iconos": [
+          "⚡",
+          "💲",
+          "👉"
+        ],
+        "letras": [
+          "RAPIDEZ",
+          "PRECIO",
+          "PASO"
+        ]
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "you",
+        "beckon",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "comentar",
+        "pregunta": "¿Cuántos errores viste?",
+        "opciones": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "visual": ""
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "¿Cuántos errores",
+      "VES?"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Reto · 1, 2 o 3",
+    "pose": "skeptic",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "escenario",
+    "escenario"
+  ],
+  "cta": {
+    "accion": "comentar"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "tipo": "motion"
+}

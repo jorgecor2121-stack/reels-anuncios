@@ -1,0 +1,30 @@
+{
+  "total": 23.211,
+  "lines": [
+    {
+      "text": "La misma clienta nos escribió a dos negocios iguales: al mío y al de enfrente, a la misma hora.",
+      "start": 0.0,
+      "duration": 4.989
+    },
+    {
+      "text": "Yo contesté a mano… cuatro horas después.",
+      "start": 5.389,
+      "duration": 3.631
+    },
+    {
+      "text": "El de enfrente contestó en diez segundos, con el precio y un botón para reservar.",
+      "start": 9.42,
+      "duration": 5.564
+    },
+    {
+      "text": "Adivina a quién le compró… y a quién dejó en visto.",
+      "start": 15.384,
+      "duration": 3.866
+    },
+    {
+      "text": "Compártelo con alguien que contesta todo a mano.",
+      "start": 19.651,
+      "duration": 3.161
+    }
+  ]
+}

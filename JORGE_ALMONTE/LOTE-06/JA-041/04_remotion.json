@@ -1,0 +1,204 @@
+{
+  "tipo": "motion",
+  "entorno": "neon",
+  "vestimenta": "polo",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-041.wav",
+  "lineas": [
+    {
+      "text": "Este chat me costó una venta. Míralo bien.",
+      "start": 0.0,
+      "duration": 4.284
+    },
+    {
+      "text": "¿Cuántos errores ves? ¿Uno, dos o tres?",
+      "start": 4.684,
+      "duration": 3.788
+    },
+    {
+      "text": "Contesté cuatro horas después, no di el precio y no dije cómo comprar.",
+      "start": 8.872,
+      "duration": 5.642
+    },
+    {
+      "text": "Ahora sé que una buena respuesta lleva tres cosas: rapidez, precio y el siguiente paso.",
+      "start": 14.914,
+      "duration": 7.079
+    },
+    {
+      "text": "Comenta cuántos viste tú: uno, dos o tres.",
+      "start": 22.393,
+      "duration": 4.362
+    }
+  ],
+  "fin": 28.36,
+  "resaltar": [
+    "venta",
+    "errores",
+    "uno",
+    "dos",
+    "tres",
+    "cuatro",
+    "horas",
+    "precio",
+    "comprar",
+    "rapidez",
+    "paso",
+    "Comenta"
+  ],
+  "escenas": [
+    {
+      "tipo": "chat",
+      "negocio": "Mi tienda",
+      "icono": "🛍️",
+      "badge": "9:14 A. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, ¿cuánto cuesta el bolso negro?",
+          "hora": "9:14 a. m."
+        },
+        {
+          "de": "negocio",
+          "texto": "Hola",
+          "hora": "1:20 p. m."
+        },
+        {
+          "de": "negocio",
+          "texto": "Escríbeme por privado",
+          "hora": "1:21 p. m."
+        }
+      ],
+      "nota": "Simulación · ejemplo de lo que NO hacer"
+    },
+    {
+      "tipo": "sorpresa",
+      "emoji": "🔍",
+      "etiqueta": "¿Cuántos errores ves?",
+      "badge": "RETO"
+    },
+    {
+      "tipo": "checklist",
+      "items": [
+        "Tardó 4 horas",
+        "No dio el precio",
+        "Sin siguiente paso"
+      ]
+    },
+    {
+      "tipo": "trio",
+      "iconos": [
+        "⚡",
+        "💲",
+        "👉"
+      ],
+      "letras": [
+        "RAPIDEZ",
+        "PRECIO",
+        "PASO"
+      ]
+    },
+    {
+      "tipo": "comentar",
+      "pregunta": "¿Cuántos errores viste?",
+      "opciones": [
+        "1",
+        "2",
+        "3"
+      ]
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "skeptic"
+    },
+    {
+      "start": 1.5,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 3.0,
+      "pose": "doubt"
+    },
+    {
+      "start": 4.68,
+      "pose": "thinking"
+    },
+    {
+      "start": 6.01,
+      "pose": "thinkUp"
+    },
+    {
+      "start": 7.34,
+      "pose": "youTilt"
+    },
+    {
+      "start": 8.87,
+      "pose": "countOnHand"
+    },
+    {
+      "start": 10.85,
+      "pose": "oneRaised"
+    },
+    {
+      "start": 12.82,
+      "pose": "ohNo"
+    },
+    {
+      "start": 14.91,
+      "pose": "explain"
+    },
+    {
+      "start": 17.39,
+      "pose": "smart"
+    },
+    {
+      "start": 19.87,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 22.39,
+      "pose": "you"
+    },
+    {
+      "start": 23.92,
+      "pose": "beckon"
+    },
+    {
+      "start": 25.45,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "¿Cuántos errores",
+      "VES?"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Reto · 1, 2 o 3",
+    "pose": "skeptic",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "escenario",
+    "escenario"
+  ],
+  "cine": true
+}

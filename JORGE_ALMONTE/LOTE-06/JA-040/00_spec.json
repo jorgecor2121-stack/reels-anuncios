@@ -1,0 +1,151 @@
+{
+  "id": "JA-040",
+  "titulo": "¿Todavía hay delivery? (10:52 p. m.)",
+  "franja": "ALCANCE · secuencia de alcance, pieza 2",
+  "modalidad": "primera persona (sin personaje en el video)",
+  "entorno": "neon",
+  "vestimenta": "blazer",
+  "resaltar": [
+    "delivery",
+    "diez",
+    "noche",
+    "mañana",
+    "otro",
+    "sitio",
+    "hambre",
+    "primero",
+    "pedido",
+    "automática",
+    "menú",
+    "segundos",
+    "Compártelo"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "surprised",
+        "phoneLook",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "🛵",
+        "etiqueta": "\"¿Todavía hay delivery?\" · 10:52 p. m.",
+        "badge": "RESTAURANTES"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "sad",
+        "facepalm",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "dolor",
+        "palabra": "PIDIERON EN OTRO SITIO"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "explain",
+        "smart",
+        "you"
+      ],
+      "escena": {
+        "tipo": "antesDespues",
+        "antes": "Contestar mañana",
+        "despues": "Contestar al momento",
+        "badge": "EN COMIDA"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "idea",
+        "explain",
+        "thumbsUp"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Sabor Criollo",
+        "icono": "🍲",
+        "badge": "10:52 P. M.",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Todavía hay delivery?",
+            "hora": "10:52 p. m."
+          },
+          {
+            "de": "negocio",
+            "texto": "¡Sí! Entregamos hasta las 11:30 p. m. Aquí está el menú del día (ejemplo).",
+            "hora": "10:52 p. m.",
+            "auto": true
+          },
+          {
+            "de": "negocio",
+            "texto": "¿Qué te enviamos?",
+            "hora": "10:52 p. m.",
+            "auto": true
+          }
+        ],
+        "nota": "Simulación · ejemplo",
+        "botones": [
+          "Ver menú",
+          "Pedir"
+        ]
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "pointRight",
+        "heart",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "seguir",
+        "usuario": "jorgealmonteia",
+        "titulo": "Envíaselo a quien tenga un restaurante",
+        "accion": "compartir"
+      },
+      "visual": ""
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "¿Todavía hay",
+      "DELIVERY?"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Restaurantes · 10:52 p. m.",
+    "pose": "ohNo",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "neon",
+    "neon",
+    "cafe",
+    "cafe",
+    "cafe"
+  ],
+  "cta": {
+    "accion": "compartir"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "tipo": "motion"
+}

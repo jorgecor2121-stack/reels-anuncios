@@ -1,0 +1,145 @@
+{
+  "id": "JA-046",
+  "titulo": "Así contesta mi Instagram mientras duermo",
+  "franja": "ALCANCE · secuencia de alcance, pieza 8",
+  "modalidad": "primera persona (sin personaje en el video)",
+  "entorno": "neon",
+  "vestimenta": "hoodie",
+  "resaltar": [
+    "dos",
+    "mañana",
+    "solo",
+    "servicios",
+    "segundos",
+    "explica",
+    "preguntas",
+    "lista",
+    "despierto",
+    "interesado",
+    "AUTOMATIZAR"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "dreamy",
+        "phoneLook",
+        "wink"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "🌙",
+        "etiqueta": "2:00 a. m.",
+        "badge": "MI INSTAGRAM"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "phoneLook",
+        "idea",
+        "surprised"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "@jorgealmonteia",
+        "icono": "🤖",
+        "badge": "2:03 A. M.",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "Hola, ¿cómo funciona lo de automatizar?",
+            "hora": "2:03 a. m."
+          },
+          {
+            "de": "negocio",
+            "texto": "¡Hola! Te explico en 1 minuto. ¿Qué tipo de negocio tienes?",
+            "hora": "2:03 a. m.",
+            "auto": true
+          },
+          {
+            "de": "cliente",
+            "texto": "Un salón de belleza",
+            "hora": "2:04 a. m."
+          }
+        ],
+        "nota": "Simulación · ejemplo"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "explain",
+        "countOnHand",
+        "smart"
+      ],
+      "escena": {
+        "tipo": "checklist",
+        "items": [
+          "Explica el servicio",
+          "Hace 2 preguntas",
+          "Me deja la conversación lista"
+        ]
+      },
+      "visual": ""
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "proud",
+        "thumbsUp",
+        "celebrate"
+      ],
+      "escena": {
+        "tipo": "amanecer",
+        "palabra": "SOLO LOS INTERESADOS"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "you",
+        "beckon",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "dm",
+        "palabra": "AUTOMATIZAR",
+        "titulo": "Escríbeme por mensaje"
+      },
+      "visual": ""
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "Mi Instagram contesta",
+      "MIENTRAS DUERMO"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "2:00 a. m.",
+    "pose": "dreamy",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "cafe",
+    "cafe"
+  ],
+  "cta": {
+    "accion": "dm"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "tipo": "motion"
+}

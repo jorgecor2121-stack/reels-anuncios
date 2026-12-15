@@ -1,0 +1,219 @@
+{
+  "tipo": "motion",
+  "entorno": "neon",
+  "vestimenta": "denim",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-043.wav",
+  "lineas": [
+    {
+      "text": "A las tres de la mañana, a mi tienda le llegó un mensaje.",
+      "start": 0.0,
+      "duration": 3.474
+    },
+    {
+      "text": "\"¿Todavía tienen el vestido rojo? Lo necesito para mañana.\"",
+      "start": 3.874,
+      "duration": 4.049
+    },
+    {
+      "text": "Yo estaba dormido. Pero alguien contestó en diez segundos.",
+      "start": 8.323,
+      "duration": 4.441
+    },
+    {
+      "text": "Le mandó el precio, la talla disponible y le apartó el vestido.",
+      "start": 13.164,
+      "duration": 4.284
+    },
+    {
+      "text": "A las nueve, la clienta ya había pagado. Quien contestó… fue mi respuesta automática.",
+      "start": 17.848,
+      "duration": 6.531
+    },
+    {
+      "text": "Compártelo con alguien que todavía contesta todo a mano.",
+      "start": 24.779,
+      "duration": 3.788
+    }
+  ],
+  "fin": 30.17,
+  "resaltar": [
+    "tres",
+    "mañana",
+    "mensaje",
+    "vestido",
+    "rojo",
+    "dormía",
+    "diez",
+    "segundos",
+    "apartó",
+    "nueve",
+    "pagado",
+    "automática",
+    "Compártelo"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "🌙",
+      "etiqueta": "3:00 a. m.",
+      "badge": "TIENDA"
+    },
+    {
+      "tipo": "telefono",
+      "texto": "¿Todavía tienen el vestido rojo? Lo necesito para mañana."
+    },
+    {
+      "tipo": "contador",
+      "numero": "10 s",
+      "etiqueta": "en contestar"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Mi tienda",
+      "icono": "👗",
+      "badge": "3:00 A. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Todavía tienen el vestido rojo?",
+          "hora": "3:00 a. m."
+        },
+        {
+          "de": "negocio",
+          "texto": "¡Sí! Queda en talla M. RD$2,300 (ejemplo). ¿Te lo aparto?",
+          "hora": "3:00 a. m.",
+          "auto": true
+        },
+        {
+          "de": "cliente",
+          "texto": "Sí, apártamelo",
+          "hora": "3:01 a. m."
+        }
+      ],
+      "nota": "Simulación · ejemplo",
+      "botones": [
+        "Apartar",
+        "Pagar"
+      ]
+    },
+    {
+      "tipo": "amanecer",
+      "palabra": "PAGADO A LAS 9"
+    },
+    {
+      "tipo": "seguir",
+      "usuario": "jorgealmonteia",
+      "titulo": "Envíaselo a quien contesta a mano",
+      "accion": "compartir"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "lookLeft"
+    },
+    {
+      "start": 1.22,
+      "pose": "surprised"
+    },
+    {
+      "start": 2.43,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 3.87,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 5.29,
+      "pose": "doubt"
+    },
+    {
+      "start": 6.71,
+      "pose": "surprised"
+    },
+    {
+      "start": 8.32,
+      "pose": "tired"
+    },
+    {
+      "start": 9.88,
+      "pose": "dreamy"
+    },
+    {
+      "start": 11.43,
+      "pose": "surprised"
+    },
+    {
+      "start": 13.16,
+      "pose": "idea"
+    },
+    {
+      "start": 14.66,
+      "pose": "explain"
+    },
+    {
+      "start": 16.16,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 17.85,
+      "pose": "excited"
+    },
+    {
+      "start": 20.13,
+      "pose": "celebrate"
+    },
+    {
+      "start": 22.42,
+      "pose": "proud"
+    },
+    {
+      "start": 24.78,
+      "pose": "pointRight"
+    },
+    {
+      "start": 26.1,
+      "pose": "heart"
+    },
+    {
+      "start": 27.43,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "El mensaje de",
+      "LAS 3 A. M."
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "¿Quién contestó?",
+    "pose": "surprised",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "boutique",
+    "boutique",
+    "boutique"
+  ],
+  "cine": true,
+  "letrero": "TIENDA"
+}

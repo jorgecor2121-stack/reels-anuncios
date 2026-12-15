@@ -1,0 +1,35 @@
+{
+  "total": 28.967,
+  "lines": [
+    {
+      "text": "A las tres de la mañana, a mi tienda le llegó un mensaje.",
+      "start": 0.0,
+      "duration": 3.474
+    },
+    {
+      "text": "\"¿Todavía tienen el vestido rojo? Lo necesito para mañana.\"",
+      "start": 3.874,
+      "duration": 4.049
+    },
+    {
+      "text": "Yo estaba dormido. Pero alguien contestó en diez segundos.",
+      "start": 8.323,
+      "duration": 4.441
+    },
+    {
+      "text": "Le mandó el precio, la talla disponible y le apartó el vestido.",
+      "start": 13.164,
+      "duration": 4.284
+    },
+    {
+      "text": "A las nueve, la clienta ya había pagado. Quien contestó… fue mi respuesta automática.",
+      "start": 17.848,
+      "duration": 6.531
+    },
+    {
+      "text": "Compártelo con alguien que todavía contesta todo a mano.",
+      "start": 24.779,
+      "duration": 3.788
+    }
+  ]
+}

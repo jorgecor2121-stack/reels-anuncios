@@ -1,0 +1,170 @@
+{
+  "tipo": "motion",
+  "entorno": "neon",
+  "vestimenta": "polo",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-045.wav",
+  "lineas": [
+    {
+      "text": "Yo contestaba los mensajes seis horas después. No tenía un Instagram: tenía un catálogo.",
+      "start": 0.0,
+      "duration": 6.034
+    },
+    {
+      "text": "Aprendí que la gente no escribe para mirar. Escribe porque quiere comprar ahora.",
+      "start": 6.434,
+      "duration": 5.956
+    },
+    {
+      "text": "Y si no le contestas, le escribe al siguiente de la lista.",
+      "start": 12.79,
+      "duration": 3.971
+    },
+    {
+      "text": "Contestar rápido no fue contratar más gente: fue tener las respuestas listas.",
+      "start": 17.161,
+      "duration": 5.799
+    },
+    {
+      "text": "¿Estás de acuerdo? Comenta A si sí, o B si no.",
+      "start": 23.36,
+      "duration": 4.284
+    }
+  ],
+  "fin": 29.24,
+  "resaltar": [
+    "seis",
+    "horas",
+    "catálogo",
+    "comprar",
+    "ahora",
+    "siguiente",
+    "rápido",
+    "empleados",
+    "listas",
+    "A",
+    "B"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "⏳",
+      "etiqueta": "Contestaba 6 horas después",
+      "badge": "OPINIÓN"
+    },
+    {
+      "tipo": "telefono",
+      "texto": "¿Lo tienes disponible? Lo quiero hoy."
+    },
+    {
+      "tipo": "dolor",
+      "palabra": "LE ESCRIBE AL SIGUIENTE"
+    },
+    {
+      "tipo": "antesDespues",
+      "antes": "Más empleados",
+      "despues": "Respuestas listas"
+    },
+    {
+      "tipo": "comentar",
+      "pregunta": "¿Estás de acuerdo?",
+      "opciones": [
+        "A · Sí",
+        "B · No"
+      ]
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "crossed"
+    },
+    {
+      "start": 2.11,
+      "pose": "skeptic"
+    },
+    {
+      "start": 4.22,
+      "pose": "you"
+    },
+    {
+      "start": 6.43,
+      "pose": "explain"
+    },
+    {
+      "start": 8.52,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 10.6,
+      "pose": "smart"
+    },
+    {
+      "start": 12.79,
+      "pose": "wagNo"
+    },
+    {
+      "start": 14.18,
+      "pose": "pointRight"
+    },
+    {
+      "start": 15.57,
+      "pose": "ohNo"
+    },
+    {
+      "start": 17.16,
+      "pose": "stop"
+    },
+    {
+      "start": 19.19,
+      "pose": "explain"
+    },
+    {
+      "start": 21.22,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 23.36,
+      "pose": "youTilt"
+    },
+    {
+      "start": 24.86,
+      "pose": "beckon"
+    },
+    {
+      "start": 26.36,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "Si contestas en 6 horas…",
+      "ES UN CATÁLOGO"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Opinión · ¿A o B?",
+    "pose": "crossed",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "escenario",
+    "escenario"
+  ],
+  "cine": true
+}

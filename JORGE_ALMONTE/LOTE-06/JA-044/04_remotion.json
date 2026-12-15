@@ -1,0 +1,198 @@
+{
+  "tipo": "motion",
+  "entorno": "escenario",
+  "vestimenta": "blazer",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-044.wav",
+  "lineas": [
+    {
+      "text": "La misma clienta nos escribió a dos negocios iguales: al mío y al de enfrente, a la misma hora.",
+      "start": 0.0,
+      "duration": 4.989
+    },
+    {
+      "text": "Yo contesté a mano… cuatro horas después.",
+      "start": 5.389,
+      "duration": 3.631
+    },
+    {
+      "text": "El de enfrente contestó en diez segundos, con el precio y un botón para reservar.",
+      "start": 9.42,
+      "duration": 5.564
+    },
+    {
+      "text": "Adivina a quién le compró… y a quién dejó en visto.",
+      "start": 15.384,
+      "duration": 3.866
+    },
+    {
+      "text": "Compártelo con alguien que contesta todo a mano.",
+      "start": 19.651,
+      "duration": 3.161
+    }
+  ],
+  "fin": 24.41,
+  "resaltar": [
+    "misma",
+    "clienta",
+    "dos",
+    "negocios",
+    "mano",
+    "cuatro",
+    "horas",
+    "diez",
+    "segundos",
+    "reservar",
+    "compró",
+    "visto",
+    "Compártelo"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "👯",
+      "etiqueta": "Misma clienta · mi negocio vs. el de enfrente",
+      "badge": "MANUAL VS. AUTOMÁTICO"
+    },
+    {
+      "tipo": "dolor",
+      "palabra": "4 HORAS DESPUÉS"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "El de enfrente",
+      "icono": "⚡",
+      "badge": "10 SEGUNDOS",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Tienen cita para hoy?",
+          "hora": "4:10 p. m."
+        },
+        {
+          "de": "negocio",
+          "texto": "¡Sí! Hoy a las 6:00 p. m. Cuesta RD$900 (ejemplo). ¿Te la reservo?",
+          "hora": "4:10 p. m.",
+          "auto": true
+        }
+      ],
+      "nota": "Simulación · ejemplo",
+      "botones": [
+        "Reservar"
+      ]
+    },
+    {
+      "tipo": "carrera",
+      "a": {
+        "etiqueta": "Yo, a mano",
+        "valor": 240
+      },
+      "b": {
+        "etiqueta": "El de enfrente",
+        "valor": 1
+      },
+      "sufijo": " min",
+      "titulo": "Minutos en contestar",
+      "nota": "Ejemplo"
+    },
+    {
+      "tipo": "seguir",
+      "usuario": "jorgealmonteia",
+      "titulo": "Envíaselo a quien contesta a mano",
+      "accion": "compartir"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "explain"
+    },
+    {
+      "start": 1.75,
+      "pose": "presentLeft"
+    },
+    {
+      "start": 3.49,
+      "pose": "presentRight"
+    },
+    {
+      "start": 5.39,
+      "pose": "tired"
+    },
+    {
+      "start": 6.66,
+      "pose": "sad"
+    },
+    {
+      "start": 7.93,
+      "pose": "facepalm"
+    },
+    {
+      "start": 9.42,
+      "pose": "excited"
+    },
+    {
+      "start": 11.37,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 13.31,
+      "pose": "fistPump"
+    },
+    {
+      "start": 15.38,
+      "pose": "youTilt"
+    },
+    {
+      "start": 16.74,
+      "pose": "wink"
+    },
+    {
+      "start": 18.09,
+      "pose": "thinkUp"
+    },
+    {
+      "start": 19.65,
+      "pose": "pointRight"
+    },
+    {
+      "start": 20.76,
+      "pose": "heart"
+    },
+    {
+      "start": 21.86,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "Misma clienta.",
+      "¿A QUIÉN LE COMPRÓ?"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Manual vs. automático",
+    "pose": "youTilt",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "escenario",
+    "neon",
+    "escenario",
+    "escenario",
+    "escenario"
+  ],
+  "cine": true
+}

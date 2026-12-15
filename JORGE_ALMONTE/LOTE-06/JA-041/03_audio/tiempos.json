@@ -1,0 +1,30 @@
+{
+  "total": 27.156,
+  "lines": [
+    {
+      "text": "Este chat me costó una venta. Míralo bien.",
+      "start": 0.0,
+      "duration": 4.284
+    },
+    {
+      "text": "¿Cuántos errores ves? ¿Uno, dos o tres?",
+      "start": 4.684,
+      "duration": 3.788
+    },
+    {
+      "text": "Contesté cuatro horas después, no di el precio y no dije cómo comprar.",
+      "start": 8.872,
+      "duration": 5.642
+    },
+    {
+      "text": "Ahora sé que una buena respuesta lleva tres cosas: rapidez, precio y el siguiente paso.",
+      "start": 14.914,
+      "duration": 7.079
+    },
+    {
+      "text": "Comenta cuántos viste tú: uno, dos o tres.",
+      "start": 22.393,
+      "duration": 4.362
+    }
+  ]
+}

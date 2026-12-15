@@ -1,0 +1,30 @@
+{
+  "total": 28.279,
+  "lines": [
+    {
+      "text": "\"¿Todavía hay delivery?\" Me lo escribieron a las diez y cincuenta y dos de la noche.",
+      "start": 0.0,
+      "duration": 4.754
+    },
+    {
+      "text": "Lo vi a la mañana siguiente… y esa noche pidieron en otro sitio.",
+      "start": 5.154,
+      "duration": 4.754
+    },
+    {
+      "text": "Ahí aprendí que el hambre no espera: el que contesta primero se lleva el pedido.",
+      "start": 10.309,
+      "duration": 5.799
+    },
+    {
+      "text": "Ahora tengo una respuesta automática con el menú, el horario y cómo pedir: contesta en segundos, aunque yo esté en la cocina.",
+      "start": 16.508,
+      "duration": 8.281
+    },
+    {
+      "text": "Compártelo con alguien que tenga un restaurante.",
+      "start": 25.189,
+      "duration": 2.691
+    }
+  ]
+}

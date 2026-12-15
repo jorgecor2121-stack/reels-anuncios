@@ -1,0 +1,152 @@
+{
+  "id": "JA-044",
+  "titulo": "Manual vs. automático: la misma clienta",
+  "franja": "ALCANCE · secuencia de alcance, pieza 6",
+  "modalidad": "primera persona (sin personaje en el video)",
+  "entorno": "escenario",
+  "vestimenta": "blazer",
+  "resaltar": [
+    "misma",
+    "clienta",
+    "dos",
+    "negocios",
+    "mano",
+    "cuatro",
+    "horas",
+    "diez",
+    "segundos",
+    "reservar",
+    "compró",
+    "visto",
+    "Compártelo"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "explain",
+        "presentLeft",
+        "presentRight"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "👯",
+        "etiqueta": "Misma clienta · mi negocio vs. el de enfrente",
+        "badge": "MANUAL VS. AUTOMÁTICO"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "tired",
+        "sad",
+        "facepalm"
+      ],
+      "escena": {
+        "tipo": "dolor",
+        "palabra": "4 HORAS DESPUÉS"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "excited",
+        "thumbsUp",
+        "fistPump"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "El de enfrente",
+        "icono": "⚡",
+        "badge": "10 SEGUNDOS",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Tienen cita para hoy?",
+            "hora": "4:10 p. m."
+          },
+          {
+            "de": "negocio",
+            "texto": "¡Sí! Hoy a las 6:00 p. m. Cuesta RD$900 (ejemplo). ¿Te la reservo?",
+            "hora": "4:10 p. m.",
+            "auto": true
+          }
+        ],
+        "nota": "Simulación · ejemplo",
+        "botones": [
+          "Reservar"
+        ]
+      },
+      "visual": ""
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "youTilt",
+        "wink",
+        "thinkUp"
+      ],
+      "escena": {
+        "tipo": "carrera",
+        "a": {
+          "etiqueta": "Yo, a mano",
+          "valor": 240
+        },
+        "b": {
+          "etiqueta": "El de enfrente",
+          "valor": 1
+        },
+        "sufijo": " min",
+        "titulo": "Minutos en contestar",
+        "nota": "Ejemplo"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "pointRight",
+        "heart",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "seguir",
+        "usuario": "jorgealmonteia",
+        "titulo": "Envíaselo a quien contesta a mano",
+        "accion": "compartir"
+      },
+      "visual": ""
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "Misma clienta.",
+      "¿A QUIÉN LE COMPRÓ?"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Manual vs. automático",
+    "pose": "youTilt",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "escenario",
+    "neon",
+    "escenario",
+    "escenario",
+    "escenario"
+  ],
+  "cta": {
+    "accion": "compartir"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "tipo": "motion"
+}

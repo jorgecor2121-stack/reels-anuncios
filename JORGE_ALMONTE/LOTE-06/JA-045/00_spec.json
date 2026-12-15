@@ -1,0 +1,124 @@
+{
+  "id": "JA-045",
+  "titulo": "Contestaba en 6 horas: tenía un catálogo",
+  "franja": "ALCANCE · secuencia de alcance, pieza 7",
+  "modalidad": "primera persona (sin personaje en el video)",
+  "entorno": "neon",
+  "vestimenta": "polo",
+  "resaltar": [
+    "seis",
+    "horas",
+    "catálogo",
+    "comprar",
+    "ahora",
+    "siguiente",
+    "rápido",
+    "empleados",
+    "listas",
+    "A",
+    "B"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "crossed",
+        "skeptic",
+        "you"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "⏳",
+        "etiqueta": "Contestaba 6 horas después",
+        "badge": "OPINIÓN"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "explain",
+        "phoneLook",
+        "smart"
+      ],
+      "escena": {
+        "tipo": "telefono",
+        "texto": "¿Lo tienes disponible? Lo quiero hoy."
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "wagNo",
+        "pointRight",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "dolor",
+        "palabra": "LE ESCRIBE AL SIGUIENTE"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "stop",
+        "explain",
+        "thumbsUp"
+      ],
+      "escena": {
+        "tipo": "antesDespues",
+        "antes": "Más empleados",
+        "despues": "Respuestas listas"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "youTilt",
+        "beckon",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "comentar",
+        "pregunta": "¿Estás de acuerdo?",
+        "opciones": [
+          "A · Sí",
+          "B · No"
+        ]
+      },
+      "visual": ""
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "Si contestas en 6 horas…",
+      "ES UN CATÁLOGO"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Opinión · ¿A o B?",
+    "pose": "crossed",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "escenario",
+    "escenario"
+  ],
+  "cta": {
+    "accion": "comentar"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "tipo": "motion"
+}

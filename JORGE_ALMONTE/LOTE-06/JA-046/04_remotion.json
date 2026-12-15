@@ -1,0 +1,191 @@
+{
+  "tipo": "motion",
+  "entorno": "neon",
+  "vestimenta": "hoodie",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-046.wav",
+  "lineas": [
+    {
+      "text": "Son las dos de la mañana y mi Instagram está contestando solo.",
+      "start": 0.0,
+      "duration": 4.127
+    },
+    {
+      "text": "Alguien pregunta por mis servicios… y recibe respuesta en segundos.",
+      "start": 4.527,
+      "duration": 4.676
+    },
+    {
+      "text": "Le explica lo que hago, le hace dos preguntas y me deja la conversación lista.",
+      "start": 9.603,
+      "duration": 5.329
+    },
+    {
+      "text": "Cuando me despierto, solo hablo con quien de verdad está interesado.",
+      "start": 15.332,
+      "duration": 4.206
+    },
+    {
+      "text": "Si quieres esto para tu negocio, escríbeme AUTOMATIZAR por mensaje.",
+      "start": 19.938,
+      "duration": 4.754
+    }
+  ],
+  "fin": 26.29,
+  "resaltar": [
+    "dos",
+    "mañana",
+    "solo",
+    "servicios",
+    "segundos",
+    "explica",
+    "preguntas",
+    "lista",
+    "despierto",
+    "interesado",
+    "AUTOMATIZAR"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "🌙",
+      "etiqueta": "2:00 a. m.",
+      "badge": "MI INSTAGRAM"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "@jorgealmonteia",
+      "icono": "🤖",
+      "badge": "2:03 A. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "Hola, ¿cómo funciona lo de automatizar?",
+          "hora": "2:03 a. m."
+        },
+        {
+          "de": "negocio",
+          "texto": "¡Hola! Te explico en 1 minuto. ¿Qué tipo de negocio tienes?",
+          "hora": "2:03 a. m.",
+          "auto": true
+        },
+        {
+          "de": "cliente",
+          "texto": "Un salón de belleza",
+          "hora": "2:04 a. m."
+        }
+      ],
+      "nota": "Simulación · ejemplo"
+    },
+    {
+      "tipo": "checklist",
+      "items": [
+        "Explica el servicio",
+        "Hace 2 preguntas",
+        "Me deja la conversación lista"
+      ]
+    },
+    {
+      "tipo": "amanecer",
+      "palabra": "SOLO LOS INTERESADOS"
+    },
+    {
+      "tipo": "dm",
+      "palabra": "AUTOMATIZAR",
+      "titulo": "Escríbeme por mensaje"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "dreamy"
+    },
+    {
+      "start": 1.44,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 2.89,
+      "pose": "wink"
+    },
+    {
+      "start": 4.53,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 6.16,
+      "pose": "idea"
+    },
+    {
+      "start": 7.8,
+      "pose": "surprised"
+    },
+    {
+      "start": 9.6,
+      "pose": "explain"
+    },
+    {
+      "start": 11.47,
+      "pose": "countOnHand"
+    },
+    {
+      "start": 13.33,
+      "pose": "smart"
+    },
+    {
+      "start": 15.33,
+      "pose": "proud"
+    },
+    {
+      "start": 16.8,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 18.28,
+      "pose": "celebrate"
+    },
+    {
+      "start": 19.94,
+      "pose": "you"
+    },
+    {
+      "start": 21.6,
+      "pose": "beckon"
+    },
+    {
+      "start": 23.27,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [],
+  "portada": {
+    "lineas": [
+      "Mi Instagram contesta",
+      "MIENTRAS DUERMO"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "2:00 a. m.",
+    "pose": "dreamy",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "neon",
+    "neon",
+    "neon",
+    "cafe",
+    "cafe"
+  ],
+  "cine": true
+}

@@ -1,0 +1,166 @@
+{
+  "id": "JA-042",
+  "titulo": "Copia estas 3 respuestas",
+  "franja": "ALCANCE · secuencia de alcance, pieza 4",
+  "modalidad": "primera persona (sin personaje en el video)",
+  "entorno": "cafe",
+  "vestimenta": "hoodie",
+  "resaltar": [
+    "tres",
+    "preguntas",
+    "Cópialas",
+    "precio",
+    "separo",
+    "horario",
+    "turno",
+    "ubicación",
+    "hoy",
+    "mañana",
+    "Guarda"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "explain",
+        "idea",
+        "you"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "📋",
+        "etiqueta": "3 respuestas para copiar",
+        "badge": "PLANTILLAS"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "presentRight",
+        "ok",
+        "thumbsUp"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Mi negocio",
+        "icono": "💬",
+        "badge": "PRECIO",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Precio?",
+            "hora": ""
+          },
+          {
+            "de": "negocio",
+            "texto": "Cuesta RD$1,200 (ejemplo) e incluye el envío. ¿Te lo separo?",
+            "hora": ""
+          }
+        ],
+        "nota": "Plantilla · ejemplo"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "presentLeft",
+        "smart",
+        "you"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Mi negocio",
+        "icono": "💬",
+        "badge": "HORARIO",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Hasta qué hora abren?",
+            "hora": ""
+          },
+          {
+            "de": "negocio",
+            "texto": "Hoy abrimos hasta las 8:00 p. m. ¿Te reservo un turno?",
+            "hora": ""
+          }
+        ],
+        "nota": "Plantilla · ejemplo"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "pointRight",
+        "ok",
+        "thumbsWink"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Mi negocio",
+        "icono": "💬",
+        "badge": "UBICACIÓN",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Dónde están?",
+            "hora": ""
+          },
+          {
+            "de": "negocio",
+            "texto": "Aquí tienes la ubicación. ¿Vienes hoy o mañana?",
+            "hora": ""
+          }
+        ],
+        "nota": "Plantilla · ejemplo"
+      },
+      "visual": ""
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "heart",
+        "proud",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "seguir",
+        "usuario": "jorgealmonteia",
+        "titulo": "Guárdalo para tenerlas a mano",
+        "accion": "guardar"
+      },
+      "visual": ""
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "Copia estas",
+      "3 RESPUESTAS"
+    ],
+    "resaltar": 1,
+    "icono": "📱",
+    "satelites": [],
+    "badge": "Plantillas · guárdalo",
+    "pose": "explain",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe",
+    "cafe"
+  ],
+  "cta": {
+    "accion": "guardar"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "tipo": "motion"
+}
