@@ -1,0 +1,162 @@
+{
+  "id": "JA-039",
+  "titulo": "¿Cuánto cuesta el corte? (11:40 p. m.)",
+  "franja": "ALCANCE · secuencia de alcance pieza 1 (clon de «¿Tienes talla M?»)",
+  "modalidad": "protagonista",
+  "entorno": "boutique",
+  "vestimenta": "denim",
+  "resaltar": [
+    "corte",
+    "once",
+    "noche",
+    "mañana",
+    "otro",
+    "salón",
+    "primero",
+    "clienta",
+    "automática",
+    "precios",
+    "horarios",
+    "dormida",
+    "Compártelo"
+  ],
+  "tomas": [
+    {
+      "plano": "primer",
+      "poses": [
+        "surprised",
+        "phoneLook",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "sorpresa",
+        "emoji": "✂️",
+        "etiqueta": "\"¿Cuánto cuesta el corte?\" · 11:40 p. m.",
+        "badge": "SALONES"
+      },
+      "visual": "Noche."
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "sad",
+        "facepalm",
+        "ohNo"
+      ],
+      "escena": {
+        "tipo": "dolor",
+        "palabra": "CITA EN OTRO SALÓN"
+      },
+      "visual": "Clienta perdida."
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "explain",
+        "smart",
+        "you"
+      ],
+      "escena": {
+        "tipo": "antesDespues",
+        "antes": "Contestar en la mañana",
+        "despues": "Contestar al momento",
+        "badge": "EN SALONES"
+      },
+      "visual": "La regla."
+    },
+    {
+      "plano": "general",
+      "poses": [
+        "idea",
+        "explain",
+        "thumbsUp"
+      ],
+      "escena": {
+        "tipo": "chat",
+        "negocio": "Salón Belleza Pura",
+        "icono": "✂️",
+        "badge": "11:40 P. M.",
+        "mensajes": [
+          {
+            "de": "cliente",
+            "texto": "¿Cuánto cuesta el corte?",
+            "hora": "11:40 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "¡Hola! Corte y secado RD$800 (ejemplo). Mañana hay turno 10:00 a. m. y 2:30 p. m.",
+            "hora": "11:40 p. m."
+          },
+          {
+            "de": "negocio",
+            "auto": true,
+            "texto": "¿Te reservo uno?",
+            "hora": "11:40 p. m."
+          }
+        ],
+        "botones": [
+          "Reservar",
+          "Ver precios"
+        ],
+        "nota": "Simulación · ejemplo"
+      },
+      "visual": "Respuesta automática. [v2: chat]"
+    },
+    {
+      "plano": "medio",
+      "poses": [
+        "pointFront",
+        "heart",
+        "waveBoth"
+      ],
+      "escena": {
+        "tipo": "seguir",
+        "usuario": "jorgealmonteia",
+        "titulo": "Envíaselo a quien tenga un salón",
+        "accion": "compartir"
+      },
+      "visual": "Enviar."
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "¿Cuánto cuesta",
+      "el corte?",
+      "(11:40 p. m.)"
+    ],
+    "resaltar": 1,
+    "icono": "✂️",
+    "satelites": [
+      "🌙",
+      "📱",
+      "💇‍♀️"
+    ],
+    "badge": "SALONES",
+    "pose": "ohNo",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "chips": [],
+  "reacciones": [
+    {
+      "frase": 0,
+      "en": 0.6,
+      "emoji": "✂️"
+    }
+  ],
+  "luz": "según el set",
+  "cine": true,
+  "entornos": [
+    "neon",
+    "neon",
+    "boutique",
+    "boutique",
+    "boutique"
+  ],
+  "cta": {
+    "accion": "compartir"
+  },
+  "voz": "ElevenLabs David, eleven_v4, stability 0.5, similarity 0.5, VELOCIDAD 1.1, PAUSA 0.4",
+  "letrero": "SALÓN"
+}

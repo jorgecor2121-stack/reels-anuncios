@@ -1,0 +1,30 @@
+{
+  "total": 25.066,
+  "lines": [
+    {
+      "text": "\"¿Cuánto cuesta el corte?\" Te lo escribieron a las once y cuarenta de la noche.",
+      "start": 0.0,
+      "duration": 4.598
+    },
+    {
+      "text": "Contestaste en la mañana… y ya había sacado cita en otro salón.",
+      "start": 4.998,
+      "duration": 4.676
+    },
+    {
+      "text": "En salones, el que contesta primero muchas veces se queda con la clienta.",
+      "start": 10.073,
+      "duration": 4.911
+    },
+    {
+      "text": "Una respuesta automática con precios, horarios y cómo reservar trabaja aunque estés dormida.",
+      "start": 15.384,
+      "duration": 6.531
+    },
+    {
+      "text": "Compártelo con alguien que tenga un salón.",
+      "start": 22.315,
+      "duration": 2.351
+    }
+  ]
+}

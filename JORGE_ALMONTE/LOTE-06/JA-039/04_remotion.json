@@ -1,0 +1,208 @@
+{
+  "tipo": "avatar",
+  "entorno": "boutique",
+  "vestimenta": "denim",
+  "escalaEscena": 0.78,
+  "marca": "@jorgealmonteia",
+  "audio": "ja/JA-039.wav",
+  "lineas": [
+    {
+      "text": "\"¿Cuánto cuesta el corte?\" Te lo escribieron a las once y cuarenta de la noche.",
+      "start": 0.0,
+      "duration": 4.598
+    },
+    {
+      "text": "Contestaste en la mañana… y ya había sacado cita en otro salón.",
+      "start": 4.998,
+      "duration": 4.676
+    },
+    {
+      "text": "En salones, el que contesta primero muchas veces se queda con la clienta.",
+      "start": 10.073,
+      "duration": 4.911
+    },
+    {
+      "text": "Una respuesta automática con precios, horarios y cómo reservar trabaja aunque estés dormida.",
+      "start": 15.384,
+      "duration": 6.531
+    },
+    {
+      "text": "Compártelo con alguien que tenga un salón.",
+      "start": 22.315,
+      "duration": 2.351
+    }
+  ],
+  "fin": 26.27,
+  "resaltar": [
+    "corte",
+    "once",
+    "noche",
+    "mañana",
+    "otro",
+    "salón",
+    "primero",
+    "clienta",
+    "automática",
+    "precios",
+    "horarios",
+    "dormida",
+    "Compártelo"
+  ],
+  "escenas": [
+    {
+      "tipo": "sorpresa",
+      "emoji": "✂️",
+      "etiqueta": "\"¿Cuánto cuesta el corte?\" · 11:40 p. m.",
+      "badge": "SALONES"
+    },
+    {
+      "tipo": "dolor",
+      "palabra": "CITA EN OTRO SALÓN"
+    },
+    {
+      "tipo": "antesDespues",
+      "antes": "Contestar en la mañana",
+      "despues": "Contestar al momento",
+      "badge": "EN SALONES"
+    },
+    {
+      "tipo": "chat",
+      "negocio": "Salón Belleza Pura",
+      "icono": "✂️",
+      "badge": "11:40 P. M.",
+      "mensajes": [
+        {
+          "de": "cliente",
+          "texto": "¿Cuánto cuesta el corte?",
+          "hora": "11:40 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¡Hola! Corte y secado RD$800 (ejemplo). Mañana hay turno 10:00 a. m. y 2:30 p. m.",
+          "hora": "11:40 p. m."
+        },
+        {
+          "de": "negocio",
+          "auto": true,
+          "texto": "¿Te reservo uno?",
+          "hora": "11:40 p. m."
+        }
+      ],
+      "botones": [
+        "Reservar",
+        "Ver precios"
+      ],
+      "nota": "Simulación · ejemplo"
+    },
+    {
+      "tipo": "seguir",
+      "usuario": "jorgealmonteia",
+      "titulo": "Envíaselo a quien tenga un salón",
+      "accion": "compartir"
+    }
+  ],
+  "planos": [
+    "primer",
+    "medio",
+    "medio",
+    "general",
+    "medio"
+  ],
+  "gestos": [
+    {
+      "start": 0.0,
+      "pose": "surprised"
+    },
+    {
+      "start": 1.61,
+      "pose": "phoneLook"
+    },
+    {
+      "start": 3.22,
+      "pose": "ohNo"
+    },
+    {
+      "start": 5.0,
+      "pose": "sad"
+    },
+    {
+      "start": 6.63,
+      "pose": "facepalm"
+    },
+    {
+      "start": 8.27,
+      "pose": "ohNo"
+    },
+    {
+      "start": 10.07,
+      "pose": "explain"
+    },
+    {
+      "start": 11.79,
+      "pose": "smart"
+    },
+    {
+      "start": 13.51,
+      "pose": "you"
+    },
+    {
+      "start": 15.38,
+      "pose": "idea"
+    },
+    {
+      "start": 17.67,
+      "pose": "explain"
+    },
+    {
+      "start": 19.96,
+      "pose": "thumbsUp"
+    },
+    {
+      "start": 22.32,
+      "pose": "pointFront"
+    },
+    {
+      "start": 23.14,
+      "pose": "heart"
+    },
+    {
+      "start": 23.96,
+      "pose": "waveBoth"
+    }
+  ],
+  "chips": [],
+  "reacciones": [
+    {
+      "start": 2.76,
+      "emoji": "✂️"
+    }
+  ],
+  "portada": {
+    "lineas": [
+      "¿Cuánto cuesta",
+      "el corte?",
+      "(11:40 p. m.)"
+    ],
+    "resaltar": 1,
+    "icono": "✂️",
+    "satelites": [
+      "🌙",
+      "📱",
+      "💇‍♀️"
+    ],
+    "badge": "SALONES",
+    "pose": "ohNo",
+    "color": "#FF3B5C",
+    "fondo": "morado"
+  },
+  "entornos": [
+    "neon",
+    "neon",
+    "boutique",
+    "boutique",
+    "boutique"
+  ],
+  "cine": true,
+  "letrero": "SALÓN"
+}

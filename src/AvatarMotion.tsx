@@ -22,6 +22,7 @@ const S = (s: number) => Math.round(s * FPS);
 const BAJAR = 330; // cuánto se baja el estudio para dejar arriba el espacio de las escenas
 
 export type AvatarMotionProps = MotionProps & {
+  letrero?: string; // texto del letrero del set boutique (por defecto BOUTIQUE)
   audio: string; // narración en public/ (solo para mover la boca; el audio se mezcla aparte)
   gestos: Segment[]; // poses del avatar por segundo
   entorno?: "clasico" | "neon" | "atardecer" | "cafe" | "boutique" | "escenario" | "letras";
@@ -151,7 +152,7 @@ const Personaje: React.FC<{ p: AvatarMotionProps }> = ({ p }) => {
           : ent === "escenario" ? <StudioEscenario pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} />
           : ent === "letras" ? <StudioLetras pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)}
               texto={p.lineas[Math.max(0, li)]?.text} idx={Math.max(0, li)} enFrase={li >= 0 ? frame - Math.round(p.lineas[li].start * fps) : 99} />
-          : ent === "boutique" ? <StudioBoutique pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} />
+          : ent === "boutique" ? <StudioBoutique pose={pose} frame={frame} energia={Math.min(1, (volume ?? 0) * 3)} letrero={p.letrero} />
           : <Studio pose={pose} glow={glow} />}
       </OutfitProvider>
     </div>

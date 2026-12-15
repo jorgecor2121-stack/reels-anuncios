@@ -12,7 +12,7 @@ const CHAR_Y = 590;
 
 const PRENDAS = ["#E85D75", "#F2C14E", "#5BC0BE", "#F7F3E9", "#8E7DBE", "#2E2E3A", "#F49D6E"];
 
-export const StudioBoutique: React.FC<{ pose: Pose; frame: number; energia?: number }> = ({ pose, frame, energia = 0 }) => {
+export const StudioBoutique: React.FC<{ pose: Pose; frame: number; energia?: number; letrero?: string }> = ({ pose, frame, energia = 0, letrero = "BOUTIQUE" }) => {
   const percha = (x: number, i: number, base: number) => {
     const sw = Math.sin(frame / 30 + i * 0.9) * 3;
     const c = PRENDAS[i % PRENDAS.length];
@@ -47,7 +47,7 @@ export const StudioBoutique: React.FC<{ pose: Pose; frame: number; energia?: num
       {/* paneles de pared */}
       {[0, 1, 2].map((i) => <rect key={i} x={40 + i * 340} y={640} width={300} height={760} rx={18} fill="none" stroke="#C98F86" strokeWidth={6} opacity={0.6} />)}
       {/* letrero */}
-      <text x={540} y={700} textAnchor="middle" fontSize={64} fontWeight={900} fill="#7A3E48" fontFamily="Georgia, serif" letterSpacing={10}>BOUTIQUE</text>
+      <text x={540} y={700} textAnchor="middle" fontSize={64} fontWeight={900} fill="#7A3E48" fontFamily="Georgia, serif" letterSpacing={10}>{letrero}</text>
       {/* espejo redondo con luces (izquierda) */}
       <g transform="translate(180 960)">
         <circle r={150} fill="#F7EFE8" stroke="#C9A05A" strokeWidth={14} />
