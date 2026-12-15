@@ -1,0 +1,24 @@
+{
+  "id": "JA-039",
+  "mediciones": {},
+  "reel": {
+    "titulo": "¿Cuánto cuesta el corte? (11:40 p. m.)",
+    "tipo": "Reel 1 · ALCANCE · secuencia de alcance, pieza 1 (molde de «¿Tienes talla M?», nicho salones)",
+    "gancho": "\"¿Cuánto cuesta el corte?\" Te lo escribieron a las once y cuarenta de la noche.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "COMPARTIR",
+    "vestimenta": "denim",
+    "entornos": [
+      "neon",
+      "neon",
+      "boutique",
+      "boutique",
+      "boutique"
+    ],
+    "duracion_s": 26.27,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-039"
+  },
+  "publicacion": null,
+  "estado": "pendiente de publicar"
+}
