@@ -5,7 +5,7 @@ Gancho: Yo contestaba los mensajes seis horas después. No tenía un Instagram: 
 Destacada: ninguna
 
 ## Caption
-Si contestas los mensajes 6 horas después, no tienes un Instagram: tienes un catálogo ⏳
+Yo contestaba los mensajes 6 horas después. No tenía un Instagram: tenía un catálogo ⏳
 
 La gente no escribe para mirar; escribe porque quiere comprar ahora. Y si no le contestas, le escribe al siguiente.
 

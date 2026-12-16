@@ -5,9 +5,9 @@ Gancho: La misma clienta nos escribió a dos negocios iguales: al mío y al de e
 Destacada: ninguna
 
 ## Caption
-La misma clienta le escribió a dos negocios iguales, a la misma hora 👯
+La misma clienta nos escribió a dos negocios iguales: al mío y al de enfrente, a la misma hora 👯
 
-El primero contestó a mano, 4 horas después. El segundo, en 10 segundos, con el precio y un botón para reservar. Adivina a quién le compró.
+Yo contesté a mano, 4 horas después. El de enfrente, en 10 segundos, con el precio y un botón para reservar. Adivina a quién le compró.
 
 📤 Compártelo con alguien que contesta todo a mano.
 

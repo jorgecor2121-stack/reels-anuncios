@@ -5,9 +5,9 @@ Gancho: A las tres de la mañana, a mi tienda le llegó un mensaje.
 Destacada: ninguna
 
 ## Caption
-A las 3 de la mañana le llegó un mensaje a una tienda… y alguien contestó en 10 segundos 🌙
+A las 3 de la mañana a mi tienda le llegó un mensaje… y alguien contestó en 10 segundos 🌙
 
-La dueña dormía. A las 9, la clienta ya había pagado. Quien contestó fue una respuesta automática con precio, talla y apartado.
+Yo estaba dormido. A las 9, la clienta ya había pagado. Quien contestó fue mi respuesta automática con precio, talla y apartado.
 
 📤 Compártelo con alguien que todavía contesta todo a mano.
 

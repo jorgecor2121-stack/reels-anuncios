@@ -1,85 +1,101 @@
 {
-  "nota": "Calendario de publicación por franja (hora RD). Las tareas programadas publican el JA de la fecha y franja, solo si su 08_qc.md dice 'Control de calidad: APROBADO'.",
-  "franjas": {
-    "alcance": "08:16",
-    "autoridad": "12:46",
-    "conversion": "19:46"
+ "nota": "Calendario de publicación por franja (hora RD). Las tareas programadas publican el JA de la fecha y franja, solo si su 08_qc.md dice 'Control de calidad: APROBADO'.",
+ "franjas": {
+  "alcance": "08:16",
+  "autoridad": "12:46",
+  "conversion": "19:46"
+ },
+ "dias": {
+  "2026-11-27": {
+   "extra_hoy": [
+    [
+     "18:46",
+     "JA-003"
+    ],
+    [
+     "19:46",
+     "JA-011"
+    ],
+    [
+     "21:16",
+     "JA-012"
+    ]
+   ]
   },
-  "dias": {
-    "2026-11-27": {
-      "extra_hoy": [
-        [
-          "18:46",
-          "JA-003"
-        ],
-        [
-          "19:46",
-          "JA-011"
-        ],
-        [
-          "21:16",
-          "JA-012"
-        ]
-      ]
-    },
-    "2026-11-28": {
-      "alcance": "JA-013",
-      "autoridad": "JA-004",
-      "conversion": "JA-014"
-    },
-    "2026-11-29": {
-      "alcance": "JA-017",
-      "autoridad": "JA-016",
-      "conversion": "JA-015"
-    },
-    "2026-11-30": {
-      "alcance": "JA-018",
-      "autoridad": "JA-021",
-      "conversion": "JA-019"
-    },
-    "2026-12-01": {
-      "alcance": "JA-020",
-      "autoridad": "JA-026",
-      "conversion": "JA-022",
-      "nota": "JA-026 y JA-022 no salieron el 1-dic (aprobación trabada); pasan al 2-dic"
-    },
-    "2026-12-02": {
-      "alcance": "JA-028",
-      "autoridad": "JA-026",
-      "conversion": "JA-022"
-    },
-    "2026-12-03": {
-      "alcance": "JA-025",
-      "autoridad": "JA-029",
-      "conversion": "JA-024"
-    },
-    "2026-12-04": {
-      "alcance": "JA-023",
-      "autoridad": "JA-009",
-      "conversion": "JA-027"
-    },
-    "2026-12-05": {
-      "alcance": "JA-009",
-      "autoridad": "JA-029",
-      "conversion": "JA-027",
-      "nota": "Reubicados: JA-009 y JA-027 no salieron el 4-dic, JA-029 no salió el 3-dic (aprobación pendiente). Aprobado por Jorge."
-    },
-    "2026-12-07": {
-      "autoridad": "JA-029",
-      "conversion": "JA-027",
-      "nota": "JA-029 y JA-027 no salieron el 5-dic (aprobación sin respuesta); reubicados al 7-dic. Alcance libre hasta terminar los reels nuevos (barbería, taller, consultorio)."
-    },
-    "2026-12-15": {
-      "nota": "JA-039 «¿Cuánto cuesta el corte?» lo sube Jorge como reel de prueba (14-dic); no publicar en automático."
-    }
+  "2026-11-28": {
+   "alcance": "JA-013",
+   "autoridad": "JA-004",
+   "conversion": "JA-014"
   },
-  "pendientes_reubicar": {
-    "JA-011": "no salió el 27-nov (aprobación trabada) — reubicar en semana 2",
-    "JA-005": "30-nov: no cumple FORMATO-V2 (51 s, sin demo ni CTA a mensaje); rehacer corto o descartar",
-    "JA-007": "2-dic: sacado de la franja (había que reemplazarlo); revisar si cumple FORMATO-V2",
-    "JA-029": "2-dic: se crea como variante de «¿Tienes talla M?» para salón («¿Hay cita el sábado?»), franja autoridad del 3-dic"
+  "2026-11-29": {
+   "alcance": "JA-017",
+   "autoridad": "JA-016",
+   "conversion": "JA-015"
   },
-  "descartados": {
-    "JA-003": "28-nov: Jorge — \"ya ese lo tenemos\" (tema repetido con «Las 4 fugas: tienes seguidores pero nadie te compra»). No publicar."
+  "2026-11-30": {
+   "alcance": "JA-018",
+   "autoridad": "JA-021",
+   "conversion": "JA-019"
+  },
+  "2026-12-01": {
+   "alcance": "JA-020",
+   "autoridad": "JA-026",
+   "conversion": "JA-022",
+   "nota": "JA-026 y JA-022 no salieron el 1-dic (aprobación trabada); pasan al 2-dic"
+  },
+  "2026-12-02": {
+   "alcance": "JA-028",
+   "autoridad": "JA-026",
+   "conversion": "JA-022"
+  },
+  "2026-12-03": {
+   "alcance": "JA-025",
+   "autoridad": "JA-029",
+   "conversion": "JA-024"
+  },
+  "2026-12-04": {
+   "alcance": "JA-023",
+   "autoridad": "JA-009",
+   "conversion": "JA-027"
+  },
+  "2026-12-05": {
+   "alcance": "JA-009",
+   "autoridad": "JA-029",
+   "conversion": "JA-027",
+   "nota": "Reubicados: JA-009 y JA-027 no salieron el 4-dic, JA-029 no salió el 3-dic (aprobación pendiente). Aprobado por Jorge."
+  },
+  "2026-12-07": {
+   "autoridad": "JA-029",
+   "conversion": "JA-027",
+   "nota": "JA-029 y JA-027 no salieron el 5-dic (aprobación sin respuesta); reubicados al 7-dic. Alcance libre hasta terminar los reels nuevos (barbería, taller, consultorio)."
+  },
+  "2026-12-15": {
+   "nota": "JA-039 «¿Cuánto cuesta el corte?» lo sube Jorge como reel de prueba (14-dic); no publicar en automático."
+  },
+  "2026-12-16": {
+   "alcance": "JA-040",
+   "autoridad": "JA-042",
+   "conversion": "JA-046",
+   "nota": "Estilo «escenario + tarjetas de datos». Aprobado por Jorge el 15-dic («sube 3 mañana, 2 pasado…»)."
+  },
+  "2026-12-17": {
+   "alcance": "JA-043",
+   "conversion": "JA-041",
+   "nota": "Estilo «escenario + tarjetas de datos». Aprobado por Jorge el 15-dic («sube 3 mañana, 2 pasado…»)."
+  },
+  "2026-12-18": {
+   "alcance": "JA-044",
+   "conversion": "JA-045",
+   "nota": "Estilo «escenario + tarjetas de datos». Aprobado por Jorge el 15-dic («sube 3 mañana, 2 pasado…»)."
   }
+ },
+ "pendientes_reubicar": {
+  "JA-011": "no salió el 27-nov (aprobación trabada) — reubicar en semana 2",
+  "JA-005": "30-nov: no cumple FORMATO-V2 (51 s, sin demo ni CTA a mensaje); rehacer corto o descartar",
+  "JA-007": "2-dic: sacado de la franja (había que reemplazarlo); revisar si cumple FORMATO-V2",
+  "JA-029": "2-dic: se crea como variante de «¿Tienes talla M?» para salón («¿Hay cita el sábado?»), franja autoridad del 3-dic"
+ },
+ "descartados": {
+  "JA-003": "28-nov: Jorge — \"ya ese lo tenemos\" (tema repetido con «Las 4 fugas: tienes seguidores pero nadie te compra»). No publicar."
+ }
 }

@@ -5,7 +5,7 @@ Gancho: Este chat me costó una venta. Míralo bien.
 Destacada: ninguna
 
 ## Caption
-Este chat le costó una venta a un negocio 👀 ¿Cuántos errores ves?
+Este chat me costó una venta 👀 ¿Cuántos errores ves?
 
 Una buena respuesta lleva tres cosas: rapidez, precio y el siguiente paso.
 
