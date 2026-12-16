@@ -1,0 +1,24 @@
+{
+  "id": "JA-045",
+  "mediciones": {},
+  "reel": {
+    "titulo": "Si contestas en 6 horas, tienes un catálogo",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 7 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "Yo contestaba los mensajes seis horas después. No tenía un Instagram: tenía un catálogo.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "COMENTAR",
+    "vestimenta": "polo",
+    "entornos": [
+      "neon",
+      "neon",
+      "neon",
+      "escenario",
+      "escenario"
+    ],
+    "duracion_s": 29.24,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-045"
+  },
+  "publicacion": null,
+  "estado": "pendiente de publicar"
+}

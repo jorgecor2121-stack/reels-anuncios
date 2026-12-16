@@ -1,0 +1,24 @@
+{
+  "id": "JA-044",
+  "mediciones": {},
+  "reel": {
+    "titulo": "Manual vs. automático: la misma clienta",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 6 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "La misma clienta nos escribió a dos negocios iguales: al mío y al de enfrente, a la misma hora.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "COMPARTIR",
+    "vestimenta": "blazer",
+    "entornos": [
+      "escenario",
+      "neon",
+      "escenario",
+      "escenario",
+      "escenario"
+    ],
+    "duracion_s": 24.41,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-044"
+  },
+  "publicacion": null,
+  "estado": "pendiente de publicar"
+}

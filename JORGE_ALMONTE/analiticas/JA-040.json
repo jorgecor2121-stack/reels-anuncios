@@ -1,0 +1,29 @@
+{
+  "id": "JA-040",
+  "mediciones": {},
+  "reel": {
+    "titulo": "¿Todavía hay delivery? (10:52 p. m.)",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 2 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "\"¿Todavía hay delivery?\" Me lo escribieron a las diez y cincuenta y dos de la noche.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "COMPARTIR",
+    "vestimenta": "blazer",
+    "entornos": [
+      "neon",
+      "neon",
+      "cafe",
+      "cafe",
+      "cafe"
+    ],
+    "duracion_s": 29.48,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-040"
+  },
+  "publicacion": {
+    "media_id": "18643565941062458",
+    "enlace": "https://www.instagram.com/reel/Dg_Tm8SBSCb/",
+    "publicado_utc": "2026-12-16T00:23:10Z"
+  },
+  "duracion_publicada": 29.48,
+  "estado": "publicado"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "JA-041",
+  "mediciones": {},
+  "reel": {
+    "titulo": "Encuentra el error",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 3 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "Este chat me costó una venta. Míralo bien.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "COMENTAR",
+    "vestimenta": "polo",
+    "entornos": [
+      "neon",
+      "neon",
+      "neon",
+      "escenario",
+      "escenario"
+    ],
+    "duracion_s": 28.36,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-041"
+  },
+  "publicacion": null,
+  "estado": "pendiente de publicar"
+}

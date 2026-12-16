@@ -1,488 +1,512 @@
 [
-  {
-    "numero": "01",
-    "palabra": "GANCHO",
-    "media_id": "18081153710434577",
-    "enlace": "https://www.instagram.com/reel/Df3cmOfD-FE/",
-    "publicado": "2026-11-18T02:36:26Z",
-    "guia": "guias/guia-gancho.pdf"
+ {
+  "numero": "01",
+  "palabra": "GANCHO",
+  "media_id": "18081153710434577",
+  "enlace": "https://www.instagram.com/reel/Df3cmOfD-FE/",
+  "publicado": "2026-11-18T02:36:26Z",
+  "guia": "guias/guia-gancho.pdf"
+ },
+ {
+  "numero": "03",
+  "tipo": "avatar",
+  "tema": "Si tu video empieza con 'Hola, soy…', ya perdiste",
+  "media_id": "18136883350665220",
+  "enlace": "https://www.instagram.com/reel/Df3tmlwHIpw/",
+  "publicado": "2026-11-18T05:05:02Z"
+ },
+ {
+  "numero": "02",
+  "tipo": "avatar",
+  "tema": "3 frases para que nadie pase tu anuncio",
+  "media_id": "18111897782194372",
+  "enlace": "https://www.instagram.com/reel/Df3vYY9CjXX/",
+  "publicado": "2026-11-18T05:21:56Z"
+ },
+ {
+  "numero": "06",
+  "tipo": "avatar",
+  "tema": "La fórmula de 3 pasos (Problema, Agitación, Solución)",
+  "media_id": "18216959656368109",
+  "enlace": "https://www.instagram.com/reel/Df4u_9TD7MR/",
+  "publicado": "2026-11-18T14:36:27Z"
+ },
+ {
+  "numero": "04",
+  "tipo": "avatar",
+  "tema": "Los likes te están engañando",
+  "media_id": "17913797832312474",
+  "enlace": "https://www.instagram.com/reel/Df5nYT9kfVw/",
+  "publicado": "2026-11-18T22:49:06Z"
+ },
+ {
+  "numero": "05",
+  "tipo": "avatar",
+  "tema": "Vendes características, no beneficios",
+  "media_id": "18117943931033897",
+  "enlace": "https://www.instagram.com/reel/Df6MTfuGV1H/",
+  "publicado": "2026-11-19T04:11:50Z"
+ },
+ {
+  "numero": "07",
+  "tipo": "cine",
+  "tema": "El error que hace que te salten en 1 segundo",
+  "media_id": "18096240530488114",
+  "enlace": "https://www.instagram.com/reel/Df6PTgJknNJ/",
+  "publicado": "2026-11-19T04:38:01Z"
+ },
+ {
+  "numero": "08",
+  "tipo": "avatar",
+  "tema": "Copia esta estructura de gancho",
+  "media_id": "18135682798666068",
+  "enlace": "https://www.instagram.com/reel/Df7c25kEpzo/",
+  "publicado": "2026-11-19T15:56:27Z"
+ },
+ {
+  "numero": "09",
+  "tipo": "avatar",
+  "tema": "Por qué tu anuncio suena a anuncio",
+  "media_id": "18402009205206192",
+  "enlace": "https://www.instagram.com/reel/Df7dwQGmdOt/",
+  "publicado": "2026-11-19T16:03:49Z"
+ },
+ {
+  "numero": "10",
+  "tipo": "cine",
+  "tema": "3 palabras que matan tus ventas",
+  "media_id": "17899619370416613",
+  "enlace": "https://www.instagram.com/reel/Df79vu0Fkzc/",
+  "publicado": "2026-11-19T20:43:02Z"
+ },
+ {
+  "numero": "11",
+  "tipo": "anuncio",
+  "tema": "Así se hace un anuncio que vende",
+  "media_id": "18004067442034366",
+  "enlace": "https://www.instagram.com/reel/Df8K-SclJxQ/",
+  "publicado": "2026-11-19T22:38:55Z"
+ },
+ {
+  "numero": "fugas",
+  "tipo": "keyword",
+  "tema": "Las 4 fugas: tienes seguidores pero nadie te compra",
+  "palabra": "FUGA",
+  "media_id": "17981585459918960",
+  "enlace": "https://www.instagram.com/reel/Df-Gv3aClM4/",
+  "publicado": "2026-11-20T16:40:33Z"
+ },
+ {
+  "numero": "caso-385",
+  "tipo": "oscuro",
+  "tema": "385 conversaciones a 19 centavos",
+  "media_id": "18084697646378363",
+  "enlace": "https://www.instagram.com/reel/Df-yKmBsgv6/",
+  "publicado": "2026-11-20T22:59:37Z"
+ },
+ {
+  "numero": "14",
+  "tipo": "avatar",
+  "tema": "¿Vendes ropa y nadie te escribe?",
+  "media_id": "18084297389732488",
+  "enlace": "https://www.instagram.com/reel/Df_B5w6MFFS/",
+  "publicado": "2026-11-21T01:17:14Z",
+  "nota": "subido por el usuario"
+ },
+ {
+  "numero": "15",
+  "tipo": "avatar",
+  "tema": "Así anuncia un novato… y así un experto",
+  "media_id": "18114206885170815",
+  "enlace": "https://www.instagram.com/reel/Df_FtgWMKoC/",
+  "publicado": "2026-11-21T01:50:35Z",
+  "nota": "subido por el usuario"
+ },
+ {
+  "numero": "16",
+  "tipo": "bloques",
+  "tema": "100 personas te escriben. ¿Cuántas compran?",
+  "media_id": "17920814763494625",
+  "enlace": "https://www.instagram.com/reel/DgJeZRQNVO7/",
+  "publicado": "2026-11-25T02:38:35Z"
+ },
+ {
+  "numero": "17",
+  "tipo": "avatar",
+  "tema": "Coca-Cola quitó su nombre de las latas… y puso el tuyo",
+  "media_id": "17980664447932404",
+  "enlace": "https://www.instagram.com/reel/DgJhjJdBbGd/",
+  "publicado": "2026-11-25T03:06:33Z"
+ },
+ {
+  "numero": "18",
+  "tipo": "avatar",
+  "tema": "¿Sabías que tu anuncio más feo puede ser el que más vende?",
+  "media_id": "18362695381217296",
+  "enlace": "https://www.instagram.com/reel/DgJhb7EvP8u/",
+  "publicado": "2026-11-25T03:06:51Z"
+ },
+ {
+  "numero": "19",
+  "tipo": "avatar",
+  "tema": "¡Te pagué 5 mil pesos de publicidad y no vendí nada!",
+  "media_id": "18149964925600493",
+  "enlace": "https://www.instagram.com/reel/DgJhb-8BWED/",
+  "publicado": "2026-11-25T03:07:06Z"
+ },
+ {
+  "numero": "20",
+  "tipo": "avatar",
+  "tema": "Doña Carmen gastó RD$10,000… y vendió 2 bizcochos",
+  "media_id": "18498779896107426",
+  "enlace": "https://www.instagram.com/reel/DgJhb8khj4S/",
+  "publicado": "2026-11-25T03:07:21Z"
+ },
+ {
+  "numero": "21",
+  "tipo": "avatar",
+  "tema": "¿Cuánto invertir para vender 30 pizzas al día?",
+  "media_id": "18123039271994467",
+  "enlace": "https://www.instagram.com/reel/DgJhgY-Bcs3/",
+  "publicado": "2026-11-25T03:07:35Z"
+ },
+ {
+  "numero": "22",
+  "tipo": "avatar",
+  "tema": "Anunciar tu salón de belleza cuesta RD$9,000 al mes",
+  "media_id": "18122858383972153",
+  "enlace": "https://www.instagram.com/reel/DgJkZWwzbwq/",
+  "publicado": "2026-11-25T03:31:01Z"
+ },
+ {
+  "numero": "23",
+  "tipo": "avatar",
+  "tema": "Los 3 números más importantes de tu anuncio",
+  "media_id": "18116996639127566",
+  "enlace": "https://www.instagram.com/reel/DgLQj1INcQN/",
+  "publicado": "2026-11-25T19:16:01Z",
+  "portada": "portadas/reel-23.jpg",
+  "nota": "ya no aparece en Instagram (borrado el 25-nov); no republicar sin preguntar"
+ },
+ {
+  "numero": "24",
+  "tipo": "avatar",
+  "tema": "Si tu negocio vende mientras duermes, ya eres más próspero",
+  "media_id": "17887003728526406",
+  "enlace": "https://www.instagram.com/reel/DgLgz2-z3IS/",
+  "publicado": "2026-11-25T21:38:12Z",
+  "portada": "portadas/reel-24.jpg"
+ },
+ {
+  "numero": "25",
+  "tipo": "avatar",
+  "tema": "Si no puedes tomarte una semana libre, no tienes un negocio",
+  "media_id": "17969605587235048",
+  "enlace": "https://www.instagram.com/reel/DgLgz8zzgvH/",
+  "publicado": "2026-11-25T21:38:38Z",
+  "portada": "portadas/reel-25.jpg"
+ },
+ {
+  "numero": "26",
+  "tipo": "avatar",
+  "tema": "Lo que no se mide, no se puede mejorar",
+  "media_id": "18023935340936345",
+  "enlace": "https://www.instagram.com/reel/DgLgzzYBtUH/",
+  "publicado": "2026-11-25T21:38:56Z",
+  "portada": "portadas/reel-26.jpg"
+ },
+ {
+  "numero": "27",
+  "tipo": "avatar",
+  "tema": "El precio es lo que pagas; el valor es lo que recibes",
+  "media_id": "18130125007922788",
+  "enlace": "https://www.instagram.com/reel/DgLgzxohD03/",
+  "publicado": "2026-11-25T21:39:13Z",
+  "portada": "portadas/reel-27.jpg"
+ },
+ {
+  "numero": "28",
+  "tipo": "avatar",
+  "tema": "ChatGPT para emprender: lo usas mal",
+  "media_id": "17981329908161214",
+  "enlace": "https://www.instagram.com/reel/DgNn9GUtF6S/",
+  "publicado": "2026-11-26T17:20:28Z",
+  "portada": "portadas/reel-28.jpg"
+ },
+ {
+  "numero": "JA-001",
+  "tipo": "avatar",
+  "tema": "La inteligencia artificial no es el futuro",
+  "media_id": "18139127881679960",
+  "enlace": "https://www.instagram.com/reel/DgNsppFvA4h/",
+  "publicado": "2026-11-26T18:00:20Z",
+  "portada": "JORGE_ALMONTE/LOTE-01/JA-001/06_portada.jpg"
+ },
+ {
+  "numero": "JA-002",
+  "tipo": "avatar",
+  "tema": "Videos profesionales sin aparecer frente a una cámara",
+  "media_id": "18039457064851969",
+  "enlace": "https://www.instagram.com/reel/DgOdzyvykwG/",
+  "publicado": "2026-11-27T01:09:51Z",
+  "portada": "JORGE_ALMONTE/LOTE-01/JA-002/06_portada.jpg"
+ },
+ {
+  "numero": "JA-012",
+  "tipo": "avatar",
+  "tema": "¿Otra vez te preguntan el precio?",
+  "media_id": "18088652915709525",
+  "enlace": "https://www.instagram.com/reel/DgRYC8GhdDk/",
+  "publicado": "2026-11-28T04:16:53Z",
+  "portada": "JORGE_ALMONTE/LOTE-03/JA-012/06_portada.jpg"
+ },
+ {
+  "numero": "JA-013",
+  "tema": "Clientas que pierdes de noche",
+  "media_id": "17941272609127601",
+  "enlace": "https://www.instagram.com/reel/DgSXJU8B9gW/",
+  "publicado": "2026-11-28T13:28:15Z",
+  "tipo": "Reel 1 · ALCANCE",
+  "portada": "JORGE_ALMONTE/LOTE-04/JA-013/06_portada.jpg"
+ },
+ {
+  "numero": "JA-004",
+  "tipo": "Reel 2 · AUTORIDAD",
+  "tema": "Deja de hacerlo todo a mano",
+  "media_id": "18132477196889556",
+  "enlace": "https://www.instagram.com/reel/DgSuY7MCj3f/",
+  "publicado": "2026-11-28T16:51:43Z",
+  "portada": "JORGE_ALMONTE/LOTE-01/JA-004/06_portada.jpg"
+ },
+ {
+  "numero": "JA-014",
+  "tipo": "Reel 3 · CONVERSIÓN",
+  "tema": "¿Tienen para hoy? (todo el día)",
+  "media_id": "18140149276637323",
+  "enlace": "https://www.instagram.com/reel/DgTe2npPEkG/",
+  "publicado": "2026-11-28T23:54:50Z",
+  "portada": "JORGE_ALMONTE/LOTE-04/JA-014/06_portada.jpg"
+ },
+ {
+  "numero": "JA-017",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "Videos de tu menú sin grabar",
+  "media_id": "18000122451023120",
+  "enlace": "https://www.instagram.com/reel/DgVvsIQs2TE/",
+  "publicado": "2026-11-29T21:00:27Z",
+  "portada": "JORGE_ALMONTE/LOTE-04/JA-017/06_portada.jpg"
+ },
+ {
+  "numero": "JA-016",
+  "tipo": "Reel 2 · AUTORIDAD",
+  "tema": "No es mi voz grabada (es IA)",
+  "media_id": "18400944607202283",
+  "enlace": "https://www.instagram.com/reel/DgVvyMTBF9o/",
+  "publicado": "2026-11-29T21:01:13Z",
+  "portada": "JORGE_ALMONTE/LOTE-04/JA-016/06_portada.jpg"
+ },
+ {
+  "numero": "JA-015",
+  "tipo": "Reel 3 · CONVERSIÓN",
+  "tema": "Perdí a la mitad en 3 segundos",
+  "media_id": "18140727310640066",
+  "enlace": "https://www.instagram.com/reel/DgWPCrMhGQr/",
+  "publicado": "2026-11-30T01:34:24Z",
+  "portada": "JORGE_ALMONTE/LOTE-04/JA-015/06_portada.jpg",
+  "borrado_v2": {
+   "media_id": "18132478144828283",
+   "enlace": "https://www.instagram.com/reel/DgWKj17BR2y/",
+   "nota": "borrado por Jorge el 29-nov; reemplazado por v3"
   },
-  {
-    "numero": "03",
-    "tipo": "avatar",
-    "tema": "Si tu video empieza con 'Hola, soy…', ya perdiste",
-    "media_id": "18136883350665220",
-    "enlace": "https://www.instagram.com/reel/Df3tmlwHIpw/",
-    "publicado": "2026-11-18T05:05:02Z"
-  },
-  {
-    "numero": "02",
-    "tipo": "avatar",
-    "tema": "3 frases para que nadie pase tu anuncio",
-    "media_id": "18111897782194372",
-    "enlace": "https://www.instagram.com/reel/Df3vYY9CjXX/",
-    "publicado": "2026-11-18T05:21:56Z"
-  },
-  {
-    "numero": "06",
-    "tipo": "avatar",
-    "tema": "La fórmula de 3 pasos (Problema, Agitación, Solución)",
-    "media_id": "18216959656368109",
-    "enlace": "https://www.instagram.com/reel/Df4u_9TD7MR/",
-    "publicado": "2026-11-18T14:36:27Z"
-  },
-  {
-    "numero": "04",
-    "tipo": "avatar",
-    "tema": "Los likes te están engañando",
-    "media_id": "17913797832312474",
-    "enlace": "https://www.instagram.com/reel/Df5nYT9kfVw/",
-    "publicado": "2026-11-18T22:49:06Z"
-  },
-  {
-    "numero": "05",
-    "tipo": "avatar",
-    "tema": "Vendes características, no beneficios",
-    "media_id": "18117943931033897",
-    "enlace": "https://www.instagram.com/reel/Df6MTfuGV1H/",
-    "publicado": "2026-11-19T04:11:50Z"
-  },
-  {
-    "numero": "07",
-    "tipo": "cine",
-    "tema": "El error que hace que te salten en 1 segundo",
-    "media_id": "18096240530488114",
-    "enlace": "https://www.instagram.com/reel/Df6PTgJknNJ/",
-    "publicado": "2026-11-19T04:38:01Z"
-  },
-  {
-    "numero": "08",
-    "tipo": "avatar",
-    "tema": "Copia esta estructura de gancho",
-    "media_id": "18135682798666068",
-    "enlace": "https://www.instagram.com/reel/Df7c25kEpzo/",
-    "publicado": "2026-11-19T15:56:27Z"
-  },
-  {
-    "numero": "09",
-    "tipo": "avatar",
-    "tema": "Por qué tu anuncio suena a anuncio",
-    "media_id": "18402009205206192",
-    "enlace": "https://www.instagram.com/reel/Df7dwQGmdOt/",
-    "publicado": "2026-11-19T16:03:49Z"
-  },
-  {
-    "numero": "10",
-    "tipo": "cine",
-    "tema": "3 palabras que matan tus ventas",
-    "media_id": "17899619370416613",
-    "enlace": "https://www.instagram.com/reel/Df79vu0Fkzc/",
-    "publicado": "2026-11-19T20:43:02Z"
-  },
-  {
-    "numero": "11",
-    "tipo": "anuncio",
-    "tema": "Así se hace un anuncio que vende",
-    "media_id": "18004067442034366",
-    "enlace": "https://www.instagram.com/reel/Df8K-SclJxQ/",
-    "publicado": "2026-11-19T22:38:55Z"
-  },
-  {
-    "numero": "fugas",
-    "tipo": "keyword",
-    "tema": "Las 4 fugas: tienes seguidores pero nadie te compra",
-    "palabra": "FUGA",
-    "media_id": "17981585459918960",
-    "enlace": "https://www.instagram.com/reel/Df-Gv3aClM4/",
-    "publicado": "2026-11-20T16:40:33Z"
-  },
-  {
-    "numero": "caso-385",
-    "tipo": "oscuro",
-    "tema": "385 conversaciones a 19 centavos",
-    "media_id": "18084697646378363",
-    "enlace": "https://www.instagram.com/reel/Df-yKmBsgv6/",
-    "publicado": "2026-11-20T22:59:37Z"
-  },
-  {
-    "numero": "14",
-    "tipo": "avatar",
-    "tema": "¿Vendes ropa y nadie te escribe?",
-    "media_id": "18084297389732488",
-    "enlace": "https://www.instagram.com/reel/Df_B5w6MFFS/",
-    "publicado": "2026-11-21T01:17:14Z",
-    "nota": "subido por el usuario"
-  },
-  {
-    "numero": "15",
-    "tipo": "avatar",
-    "tema": "Así anuncia un novato… y así un experto",
-    "media_id": "18114206885170815",
-    "enlace": "https://www.instagram.com/reel/Df_FtgWMKoC/",
-    "publicado": "2026-11-21T01:50:35Z",
-    "nota": "subido por el usuario"
-  },
-  {
-    "numero": "16",
-    "tipo": "bloques",
-    "tema": "100 personas te escriben. ¿Cuántas compran?",
-    "media_id": "17920814763494625",
-    "enlace": "https://www.instagram.com/reel/DgJeZRQNVO7/",
-    "publicado": "2026-11-25T02:38:35Z"
-  },
-  {
-    "numero": "17",
-    "tipo": "avatar",
-    "tema": "Coca-Cola quitó su nombre de las latas… y puso el tuyo",
-    "media_id": "17980664447932404",
-    "enlace": "https://www.instagram.com/reel/DgJhjJdBbGd/",
-    "publicado": "2026-11-25T03:06:33Z"
-  },
-  {
-    "numero": "18",
-    "tipo": "avatar",
-    "tema": "¿Sabías que tu anuncio más feo puede ser el que más vende?",
-    "media_id": "18362695381217296",
-    "enlace": "https://www.instagram.com/reel/DgJhb7EvP8u/",
-    "publicado": "2026-11-25T03:06:51Z"
-  },
-  {
-    "numero": "19",
-    "tipo": "avatar",
-    "tema": "¡Te pagué 5 mil pesos de publicidad y no vendí nada!",
-    "media_id": "18149964925600493",
-    "enlace": "https://www.instagram.com/reel/DgJhb-8BWED/",
-    "publicado": "2026-11-25T03:07:06Z"
-  },
-  {
-    "numero": "20",
-    "tipo": "avatar",
-    "tema": "Doña Carmen gastó RD$10,000… y vendió 2 bizcochos",
-    "media_id": "18498779896107426",
-    "enlace": "https://www.instagram.com/reel/DgJhb8khj4S/",
-    "publicado": "2026-11-25T03:07:21Z"
-  },
-  {
-    "numero": "21",
-    "tipo": "avatar",
-    "tema": "¿Cuánto invertir para vender 30 pizzas al día?",
-    "media_id": "18123039271994467",
-    "enlace": "https://www.instagram.com/reel/DgJhgY-Bcs3/",
-    "publicado": "2026-11-25T03:07:35Z"
-  },
-  {
-    "numero": "22",
-    "tipo": "avatar",
-    "tema": "Anunciar tu salón de belleza cuesta RD$9,000 al mes",
-    "media_id": "18122858383972153",
-    "enlace": "https://www.instagram.com/reel/DgJkZWwzbwq/",
-    "publicado": "2026-11-25T03:31:01Z"
-  },
-  {
-    "numero": "23",
-    "tipo": "avatar",
-    "tema": "Los 3 números más importantes de tu anuncio",
-    "media_id": "18116996639127566",
-    "enlace": "https://www.instagram.com/reel/DgLQj1INcQN/",
-    "publicado": "2026-11-25T19:16:01Z",
-    "portada": "portadas/reel-23.jpg",
-    "nota": "ya no aparece en Instagram (borrado el 25-nov); no republicar sin preguntar"
-  },
-  {
-    "numero": "24",
-    "tipo": "avatar",
-    "tema": "Si tu negocio vende mientras duermes, ya eres más próspero",
-    "media_id": "17887003728526406",
-    "enlace": "https://www.instagram.com/reel/DgLgz2-z3IS/",
-    "publicado": "2026-11-25T21:38:12Z",
-    "portada": "portadas/reel-24.jpg"
-  },
-  {
-    "numero": "25",
-    "tipo": "avatar",
-    "tema": "Si no puedes tomarte una semana libre, no tienes un negocio",
-    "media_id": "17969605587235048",
-    "enlace": "https://www.instagram.com/reel/DgLgz8zzgvH/",
-    "publicado": "2026-11-25T21:38:38Z",
-    "portada": "portadas/reel-25.jpg"
-  },
-  {
-    "numero": "26",
-    "tipo": "avatar",
-    "tema": "Lo que no se mide, no se puede mejorar",
-    "media_id": "18023935340936345",
-    "enlace": "https://www.instagram.com/reel/DgLgzzYBtUH/",
-    "publicado": "2026-11-25T21:38:56Z",
-    "portada": "portadas/reel-26.jpg"
-  },
-  {
-    "numero": "27",
-    "tipo": "avatar",
-    "tema": "El precio es lo que pagas; el valor es lo que recibes",
-    "media_id": "18130125007922788",
-    "enlace": "https://www.instagram.com/reel/DgLgzxohD03/",
-    "publicado": "2026-11-25T21:39:13Z",
-    "portada": "portadas/reel-27.jpg"
-  },
-  {
-    "numero": "28",
-    "tipo": "avatar",
-    "tema": "ChatGPT para emprender: lo usas mal",
-    "media_id": "17981329908161214",
-    "enlace": "https://www.instagram.com/reel/DgNn9GUtF6S/",
-    "publicado": "2026-11-26T17:20:28Z",
-    "portada": "portadas/reel-28.jpg"
-  },
-  {
-    "numero": "JA-001",
-    "tipo": "avatar",
-    "tema": "La inteligencia artificial no es el futuro",
-    "media_id": "18139127881679960",
-    "enlace": "https://www.instagram.com/reel/DgNsppFvA4h/",
-    "publicado": "2026-11-26T18:00:20Z",
-    "portada": "JORGE_ALMONTE/LOTE-01/JA-001/06_portada.jpg"
-  },
-  {
-    "numero": "JA-002",
-    "tipo": "avatar",
-    "tema": "Videos profesionales sin aparecer frente a una cámara",
-    "media_id": "18039457064851969",
-    "enlace": "https://www.instagram.com/reel/DgOdzyvykwG/",
-    "publicado": "2026-11-27T01:09:51Z",
-    "portada": "JORGE_ALMONTE/LOTE-01/JA-002/06_portada.jpg"
-  },
-  {
-    "numero": "JA-012",
-    "tipo": "avatar",
-    "tema": "¿Otra vez te preguntan el precio?",
-    "media_id": "18088652915709525",
-    "enlace": "https://www.instagram.com/reel/DgRYC8GhdDk/",
-    "publicado": "2026-11-28T04:16:53Z",
-    "portada": "JORGE_ALMONTE/LOTE-03/JA-012/06_portada.jpg"
-  },
-  {
-    "numero": "JA-013",
-    "tema": "Clientas que pierdes de noche",
-    "media_id": "17941272609127601",
-    "enlace": "https://www.instagram.com/reel/DgSXJU8B9gW/",
-    "publicado": "2026-11-28T13:28:15Z",
-    "tipo": "Reel 1 · ALCANCE",
-    "portada": "JORGE_ALMONTE/LOTE-04/JA-013/06_portada.jpg"
-  },
-  {
-    "numero": "JA-004",
-    "tipo": "Reel 2 · AUTORIDAD",
-    "tema": "Deja de hacerlo todo a mano",
-    "media_id": "18132477196889556",
-    "enlace": "https://www.instagram.com/reel/DgSuY7MCj3f/",
-    "publicado": "2026-11-28T16:51:43Z",
-    "portada": "JORGE_ALMONTE/LOTE-01/JA-004/06_portada.jpg"
-  },
-  {
-    "numero": "JA-014",
-    "tipo": "Reel 3 · CONVERSIÓN",
-    "tema": "¿Tienen para hoy? (todo el día)",
-    "media_id": "18140149276637323",
-    "enlace": "https://www.instagram.com/reel/DgTe2npPEkG/",
-    "publicado": "2026-11-28T23:54:50Z",
-    "portada": "JORGE_ALMONTE/LOTE-04/JA-014/06_portada.jpg"
-  },
-  {
-    "numero": "JA-017",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "Videos de tu menú sin grabar",
-    "media_id": "18000122451023120",
-    "enlace": "https://www.instagram.com/reel/DgVvsIQs2TE/",
-    "publicado": "2026-11-29T21:00:27Z",
-    "portada": "JORGE_ALMONTE/LOTE-04/JA-017/06_portada.jpg"
-  },
-  {
-    "numero": "JA-016",
-    "tipo": "Reel 2 · AUTORIDAD",
-    "tema": "No es mi voz grabada (es IA)",
-    "media_id": "18400944607202283",
-    "enlace": "https://www.instagram.com/reel/DgVvyMTBF9o/",
-    "publicado": "2026-11-29T21:01:13Z",
-    "portada": "JORGE_ALMONTE/LOTE-04/JA-016/06_portada.jpg"
-  },
-  {
-    "numero": "JA-015",
-    "tipo": "Reel 3 · CONVERSIÓN",
-    "tema": "Perdí a la mitad en 3 segundos",
-    "media_id": "18140727310640066",
-    "enlace": "https://www.instagram.com/reel/DgWPCrMhGQr/",
-    "publicado": "2026-11-30T01:34:24Z",
-    "portada": "JORGE_ALMONTE/LOTE-04/JA-015/06_portada.jpg",
-    "borrado_v2": {
-      "media_id": "18132478144828283",
-      "enlace": "https://www.instagram.com/reel/DgWKj17BR2y/",
-      "nota": "borrado por Jorge el 29-nov; reemplazado por v3"
-    },
-    "version": "v3 letras + Comenta VIDEO"
-  },
-  {
-    "numero": "JA-018",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "¿Tienes talla M? (11 p. m.)",
-    "media_id": "18149057125588073",
-    "enlace": "https://www.instagram.com/reel/DgXjjR-O5wY/",
-    "publicado": "2026-11-30T13:52:56Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-018/06_portada.jpg"
-  },
-  {
-    "numero": "JA-021",
-    "tipo": "Reel 2 · AUTORIDAD",
-    "tema": "Manual vs. automático",
-    "media_id": "18291470758290930",
-    "enlace": "https://www.instagram.com/reel/DgYHzflIy0x/",
-    "publicado": "2026-11-30T19:09:43Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-021/06_portada.jpg"
-  },
-  {
-    "numero": "JA-019",
-    "tipo": "Reel 3 · CONVERSIÓN",
-    "tema": "El cliente de las 9 p. m.",
-    "media_id": "18656820334027750",
-    "enlace": "https://www.instagram.com/reel/DgZCpORRVmY/",
-    "publicado": "2026-12-01T03:43:48Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-019/06_portada.jpg"
-  },
-  {
-    "numero": "JA-020",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "¿Te da pena grabarte?",
-    "media_id": "17941594101126523",
-    "enlace": "https://www.instagram.com/reel/DgaMPaGhxaQ/",
-    "publicado": "2026-12-01T14:26:53Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-020/06_portada.jpg"
-  },
-  {
-    "numero": "JA-028",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "6 horas = \"no me importa\"",
-    "media_id": "18088010417713480",
-    "enlace": "https://www.instagram.com/reel/Dgc55UmyJRF/",
-    "publicado": "2026-12-02T15:44:20Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-028/06_portada.jpg"
-  },
-  {
-    "numero": "JA-026",
-    "tipo": "Reel 2 · AUTORIDAD",
-    "tema": "Reservas sin teléfono",
-    "media_id": "18394944001230673",
-    "enlace": "https://www.instagram.com/reel/DgdCwngihPE/",
-    "publicado": "2026-12-02T17:01:49Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-026/06_portada.jpg"
-  },
-  {
-    "numero": "JA-022",
-    "tipo": "Reel 3 · CONVERSIÓN",
-    "tema": "Trabajos lindos, Instagram abandonado",
-    "media_id": "17960431587277398",
-    "enlace": "https://www.instagram.com/reel/DgdxKtxuoeM/",
-    "publicado": "2026-12-02T23:47:19Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-022/06_portada.jpg"
-  },
-  {
-    "numero": "JA-025",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "De una foto a un anuncio",
-    "media_id": "18113732900627504",
-    "enlace": "https://www.instagram.com/reel/DggPUPKC28i/",
-    "publicado": "2026-12-03T22:49:15Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-025/06_portada.jpg"
-  },
-  {
-    "numero": "JA-024",
-    "tipo": "Reel 3 · CONVERSIÓN",
-    "tema": "3 señales para automatizar",
-    "media_id": "18291382264291443",
-    "enlace": "https://www.instagram.com/reel/DggW3oHBrk6/",
-    "publicado": "2026-12-03T23:55:12Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-024/06_portada.jpg"
-  },
-  {
-    "numero": "JA-023",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "La IA no te quita clientes",
-    "media_id": "18106911404368105",
-    "enlace": "https://www.instagram.com/reel/Dgh4gx_CV0C/",
-    "publicado": "2026-12-04T14:08:22Z",
-    "portada": "JORGE_ALMONTE/LOTE-05/JA-023/06_portada.jpg"
-  },
-  {
-    "numero": "JA-009",
-    "tipo": "Reel 1 · ALCANCE",
-    "tema": "Graba un día, publica toda la semana",
-    "media_id": "18041340377911695",
-    "enlace": "https://www.instagram.com/reel/DgkeTH6hY3L/",
-    "publicado": "2026-12-05T14:17:27Z",
-    "portada": "JORGE_ALMONTE/LOTE-02/JA-009/06_portada.jpg"
-  },
-  {
-    "numero": "JA-030",
-    "tipo": "Reel · AUTORIDAD",
-    "tema": "¿Hay turno ahora?",
-    "palabra": "BARBERÍA",
-    "media_id": "17914941966307783",
-    "enlace": "https://www.instagram.com/reel/Dgoxt4aTEAB/",
-    "publicado": "2026-12-07T06:23:46Z",
-    "portada": "JORGE_ALMONTE/LOTE-06/JA-030/06_portada.jpg"
-  },
-  {
-    "numero": "JA-031",
-    "tipo": "Reel · ALCANCE (suspenso, parte 1)",
-    "tema": "El último acceso",
-    "palabra": "A o B",
-    "media_id": "18040276217907449",
-    "enlace": "https://www.instagram.com/reel/Dgo3bl8htPR/",
-    "publicado": "2026-12-07T07:14:00Z",
-    "portada": "JORGE_ALMONTE/LOTE-06/JA-031/06_portada.jpg"
-  },
-  {
-    "numero": "JA-032",
-    "tipo": "Reel · ALCANCE (suspenso, parte 2 de 5)",
-    "tema": "El último acceso · Parte 2: Sala 404",
-    "palabra": "A o B",
-    "media_id": "18125067544968713",
-    "enlace": "https://www.instagram.com/reel/Dgq14sahr7W/",
-    "publicado": "2026-12-08T01:39:01Z",
-    "portada": "JORGE_ALMONTE/LOTE-06/JA-032/06_portada.jpg"
-  },
-  {
-    "numero": "JA-034",
-    "tema": "La llamada · Parte 1: El banco me llamó",
-    "media_id": "18189710014427132",
-    "enlace": "https://www.instagram.com/reel/Dgsd8WnhAsC/",
-    "publicado": "2026-12-08T16:48:16Z"
-  },
-  {
-    "numero": "JA-035",
-    "tema": "La llamada · Parte 2: El número oficial",
-    "media_id": "18122323534799441",
-    "enlace": "https://www.instagram.com/reel/DgvDDFivZPE/",
-    "publicado": "2026-12-09T16:54:23Z"
-  },
-  {
-    "numero": "JA-036",
-    "tema": "La llamada · Parte 3: La recuperación de cuenta",
-    "media_id": "18110738651351599",
-    "enlace": "https://www.instagram.com/reel/DgxUl7POEdl/",
-    "publicado": "2026-12-10T14:03:02Z"
-  },
-  {
-    "numero": "JA-037",
-    "tema": "La llamada · Parte 4: El verdadero número",
-    "media_id": "18118386961851475",
-    "enlace": "https://www.instagram.com/reel/Dg1eZBAPrwh/",
-    "publicado": "2026-12-12T04:45:19Z"
-  },
-  {
-    "numero": "JA-038",
-    "tema": "La IA puede crear un negocio, pero no puede hacer esto por ti",
-    "media_id": "18124801099984077",
-    "enlace": "https://www.instagram.com/reel/Dg2xrWOBb8V/",
-    "publicado": "2026-12-12T16:53:27Z",
-    "publicado_por": "Jorge (manual)"
-  }
+  "version": "v3 letras + Comenta VIDEO"
+ },
+ {
+  "numero": "JA-018",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "¿Tienes talla M? (11 p. m.)",
+  "media_id": "18149057125588073",
+  "enlace": "https://www.instagram.com/reel/DgXjjR-O5wY/",
+  "publicado": "2026-11-30T13:52:56Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-018/06_portada.jpg"
+ },
+ {
+  "numero": "JA-021",
+  "tipo": "Reel 2 · AUTORIDAD",
+  "tema": "Manual vs. automático",
+  "media_id": "18291470758290930",
+  "enlace": "https://www.instagram.com/reel/DgYHzflIy0x/",
+  "publicado": "2026-11-30T19:09:43Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-021/06_portada.jpg"
+ },
+ {
+  "numero": "JA-019",
+  "tipo": "Reel 3 · CONVERSIÓN",
+  "tema": "El cliente de las 9 p. m.",
+  "media_id": "18656820334027750",
+  "enlace": "https://www.instagram.com/reel/DgZCpORRVmY/",
+  "publicado": "2026-12-01T03:43:48Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-019/06_portada.jpg"
+ },
+ {
+  "numero": "JA-020",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "¿Te da pena grabarte?",
+  "media_id": "17941594101126523",
+  "enlace": "https://www.instagram.com/reel/DgaMPaGhxaQ/",
+  "publicado": "2026-12-01T14:26:53Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-020/06_portada.jpg"
+ },
+ {
+  "numero": "JA-028",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "6 horas = \"no me importa\"",
+  "media_id": "18088010417713480",
+  "enlace": "https://www.instagram.com/reel/Dgc55UmyJRF/",
+  "publicado": "2026-12-02T15:44:20Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-028/06_portada.jpg"
+ },
+ {
+  "numero": "JA-026",
+  "tipo": "Reel 2 · AUTORIDAD",
+  "tema": "Reservas sin teléfono",
+  "media_id": "18394944001230673",
+  "enlace": "https://www.instagram.com/reel/DgdCwngihPE/",
+  "publicado": "2026-12-02T17:01:49Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-026/06_portada.jpg"
+ },
+ {
+  "numero": "JA-022",
+  "tipo": "Reel 3 · CONVERSIÓN",
+  "tema": "Trabajos lindos, Instagram abandonado",
+  "media_id": "17960431587277398",
+  "enlace": "https://www.instagram.com/reel/DgdxKtxuoeM/",
+  "publicado": "2026-12-02T23:47:19Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-022/06_portada.jpg"
+ },
+ {
+  "numero": "JA-025",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "De una foto a un anuncio",
+  "media_id": "18113732900627504",
+  "enlace": "https://www.instagram.com/reel/DggPUPKC28i/",
+  "publicado": "2026-12-03T22:49:15Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-025/06_portada.jpg"
+ },
+ {
+  "numero": "JA-024",
+  "tipo": "Reel 3 · CONVERSIÓN",
+  "tema": "3 señales para automatizar",
+  "media_id": "18291382264291443",
+  "enlace": "https://www.instagram.com/reel/DggW3oHBrk6/",
+  "publicado": "2026-12-03T23:55:12Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-024/06_portada.jpg"
+ },
+ {
+  "numero": "JA-023",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "La IA no te quita clientes",
+  "media_id": "18106911404368105",
+  "enlace": "https://www.instagram.com/reel/Dgh4gx_CV0C/",
+  "publicado": "2026-12-04T14:08:22Z",
+  "portada": "JORGE_ALMONTE/LOTE-05/JA-023/06_portada.jpg"
+ },
+ {
+  "numero": "JA-009",
+  "tipo": "Reel 1 · ALCANCE",
+  "tema": "Graba un día, publica toda la semana",
+  "media_id": "18041340377911695",
+  "enlace": "https://www.instagram.com/reel/DgkeTH6hY3L/",
+  "publicado": "2026-12-05T14:17:27Z",
+  "portada": "JORGE_ALMONTE/LOTE-02/JA-009/06_portada.jpg"
+ },
+ {
+  "numero": "JA-030",
+  "tipo": "Reel · AUTORIDAD",
+  "tema": "¿Hay turno ahora?",
+  "palabra": "BARBERÍA",
+  "media_id": "17914941966307783",
+  "enlace": "https://www.instagram.com/reel/Dgoxt4aTEAB/",
+  "publicado": "2026-12-07T06:23:46Z",
+  "portada": "JORGE_ALMONTE/LOTE-06/JA-030/06_portada.jpg"
+ },
+ {
+  "numero": "JA-031",
+  "tipo": "Reel · ALCANCE (suspenso, parte 1)",
+  "tema": "El último acceso",
+  "palabra": "A o B",
+  "media_id": "18040276217907449",
+  "enlace": "https://www.instagram.com/reel/Dgo3bl8htPR/",
+  "publicado": "2026-12-07T07:14:00Z",
+  "portada": "JORGE_ALMONTE/LOTE-06/JA-031/06_portada.jpg"
+ },
+ {
+  "numero": "JA-032",
+  "tipo": "Reel · ALCANCE (suspenso, parte 2 de 5)",
+  "tema": "El último acceso · Parte 2: Sala 404",
+  "palabra": "A o B",
+  "media_id": "18125067544968713",
+  "enlace": "https://www.instagram.com/reel/Dgq14sahr7W/",
+  "publicado": "2026-12-08T01:39:01Z",
+  "portada": "JORGE_ALMONTE/LOTE-06/JA-032/06_portada.jpg"
+ },
+ {
+  "numero": "JA-034",
+  "tema": "La llamada · Parte 1: El banco me llamó",
+  "media_id": "18189710014427132",
+  "enlace": "https://www.instagram.com/reel/Dgsd8WnhAsC/",
+  "publicado": "2026-12-08T16:48:16Z"
+ },
+ {
+  "numero": "JA-035",
+  "tema": "La llamada · Parte 2: El número oficial",
+  "media_id": "18122323534799441",
+  "enlace": "https://www.instagram.com/reel/DgvDDFivZPE/",
+  "publicado": "2026-12-09T16:54:23Z"
+ },
+ {
+  "numero": "JA-036",
+  "tema": "La llamada · Parte 3: La recuperación de cuenta",
+  "media_id": "18110738651351599",
+  "enlace": "https://www.instagram.com/reel/DgxUl7POEdl/",
+  "publicado": "2026-12-10T14:03:02Z"
+ },
+ {
+  "numero": "JA-037",
+  "tema": "La llamada · Parte 4: El verdadero número",
+  "media_id": "18118386961851475",
+  "enlace": "https://www.instagram.com/reel/Dg1eZBAPrwh/",
+  "publicado": "2026-12-12T04:45:19Z"
+ },
+ {
+  "numero": "JA-038",
+  "tema": "La IA puede crear un negocio, pero no puede hacer esto por ti",
+  "media_id": "18124801099984077",
+  "enlace": "https://www.instagram.com/reel/Dg2xrWOBb8V/",
+  "publicado": "2026-12-12T16:53:27Z",
+  "publicado_por": "Jorge (manual)"
+ },
+ {
+  "numero": "JA-040",
+  "tema": "¿Todavía hay delivery? (10:52 p. m.)",
+  "media_id": "18643565941062458",
+  "enlace": "https://www.instagram.com/reel/Dg_Tm8SBSCb/",
+  "publicado": "2026-12-16T00:23:10Z",
+  "publicado_por": "Claude (pedido de Jorge, 15-dic)"
+ },
+ {
+  "numero": "JA-043",
+  "tema": "El mensaje de las 3 a. m.",
+  "media_id": "17919214986476973",
+  "enlace": "https://www.instagram.com/reel/Dg_Tm9NOECt/",
+  "publicado": "2026-12-16T00:23:10Z",
+  "publicado_por": "Claude (pedido de Jorge, 15-dic)"
+ },
+ {
+  "numero": "JA-046",
+  "tema": "Así contesta mi Instagram mientras duermo",
+  "media_id": "18202622590380376",
+  "enlace": "https://www.instagram.com/reel/Dg_Tm-Mh0UF/",
+  "publicado": "2026-12-16T00:23:08Z",
+  "publicado_por": "Claude (pedido de Jorge, 15-dic)"
+ }
 ]

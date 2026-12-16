@@ -1,0 +1,30 @@
+{
+  "id": "JA-043",
+  "mediciones": {},
+  "reel": {
+    "titulo": "El mensaje de las 3 a. m.",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 5 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "A las tres de la mañana, a mi tienda le llegó un mensaje.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "COMPARTIR",
+    "vestimenta": "denim",
+    "entornos": [
+      "neon",
+      "neon",
+      "neon",
+      "boutique",
+      "boutique",
+      "boutique"
+    ],
+    "duracion_s": 30.17,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-043"
+  },
+  "publicacion": {
+    "media_id": "17919214986476973",
+    "enlace": "https://www.instagram.com/reel/Dg_Tm9NOECt/",
+    "publicado_utc": "2026-12-16T00:23:10Z"
+  },
+  "duracion_publicada": 30.17,
+  "estado": "publicado"
+}

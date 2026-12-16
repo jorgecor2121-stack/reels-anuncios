@@ -1,0 +1,29 @@
+{
+  "id": "JA-046",
+  "mediciones": {},
+  "reel": {
+    "titulo": "Así contesta mi Instagram mientras duermo",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 8 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "Son las dos de la mañana y mi Instagram está contestando solo.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "SEGUIR (genérico, antes de la regla de CTA)",
+    "vestimenta": "hoodie",
+    "entornos": [
+      "neon",
+      "neon",
+      "neon",
+      "cafe",
+      "cafe"
+    ],
+    "duracion_s": 26.29,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-046"
+  },
+  "publicacion": {
+    "media_id": "18202622590380376",
+    "enlace": "https://www.instagram.com/reel/Dg_Tm-Mh0UF/",
+    "publicado_utc": "2026-12-16T00:23:08Z"
+  },
+  "duracion_publicada": 26.29,
+  "estado": "publicado"
+}

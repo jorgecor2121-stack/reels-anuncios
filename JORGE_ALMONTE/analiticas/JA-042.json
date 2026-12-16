@@ -1,0 +1,24 @@
+{
+  "id": "JA-042",
+  "mediciones": {},
+  "reel": {
+    "titulo": "Copia estas 3 respuestas",
+    "tipo": "ALCANCE · secuencia de alcance, pieza 4 (`JORGE_ALMONTE/SECUENCIA-ALCANCE.md`)",
+    "gancho": "Las tres preguntas que más me hacen por mensaje ya tienen respuesta. Te las regalo: cópialas.",
+    "modalidad": "cine/protagonista",
+    "cta_accion": "GUARDAR",
+    "vestimenta": "hoodie",
+    "entornos": [
+      "cafe",
+      "cafe",
+      "cafe",
+      "cafe",
+      "cafe"
+    ],
+    "duracion_s": 27.57,
+    "lote": "LOTE-06",
+    "carpeta": "JORGE_ALMONTE/LOTE-06/JA-042"
+  },
+  "publicacion": null,
+  "estado": "pendiente de publicar"
+}

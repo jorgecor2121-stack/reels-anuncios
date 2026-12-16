@@ -5,9 +5,9 @@ Gancho: "¿Todavía hay delivery?" Me lo escribieron a las diez y cincuenta y do
 Destacada: ninguna
 
 ## Caption
-"¿Todavía hay delivery?" a las 10:52 de la noche… y lo viste al otro día 🛵
+"¿Todavía hay delivery?" a las 10:52 de la noche… y lo vi al otro día 🛵
 
-En comida, el hambre no espera: el que contesta primero se lleva el pedido. Una respuesta automática con el menú, el horario y cómo pedir contesta en segundos, aunque estés en la cocina.
+En comida, el hambre no espera: el que contesta primero se lleva el pedido. Una respuesta automática con el menú, el horario y cómo pedir contesta en segundos, aunque yo esté en la cocina.
 
 📤 Compártelo con alguien que tenga un restaurante.
 
