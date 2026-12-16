@@ -1,0 +1,267 @@
+{
+ "titulo": "Encuentra el error",
+ "set": {
+  "obj": "telefono",
+  "label": "1",
+  "sign": "TIENDA",
+  "clock": [
+   600,
+   840,
+   8.92
+  ]
+ },
+ "blur": [
+  [
+   3.4,
+   999
+  ]
+ ],
+ "roja": [
+  "venta.",
+  "errores",
+  "tres?",
+  "después,",
+  "precio",
+  "comprar.",
+  "rapidez,",
+  "paso.",
+  "tres."
+ ],
+ "negra": [
+  "Míralo",
+  "cuatro",
+  "buena",
+  "Comenta",
+  "uno,",
+  "dos"
+ ],
+ "items": [
+  {
+   "k": "notif",
+   "t": 0.3,
+   "out": 3.4,
+   "who": "Clienta",
+   "time": "2:07 p. m.",
+   "txt": "Ya la compré en otro lado, gracias."
+  },
+  {
+   "k": "stamp",
+   "t": 1.68,
+   "out": 3.4,
+   "x": 300,
+   "y": 1170,
+   "txt": "Venta perdida",
+   "col": "red",
+   "rot": -6
+  },
+  {
+   "k": "pill",
+   "t": 3.4,
+   "out": 14.6,
+   "y": 520,
+   "txt": "MÍRALO BIEN",
+   "col": "yellow"
+  },
+  {
+   "k": "phone",
+   "t": 3.5,
+   "out": 14.6,
+   "header": "Mi tienda",
+   "status": "2:07",
+   "bubbles": [
+    {
+     "t": 3.7,
+     "y": 170,
+     "txt": "Hola, ¿cuánto cuesta la cartera negra?",
+     "sub": "10:02 a. m."
+    },
+    {
+     "t": 4.0,
+     "y": 330,
+     "txt": "Hola, sí la tenemos.",
+     "sub": "2:05 p. m.",
+     "mine": true
+    },
+    {
+     "t": 4.3,
+     "y": 470,
+     "txt": "Ya la compré en otro lado, gracias.",
+     "sub": "2:07 p. m."
+    }
+   ],
+   "marks": [
+    {
+     "t": 9.3,
+     "x": 40,
+     "y": 330,
+     "txt": "1"
+    },
+    {
+     "t": 11.64,
+     "x": 250,
+     "y": 408,
+     "txt": "2"
+    },
+    {
+     "t": 12.92,
+     "x": 316,
+     "y": 408,
+     "txt": "3"
+    }
+   ]
+  },
+  {
+   "k": "big",
+   "t": 6.24,
+   "out": 8.8,
+   "y": 1452,
+   "size": 84,
+   "txt": "¿1, 2 o 3?"
+  },
+  {
+   "k": "chip",
+   "t": 9.3,
+   "out": 11.5,
+   "x": 330,
+   "y": 1470,
+   "txt": "1 · 4 horas tarde",
+   "col": "red"
+  },
+  {
+   "k": "chip",
+   "t": 11.64,
+   "out": 12.85,
+   "x": 380,
+   "y": 1470,
+   "txt": "2 · sin precio",
+   "col": "red"
+  },
+  {
+   "k": "chip",
+   "t": 12.92,
+   "out": 14.6,
+   "x": 300,
+   "y": 1470,
+   "txt": "3 · sin cómo comprar",
+   "col": "red"
+  },
+  {
+   "k": "card",
+   "t": 14.76,
+   "out": 22.0,
+   "top": 600,
+   "h": 560
+  },
+  {
+   "k": "pill",
+   "t": 14.76,
+   "out": 22.0,
+   "y": 578,
+   "txt": "LA BUENA RESPUESTA",
+   "col": "red"
+  },
+  {
+   "k": "label",
+   "t": 14.9,
+   "out": 22.0,
+   "x": 190,
+   "y": 650,
+   "txt": "Lleva tres cosas"
+  },
+  {
+   "k": "big",
+   "t": 17.72,
+   "out": 22.0,
+   "x": 190,
+   "w": 700,
+   "align": "left",
+   "y": 720,
+   "size": 92,
+   "txt": "1 · Rapidez"
+  },
+  {
+   "k": "big",
+   "t": 19.26,
+   "out": 22.0,
+   "x": 190,
+   "w": 700,
+   "align": "left",
+   "y": 850,
+   "size": 92,
+   "txt": "2 · Precio"
+  },
+  {
+   "k": "big",
+   "t": 20.3,
+   "out": 22.0,
+   "x": 190,
+   "w": 700,
+   "align": "left",
+   "y": 980,
+   "size": 80,
+   "txt": "3 · Siguiente paso",
+   "col": "white"
+  },
+  {
+   "k": "note",
+   "t": 3.5,
+   "out": 22.0,
+   "txt": "Simulación · ejemplo"
+  },
+  {
+   "k": "card",
+   "t": 22.16,
+   "out": 999,
+   "top": 620,
+   "h": 520
+  },
+  {
+   "k": "pill",
+   "t": 22.16,
+   "out": 999,
+   "y": 598,
+   "txt": "COMENTA",
+   "col": "yellow"
+  },
+  {
+   "k": "label",
+   "t": 22.3,
+   "out": 999,
+   "x": 140,
+   "w": 800,
+   "align": "center",
+   "y": 680,
+   "txt": "¿Cuántos errores viste tú?"
+  },
+  {
+   "k": "big",
+   "t": 24.24,
+   "out": 999,
+   "x": 170,
+   "w": 240,
+   "y": 780,
+   "size": 220,
+   "txt": "1"
+  },
+  {
+   "k": "big",
+   "t": 24.92,
+   "out": 999,
+   "x": 420,
+   "w": 240,
+   "y": 780,
+   "size": 220,
+   "txt": "2"
+  },
+  {
+   "k": "big",
+   "t": 25.8,
+   "out": 999,
+   "x": 670,
+   "w": 240,
+   "y": 780,
+   "size": 220,
+   "txt": "3"
+  }
+ ]
+}

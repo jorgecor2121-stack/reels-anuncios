@@ -1,0 +1,325 @@
+{
+ "titulo": "Copia estas 3 respuestas",
+ "set": {
+  "obj": "telefono",
+  "label": "3",
+  "sign": "ABIERTO",
+  "clock": [
+   600,
+   600,
+   0
+  ]
+ },
+ "blur": [
+  [
+   5.6,
+   999
+  ]
+ ],
+ "roja": [
+  "tres",
+  "cópialas.",
+  "precio:",
+  "separo?\"",
+  "horario:",
+  "turno?\"",
+  "estoy:",
+  "mañana?\"",
+  "Guarda"
+ ],
+ "negra": [
+  "regalo:",
+  "respuesta.",
+  "incluye",
+  "ocho.",
+  "ubicación.",
+  "mano."
+ ],
+ "items": [
+  {
+   "k": "html",
+   "t": 0.42,
+   "out": 5.6,
+   "css": {
+    "left": "150px",
+    "top": "560px"
+   },
+   "html": "<div style=\"display:inline-block;padding:16px 22px;border-radius:22px;background:#fff;color:#1A0B0E;font:800 34px Archivo, sans-serif\">¿Cuánto cuesta?</div>"
+  },
+  {
+   "k": "html",
+   "t": 0.9,
+   "out": 5.6,
+   "css": {
+    "left": "500px",
+    "top": "650px"
+   },
+   "html": "<div style=\"display:inline-block;padding:16px 22px;border-radius:22px;background:#fff;color:#1A0B0E;font:800 34px Archivo, sans-serif\">¿Hasta qué hora abren?</div>"
+  },
+  {
+   "k": "html",
+   "t": 1.54,
+   "out": 5.6,
+   "css": {
+    "left": "200px",
+    "top": "740px"
+   },
+   "html": "<div style=\"display:inline-block;padding:16px 22px;border-radius:22px;background:#fff;color:#1A0B0E;font:800 34px Archivo, sans-serif\">¿Dónde están?</div>"
+  },
+  {
+   "k": "stamp",
+   "t": 3.4,
+   "out": 5.6,
+   "x": 240,
+   "y": 1170,
+   "txt": "Respuestas listas",
+   "col": "yellow",
+   "rot": -5
+  },
+  {
+   "k": "pill",
+   "t": 4.5,
+   "out": 5.6,
+   "y": 1310,
+   "txt": "CÓPIALAS",
+   "col": "red"
+  },
+  {
+   "k": "card",
+   "t": 5.7,
+   "out": 11.3,
+   "top": 560,
+   "h": 600
+  },
+  {
+   "k": "pill",
+   "t": 5.7,
+   "out": 11.3,
+   "y": 538,
+   "txt": "01 · PRECIO",
+   "col": "red"
+  },
+  {
+   "k": "label",
+   "t": 5.8,
+   "out": 11.3,
+   "x": 190,
+   "y": 612,
+   "txt": "Te preguntan"
+  },
+  {
+   "k": "html",
+   "t": 6.0,
+   "out": 11.3,
+   "css": {
+    "left": "190px",
+    "top": "656px"
+   },
+   "html": "<div style=\"display:inline-block;padding:16px 22px;border-radius:22px;background:#fff;color:#1A0B0E;font:800 34px Archivo, sans-serif\">¿Cuánto cuesta?</div>"
+  },
+  {
+   "k": "label",
+   "t": 7.26,
+   "out": 11.3,
+   "x": 190,
+   "y": 790,
+   "txt": "Tú respondes · cópiala"
+  },
+  {
+   "k": "html",
+   "t": 7.46,
+   "out": 11.3,
+   "css": {
+    "left": "190px",
+    "top": "834px",
+    "width": "700px"
+   },
+   "html": "<div style=\"padding:20px 26px;border-radius:24px 24px 6px 24px;background:#E01E37;color:#fff;font:800 40px/1.25 Archivo, sans-serif\">Cuesta RD$1,500 e incluye el envío. ¿Te lo separo?</div>"
+  },
+  {
+   "k": "stamp",
+   "t": 9.96,
+   "out": 11.3,
+   "x": 300,
+   "y": 1060,
+   "txt": "✓ Cierra con pregunta",
+   "col": "yellow",
+   "rot": -5,
+   "size": 40
+  },
+  {
+   "k": "card",
+   "t": 11.44,
+   "out": 16.9,
+   "top": 560,
+   "h": 600
+  },
+  {
+   "k": "pill",
+   "t": 11.44,
+   "out": 16.9,
+   "y": 538,
+   "txt": "02 · HORARIO",
+   "col": "red"
+  },
+  {
+   "k": "label",
+   "t": 11.54,
+   "out": 16.9,
+   "x": 190,
+   "y": 612,
+   "txt": "Te preguntan"
+  },
+  {
+   "k": "html",
+   "t": 11.74,
+   "out": 16.9,
+   "css": {
+    "left": "190px",
+    "top": "656px"
+   },
+   "html": "<div style=\"display:inline-block;padding:16px 22px;border-radius:22px;background:#fff;color:#1A0B0E;font:800 34px Archivo, sans-serif\">¿Hasta qué hora abren?</div>"
+  },
+  {
+   "k": "label",
+   "t": 13.38,
+   "out": 16.9,
+   "x": 190,
+   "y": 790,
+   "txt": "Tú respondes · cópiala"
+  },
+  {
+   "k": "html",
+   "t": 13.58,
+   "out": 16.9,
+   "css": {
+    "left": "190px",
+    "top": "834px",
+    "width": "700px"
+   },
+   "html": "<div style=\"padding:20px 26px;border-radius:24px 24px 6px 24px;background:#E01E37;color:#fff;font:800 40px/1.25 Archivo, sans-serif\">Hoy abrimos hasta las 8. ¿Te reservo un turno?</div>"
+  },
+  {
+   "k": "stamp",
+   "t": 15.34,
+   "out": 16.9,
+   "x": 300,
+   "y": 1060,
+   "txt": "✓ Ofrece un turno",
+   "col": "yellow",
+   "rot": -5,
+   "size": 40
+  },
+  {
+   "k": "card",
+   "t": 17.0,
+   "out": 23.1,
+   "top": 560,
+   "h": 600
+  },
+  {
+   "k": "pill",
+   "t": 17.0,
+   "out": 23.1,
+   "y": 538,
+   "txt": "03 · UBICACIÓN",
+   "col": "red"
+  },
+  {
+   "k": "label",
+   "t": 17.1,
+   "out": 23.1,
+   "x": 190,
+   "y": 612,
+   "txt": "Te preguntan"
+  },
+  {
+   "k": "html",
+   "t": 17.3,
+   "out": 23.1,
+   "css": {
+    "left": "190px",
+    "top": "656px"
+   },
+   "html": "<div style=\"display:inline-block;padding:16px 22px;border-radius:22px;background:#fff;color:#1A0B0E;font:800 34px Archivo, sans-serif\">¿Dónde están?</div>"
+  },
+  {
+   "k": "label",
+   "t": 19.36,
+   "out": 23.1,
+   "x": 190,
+   "y": 790,
+   "txt": "Tú respondes · cópiala"
+  },
+  {
+   "k": "html",
+   "t": 19.56,
+   "out": 23.1,
+   "css": {
+    "left": "190px",
+    "top": "834px",
+    "width": "700px"
+   },
+   "html": "<div style=\"padding:20px 26px;border-radius:24px 24px 6px 24px;background:#E01E37;color:#fff;font:800 40px/1.25 Archivo, sans-serif\">Aquí tienes la ubicación. ¿Vienes hoy o mañana?</div>"
+  },
+  {
+   "k": "stamp",
+   "t": 21.72,
+   "out": 23.1,
+   "x": 300,
+   "y": 1060,
+   "txt": "✓ Dos opciones",
+   "col": "yellow",
+   "rot": -5,
+   "size": 40
+  },
+  {
+   "k": "note",
+   "t": 5.7,
+   "out": 23.1,
+   "txt": "Precios y horarios de ejemplo"
+  },
+  {
+   "k": "html",
+   "t": 23.28,
+   "out": 999,
+   "css": {
+    "left": "440px",
+    "top": "600px",
+    "width": "200px",
+    "height": "270px",
+    "background": "#FFC23D",
+    "clipPath": "polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)"
+   },
+   "html": ""
+  },
+  {
+   "k": "big",
+   "t": 23.6,
+   "out": 999,
+   "y": 920,
+   "size": 110,
+   "txt": "Guárdalo",
+   "col": "white"
+  },
+  {
+   "k": "label",
+   "t": 24.0,
+   "out": 999,
+   "x": 140,
+   "w": 800,
+   "align": "center",
+   "y": 1060,
+   "size": 28,
+   "txt": "01 Precio · 02 Horario · 03 Ubicación"
+  },
+  {
+   "k": "pill",
+   "t": 25.28,
+   "out": 999,
+   "y": 1160,
+   "txt": "GUARDADO ✓",
+   "col": "yellow"
+  }
+ ]
+}
