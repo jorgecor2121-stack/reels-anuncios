@@ -53,6 +53,19 @@
   REEL.scene({ id: "set", start: 0, end: REEL.DURATION, z: 0,
     mount(root) {
       set = lib.el("div", { position: "absolute", inset: "0", transformOrigin: "540px 980px" }, root);
+      if (S.foto) {
+        // Fondo fotográfico generado con IA (scripts/fondo_ia.sh → assets/fondo.png), oscurecido para que
+        // subtítulos y tarjetas se lean; el objeto ilustrado es opcional encima.
+        set.innerHTML = `<img src="assets/fondo.png" style="position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover"/>
+          <svg width="1080" height="1920" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0"><defs>
+          <linearGradient id="fosc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A0B0E" stop-opacity=".78"/>
+          <stop offset=".32" stop-color="#1A0B0E" stop-opacity=".25"/><stop offset=".7" stop-color="#1A0B0E" stop-opacity=".2"/><stop offset="1" stop-color="#1A0B0E" stop-opacity=".85"/></linearGradient>
+          <radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".7"/></radialGradient></defs>
+          <rect width="1080" height="1920" fill="#000" opacity="${S.oscuro ?? 0.25}"/><rect width="1080" height="1920" fill="url(#fosc)"/>
+          <g id="obj">${S.obj ? OBJ[S.obj](S.label || "") : ""}</g><rect width="1080" height="1920" fill="url(#vig)"/></svg>`;
+        obj = set.querySelector("#obj");
+        return;
+      }
       let floor = "";
       const zs = []; for (let z = 1; z < 3.6; z *= 1.16) zs.push(z);
       const yOf = (z) => VPY + 960 / z, xa = (X, y) => 540 + (X - 540) * (y - VPY) / 960;

@@ -11,3 +11,10 @@ palabras en caja roja/negrita y la lista de elementos con su segundo de entrada 
 
 Elementos (`k`): notif, chip, pill, card, label, big, text, stamp, note, bars, phone (bubbles/opts/dots/marks), share, html.
 Objetos del escenario (`set.obj`): bolsa, telefono, vestido, catalogo; o `set.dos` = dos negocios lado a lado.
+
+## Fondo fotográfico gratis con IA (desde 16-dic-2026, aprobado por Jorge: «Usar para fondos»)
+- `scripts/fondo_ia.sh "escena en inglés, sin texto" <JA>/04_hyperframes/assets/fondo.png [semilla]`
+  → Z-Image Turbo local (stable-diffusion.cpp, CPU), gratis, ~7 min por imagen 576×1024. La primera vez compila el motor y baja ~6.5 GB a `~/.cache/fondo-ia`.
+- En `spec.json`: `"set": {"foto": true, "oscuro": 0.2, "obj": null}` (también se puede dejar un `obj` ilustrado encima).
+- Pedir escenas SIN letras: el modelo escribe mal los textos (en la prueba salió «SONTO DOMING»). Los textos los pone el kit.
+- Las tarjetas, el teléfono y los subtítulos van encima igual que siempre; correr `build.py` después de crear el fondo.
