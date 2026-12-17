@@ -13,6 +13,7 @@ Elementos (`k`): notif, chip, pill, card, label, big, text, stamp, note, bars, p
 Objetos del escenario (`set.obj`): bolsa, telefono, vestido, catalogo; o `set.dos` = dos negocios lado a lado.
 
 ## Fondo fotográfico gratis con IA (desde 16-dic-2026, aprobado por Jorge: «Usar para fondos»)
+- **Decisión de Jorge (17-dic-2026): «Solo los nuevos».** Usar fondo de foto IA en los reels NUEVOS; no rehacer los ya renderizados, programados ni publicados (JA-040…046 se quedan como están).
 - `scripts/fondo_ia.sh "escena en inglés, sin texto" <JA>/04_hyperframes/assets/fondo.png [semilla]`
   → Z-Image Turbo local (stable-diffusion.cpp, CPU), gratis, ~7 min por imagen 576×1024. La primera vez compila el motor y baja ~6.5 GB a `~/.cache/fondo-ia`.
 - En `spec.json`: `"set": {"foto": true, "oscuro": 0.2, "obj": null}` (también se puede dejar un `obj` ilustrado encima).
