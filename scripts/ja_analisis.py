@@ -105,7 +105,8 @@ def sync():
 
 
 def horas_desde(h):
-    t = dt.datetime.strptime(h["publicacion"]["publicado_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+    raw = h["publicacion"]["publicado_utc"].replace("Z", "+00:00").replace("+0000", "+00:00")
+    t = dt.datetime.fromisoformat(raw).astimezone(dt.timezone.utc)
     return (ahora() - t).total_seconds() / 3600
 
 

@@ -19,6 +19,11 @@
     "lote": "LOTE-06",
     "carpeta": "JORGE_ALMONTE/LOTE-06/JA-041"
   },
-  "publicacion": null,
-  "estado": "pendiente de publicar"
+  "publicacion": {
+    "media_id": "17958999126316856",
+    "enlace": "https://www.instagram.com/reel/DhB0S7cSaaO/",
+    "publicado_utc": "2026-12-16T23:47:18+0000"
+  },
+  "estado": "publicado",
+  "duracion_publicada": 28.36
 }
